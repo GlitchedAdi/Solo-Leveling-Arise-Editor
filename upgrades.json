@@ -1599,7 +1599,14 @@
 11
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+381,
+475
 ]
+}
 },
 "410101112": {
 "name": "Crimson Knight's Body Armor",
@@ -1626,7 +1633,14 @@
 11
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+381,
+475
 ]
+}
 },
 "410101113": {
 "name": "Crimson Knight's Gloves",
@@ -1653,7 +1667,14 @@
 11
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+381,
+475
 ]
+}
 },
 "410101114": {
 "name": "Crimson Knight's Boots",
@@ -1680,7 +1701,14 @@
 11
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+29,
+36
 ]
+}
 },
 "410201111": {
 "name": "Apprentice Mage's Hat",
@@ -1707,7 +1735,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+381,
+475
 ]
+}
 },
 "410201112": {
 "name": "Apprentice Mage's Robe",
@@ -1734,7 +1769,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+381,
+475
 ]
+}
 },
 "410201113": {
 "name": "Apprentice Mage's Gloves",
@@ -1761,7 +1803,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+381,
+475
 ]
+}
 },
 "410201114": {
 "name": "Apprentice Mage's Boots",
@@ -1788,7 +1837,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+29,
+36
 ]
+}
 },
 "410301111": {
 "name": "Assassin's Helmet",
@@ -1815,7 +1871,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+381,
+475
 ]
+}
 },
 "410301112": {
 "name": "Assassin's Light Armor",
@@ -1842,7 +1905,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+381,
+475
 ]
+}
 },
 "410301113": {
 "name": "Assassin's Gloves",
@@ -1869,7 +1939,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+381,
+475
 ]
+}
 },
 "410301114": {
 "name": "Assassin's Boots",
@@ -1896,7 +1973,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+29,
+36
 ]
+}
 },
 "410401111": {
 "name": "Marksman's Hood",
@@ -1923,7 +2007,14 @@
 22
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+381,
+475
 ]
+}
 },
 "410401112": {
 "name": "Marksman's Leather Armor",
@@ -1950,7 +2041,14 @@
 22
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+381,
+475
 ]
+}
 },
 "410401113": {
 "name": "Marksman's Gloves",
@@ -1977,7 +2075,14 @@
 22
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+381,
+475
 ]
+}
 },
 "410401114": {
 "name": "Marksman's Boots",
@@ -2004,7 +2109,14 @@
 22
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+29,
+36
 ]
+}
 },
 "410501111": {
 "name": "Palace Guard's Helmet",
@@ -2031,7 +2143,14 @@
 50
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+381,
+475
 ]
+}
 },
 "410501112": {
 "name": "Palace Guard's Body Armor",
@@ -2058,7 +2177,14 @@
 50
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+381,
+475
 ]
+}
 },
 "410501113": {
 "name": "Palace Guard's Gloves",
@@ -2085,7 +2211,14 @@
 50
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+381,
+475
 ]
+}
 },
 "410501114": {
 "name": "Palace Guard's Boots",
@@ -2112,7 +2245,14 @@
 50
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+29,
+36
 ]
+}
 },
 "410601111": {
 "name": "Cleric's Hat",
@@ -2139,7 +2279,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+381,
+475
 ]
+}
 },
 "410601112": {
 "name": "Cleric's Robe",
@@ -2166,7 +2313,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+381,
+475
 ]
+}
 },
 "410601113": {
 "name": "Cleric's Sleevelet",
@@ -2193,7 +2347,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+381,
+475
 ]
+}
 },
 "410601114": {
 "name": "Cleric's Boots",
@@ -2220,7 +2381,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+29,
+36
 ]
+}
 },
 "410101211": {
 "name": "Crimson Knight's Helmet",
@@ -2247,7 +2415,14 @@
 13
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+458,
+571
 ]
+}
 },
 "410101212": {
 "name": "Crimson Knight's Body Armor",
@@ -2274,7 +2449,14 @@
 13
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+458,
+571
 ]
+}
 },
 "410101213": {
 "name": "Crimson Knight's Gloves",
@@ -2301,7 +2483,14 @@
 13
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+458,
+571
 ]
+}
 },
 "410101214": {
 "name": "Crimson Knight's Boots",
@@ -2328,7 +2517,14 @@
 13
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+39,
+49
 ]
+}
 },
 "410201211": {
 "name": "Apprentice Mage's Hat",
@@ -2355,7 +2551,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+458,
+571
 ]
+}
 },
 "410201212": {
 "name": "Apprentice Mage's Robe",
@@ -2382,7 +2585,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+458,
+571
 ]
+}
 },
 "410201213": {
 "name": "Apprentice Mage's Gloves",
@@ -2409,7 +2619,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+458,
+571
 ]
+}
 },
 "410201214": {
 "name": "Apprentice Mage's Boots",
@@ -2436,7 +2653,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+39,
+49
 ]
+}
 },
 "410301211": {
 "name": "Assassin's Helmet",
@@ -2463,7 +2687,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+458,
+571
 ]
+}
 },
 "410301212": {
 "name": "Assassin's Light Armor",
@@ -2490,7 +2721,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+458,
+571
 ]
+}
 },
 "410301213": {
 "name": "Assassin's Gloves",
@@ -2517,7 +2755,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+458,
+571
 ]
+}
 },
 "410301214": {
 "name": "Assassin's Boots",
@@ -2544,7 +2789,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+39,
+49
 ]
+}
 },
 "410401211": {
 "name": "Marksman's Hood",
@@ -2571,7 +2823,14 @@
 29
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+458,
+571
 ]
+}
 },
 "410401212": {
 "name": "Marksman's Leather Armor",
@@ -2598,7 +2857,14 @@
 29
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+458,
+571
 ]
+}
 },
 "410401213": {
 "name": "Marksman's Gloves",
@@ -2625,7 +2891,14 @@
 29
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+458,
+571
 ]
+}
 },
 "410401214": {
 "name": "Marksman's Boots",
@@ -2652,7 +2925,14 @@
 29
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+39,
+49
 ]
+}
 },
 "410501211": {
 "name": "Palace Guard's Helmet",
@@ -2679,7 +2959,14 @@
 62
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+458,
+571
 ]
+}
 },
 "410501212": {
 "name": "Palace Guard's Body Armor",
@@ -2706,7 +2993,14 @@
 62
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+458,
+571
 ]
+}
 },
 "410501213": {
 "name": "Palace Guard's Gloves",
@@ -2733,7 +3027,14 @@
 62
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+458,
+571
 ]
+}
 },
 "410501214": {
 "name": "Palace Guard's Boots",
@@ -2760,7 +3061,14 @@
 62
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+39,
+49
 ]
+}
 },
 "410601211": {
 "name": "Cleric's Hat",
@@ -2787,7 +3095,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+458,
+571
 ]
+}
 },
 "410601212": {
 "name": "Cleric's Robe",
@@ -2814,7 +3129,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+458,
+571
 ]
+}
 },
 "410601213": {
 "name": "Cleric's Sleevelet",
@@ -2841,7 +3163,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+458,
+571
 ]
+}
 },
 "410601214": {
 "name": "Cleric's Boots",
@@ -2868,7 +3197,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+39,
+49
 ]
+}
 },
 "410101321": {
 "name": "Crimson Knight's Helmet",
@@ -2895,7 +3231,14 @@
 18
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+839,
+1047
 ]
+}
 },
 "410101322": {
 "name": "Crimson Knight's Body Armor",
@@ -2922,7 +3265,14 @@
 18
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+839,
+1047
 ]
+}
 },
 "410101323": {
 "name": "Crimson Knight's Gloves",
@@ -2949,7 +3299,14 @@
 18
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+839,
+1047
 ]
+}
 },
 "410101324": {
 "name": "Crimson Knight's Boots",
@@ -2976,7 +3333,14 @@
 18
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+57,
+71
 ]
+}
 },
 "410201321": {
 "name": "Apprentice Mage's Hat",
@@ -3003,7 +3367,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+839,
+1047
 ]
+}
 },
 "410201322": {
 "name": "Apprentice Mage's Robe",
@@ -3030,7 +3401,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+839,
+1047
 ]
+}
 },
 "410201323": {
 "name": "Apprentice Mage's Gloves",
@@ -3057,7 +3435,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+839,
+1047
 ]
+}
 },
 "410201324": {
 "name": "Apprentice Mage's Boots",
@@ -3084,7 +3469,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+57,
+71
 ]
+}
 },
 "410301321": {
 "name": "Assassin's Helmet",
@@ -3111,7 +3503,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+839,
+1047
 ]
+}
 },
 "410301322": {
 "name": "Assassin's Light Armor",
@@ -3138,7 +3537,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+839,
+1047
 ]
+}
 },
 "410301323": {
 "name": "Assassin's Gloves",
@@ -3165,7 +3571,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+839,
+1047
 ]
+}
 },
 "410301324": {
 "name": "Assassin's Boots",
@@ -3192,7 +3605,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+57,
+71
 ]
+}
 },
 "410401321": {
 "name": "Marksman's Hood",
@@ -3219,7 +3639,14 @@
 42
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+839,
+1047
 ]
+}
 },
 "410401322": {
 "name": "Marksman's Leather Armor",
@@ -3246,7 +3673,14 @@
 42
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+839,
+1047
 ]
+}
 },
 "410401323": {
 "name": "Marksman's Gloves",
@@ -3273,7 +3707,14 @@
 42
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+839,
+1047
 ]
+}
 },
 "410401324": {
 "name": "Marksman's Boots",
@@ -3300,7 +3741,14 @@
 42
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+57,
+71
 ]
+}
 },
 "410501321": {
 "name": "Palace Guard's Helmet",
@@ -3327,7 +3775,14 @@
 87
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+839,
+1047
 ]
+}
 },
 "410501322": {
 "name": "Palace Guard's Body Armor",
@@ -3354,7 +3809,14 @@
 87
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+839,
+1047
 ]
+}
 },
 "410501323": {
 "name": "Palace Guard's Gloves",
@@ -3381,7 +3843,14 @@
 87
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+839,
+1047
 ]
+}
 },
 "410501324": {
 "name": "Palace Guard's Boots",
@@ -3408,7 +3877,14 @@
 87
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+57,
+71
 ]
+}
 },
 "410601321": {
 "name": "Cleric's Hat",
@@ -3435,7 +3911,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+839,
+1047
 ]
+}
 },
 "410601322": {
 "name": "Cleric's Robe",
@@ -3462,7 +3945,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+839,
+1047
 ]
+}
 },
 "410601323": {
 "name": "Cleric's Sleevelet",
@@ -3489,7 +3979,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+839,
+1047
 ]
+}
 },
 "410601324": {
 "name": "Cleric's Boots",
@@ -3516,7 +4013,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+57,
+71
 ]
+}
 },
 "410702121": {
 "name": "High-ranking Demon's Helmet",
@@ -3543,7 +4047,16 @@
 23
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "410702122": {
 "name": "High-ranking Demon's Body Armor",
@@ -3570,7 +4083,16 @@
 23
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "410702123": {
 "name": "High-ranking Demon's Gloves",
@@ -3597,7 +4119,16 @@
 23
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "410702124": {
 "name": "High-ranking Demon's Boots",
@@ -3624,7 +4155,16 @@
 23
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+69,
+86,
+104,
+122
 ]
+}
 },
 "410802121": {
 "name": "High-ranking Mage's Diadem",
@@ -3651,7 +4191,16 @@
 109
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "410802122": {
 "name": "High-ranking Mage's Robe",
@@ -3678,7 +4227,16 @@
 109
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "410802123": {
 "name": "High-ranking Mage's Gloves",
@@ -3705,7 +4263,16 @@
 109
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "410802124": {
 "name": "High-ranking Mage's Boots",
@@ -3732,7 +4299,16 @@
 109
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+69,
+86,
+104,
+122
 ]
+}
 },
 "410902121": {
 "name": "Black Lion's Helmet",
@@ -3759,7 +4335,16 @@
 109
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "410902122": {
 "name": "Black Lion's Body Armor",
@@ -3786,7 +4371,16 @@
 109
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "410902123": {
 "name": "Black Lion's Gloves",
@@ -3813,7 +4407,16 @@
 109
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "410902124": {
 "name": "Black Lion's Boots",
@@ -3840,7 +4443,16 @@
 109
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+69,
+86,
+104,
+122
 ]
+}
 },
 "411002121": {
 "name": "Hard Leather Helmet",
@@ -3867,7 +4479,16 @@
 54
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "411002122": {
 "name": "Hard Leather Top",
@@ -3894,7 +4515,16 @@
 54
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "411002123": {
 "name": "Hard Leather Gloves",
@@ -3921,7 +4551,16 @@
 54
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "411002124": {
 "name": "Hard Leather Boots",
@@ -3948,7 +4587,16 @@
 54
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+69,
+86,
+104,
+122
 ]
+}
 },
 "411102121": {
 "name": "Paladin's Helmet",
@@ -3975,7 +4623,16 @@
 113
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "411102122": {
 "name": "Paladin's Body Armor",
@@ -4002,7 +4659,16 @@
 113
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "411102123": {
 "name": "Paladin's Gloves",
@@ -4029,7 +4695,16 @@
 113
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "411102124": {
 "name": "Paladin's Boots",
@@ -4056,7 +4731,16 @@
 113
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+69,
+86,
+104,
+122
 ]
+}
 },
 "411202121": {
 "name": "Holy Helmet",
@@ -4083,7 +4767,16 @@
 109
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "411202122": {
 "name": "Holy Robe",
@@ -4110,7 +4803,16 @@
 109
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "411202123": {
 "name": "Holy Gloves",
@@ -4137,7 +4839,16 @@
 109
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "411202124": {
 "name": "Holy Boots",
@@ -4164,7 +4875,16 @@
 109
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+69,
+86,
+104,
+122
 ]
+}
 },
 "410702221": {
 "name": "High-ranking Demon's Helmet",
@@ -4191,7 +4911,16 @@
 35
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "410702222": {
 "name": "High-ranking Demon's Body Armor",
@@ -4218,7 +4947,16 @@
 35
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "410702223": {
 "name": "High-ranking Demon's Gloves",
@@ -4245,7 +4983,16 @@
 35
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "410702224": {
 "name": "High-ranking Demon's Boots",
@@ -4272,7 +5019,16 @@
 35
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+84,
+104,
+126,
+147
 ]
+}
 },
 "410802221": {
 "name": "High-ranking Mage's Diadem",
@@ -4299,7 +5055,16 @@
 169
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "410802222": {
 "name": "High-ranking Mage's Robe",
@@ -4326,7 +5091,16 @@
 169
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "410802223": {
 "name": "High-ranking Mage's Gloves",
@@ -4353,7 +5127,16 @@
 169
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "410802224": {
 "name": "High-ranking Mage's Boots",
@@ -4380,7 +5163,16 @@
 169
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+84,
+104,
+126,
+147
 ]
+}
 },
 "410902221": {
 "name": "Black Lion's Helmet",
@@ -4407,7 +5199,16 @@
 169
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "410902222": {
 "name": "Black Lion's Body Armor",
@@ -4434,7 +5235,16 @@
 169
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "410902223": {
 "name": "Black Lion's Gloves",
@@ -4461,7 +5271,16 @@
 169
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "410902224": {
 "name": "Black Lion's Boots",
@@ -4488,7 +5307,16 @@
 169
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+84,
+104,
+126,
+147
 ]
+}
 },
 "411002221": {
 "name": "Hard Leather Helmet",
@@ -4515,7 +5343,16 @@
 84
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "411002222": {
 "name": "Hard Leather Top",
@@ -4542,7 +5379,16 @@
 84
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "411002223": {
 "name": "Hard Leather Gloves",
@@ -4569,7 +5415,16 @@
 84
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "411002224": {
 "name": "Hard Leather Boots",
@@ -4596,7 +5451,16 @@
 84
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+84,
+104,
+126,
+147
 ]
+}
 },
 "411102221": {
 "name": "Paladin's Helmet",
@@ -4623,7 +5487,16 @@
 174
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "411102222": {
 "name": "Paladin's Body Armor",
@@ -4650,7 +5523,16 @@
 174
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "411102223": {
 "name": "Paladin's Gloves",
@@ -4677,7 +5559,16 @@
 174
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "411102224": {
 "name": "Paladin's Boots",
@@ -4704,7 +5595,16 @@
 174
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+84,
+104,
+126,
+147
 ]
+}
 },
 "411202221": {
 "name": "Holy Helmet",
@@ -4731,7 +5631,16 @@
 169
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "411202222": {
 "name": "Holy Robe",
@@ -4758,7 +5667,16 @@
 169
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "411202223": {
 "name": "Holy Gloves",
@@ -4785,7 +5703,16 @@
 169
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "411202224": {
 "name": "Holy Boots",
@@ -4812,7 +5739,16 @@
 169
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+84,
+104,
+126,
+147
 ]
+}
 },
 "410702331": {
 "name": "High-ranking Demon's Helmet",
@@ -4839,7 +5775,16 @@
 60
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "410702332": {
 "name": "High-ranking Demon's Body Armor",
@@ -4866,7 +5811,16 @@
 60
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "410702333": {
 "name": "High-ranking Demon's Gloves",
@@ -4893,7 +5847,16 @@
 60
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "410702334": {
 "name": "High-ranking Demon's Boots",
@@ -4920,7 +5883,16 @@
 60
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+106,
+132,
+159,
+185
 ]
+}
 },
 "410802331": {
 "name": "High-ranking Mage's Diadem",
@@ -4947,7 +5919,16 @@
 287
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "410802332": {
 "name": "High-ranking Mage's Robe",
@@ -4974,7 +5955,16 @@
 287
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "410802333": {
 "name": "High-ranking Mage's Gloves",
@@ -5001,7 +5991,16 @@
 287
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "410802334": {
 "name": "High-ranking Mage's Boots",
@@ -5028,7 +6027,16 @@
 287
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+106,
+132,
+159,
+185
 ]
+}
 },
 "410902331": {
 "name": "Black Lion's Helmet",
@@ -5055,7 +6063,16 @@
 287
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "410902332": {
 "name": "Black Lion's Body Armor",
@@ -5082,7 +6099,16 @@
 287
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "410902333": {
 "name": "Black Lion's Gloves",
@@ -5109,7 +6135,16 @@
 287
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "410902334": {
 "name": "Black Lion's Boots",
@@ -5136,7 +6171,16 @@
 287
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+106,
+132,
+159,
+185
 ]
+}
 },
 "411002331": {
 "name": "Hard Leather Helmet",
@@ -5163,7 +6207,16 @@
 144
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "411002332": {
 "name": "Hard Leather Top",
@@ -5190,7 +6243,16 @@
 144
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "411002333": {
 "name": "Hard Leather Gloves",
@@ -5217,7 +6279,16 @@
 144
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "411002334": {
 "name": "Hard Leather Boots",
@@ -5244,7 +6315,16 @@
 144
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+106,
+132,
+159,
+185
 ]
+}
 },
 "411102331": {
 "name": "Paladin's Helmet",
@@ -5271,7 +6351,16 @@
 298
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "411102332": {
 "name": "Paladin's Body Armor",
@@ -5298,7 +6387,16 @@
 298
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "411102333": {
 "name": "Paladin's Gloves",
@@ -5325,7 +6423,16 @@
 298
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "411102334": {
 "name": "Paladin's Boots",
@@ -5352,7 +6459,16 @@
 298
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+106,
+132,
+159,
+185
 ]
+}
 },
 "411202331": {
 "name": "Holy Helmet",
@@ -5379,7 +6495,16 @@
 287
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "411202332": {
 "name": "Holy Robe",
@@ -5406,7 +6531,16 @@
 287
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "411202333": {
 "name": "Holy Gloves",
@@ -5433,7 +6567,16 @@
 287
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "411202334": {
 "name": "Holy Boots",
@@ -5460,7 +6603,16 @@
 287
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+106,
+132,
+159,
+185
 ]
+}
 },
 "411303131": {
 "name": "Dark Knight's Helmet",
@@ -5487,7 +6639,18 @@
 67
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "411303132": {
 "name": "Dark Knight's Body Armor",
@@ -5514,7 +6677,18 @@
 67
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "411303133": {
 "name": "Dark Knight's Gloves",
@@ -5541,7 +6715,18 @@
 67
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "411303134": {
 "name": "Dark Knight's Boots",
@@ -5568,7 +6753,18 @@
 67
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+136,
+169,
+204,
+238,
+272,
+306
 ]
+}
 },
 "411403131": {
 "name": "Almighty Kargalgan's Hat",
@@ -5595,7 +6791,18 @@
 322
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "411403132": {
 "name": "Almighty Kargalgan's Robe",
@@ -5622,7 +6829,18 @@
 322
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "411403133": {
 "name": "Almighty Kargalgan's Gloves",
@@ -5649,7 +6867,18 @@
 322
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "411403134": {
 "name": "Almighty Kargalgan's Boots",
@@ -5676,7 +6905,18 @@
 322
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+136,
+169,
+204,
+238,
+272,
+306
 ]
+}
 },
 "411503131": {
 "name": "Corrupted Knight's Helmet",
@@ -5703,7 +6943,18 @@
 322
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "411503132": {
 "name": "Corrupted Knight's Body Armor",
@@ -5730,7 +6981,18 @@
 322
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "411503133": {
 "name": "Corrupted Knight's Gloves",
@@ -5757,7 +7019,18 @@
 322
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "411503134": {
 "name": "Corrupted Knight's Boots",
@@ -5784,7 +7057,18 @@
 322
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+136,
+169,
+204,
+238,
+272,
+306
 ]
+}
 },
 "411603131": {
 "name": "Sharpshooter's Helmet",
@@ -5811,7 +7095,18 @@
 161
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "411603132": {
 "name": "Sharpshooter's Light Armor",
@@ -5838,7 +7133,18 @@
 161
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "411603133": {
 "name": "Sharpshooter's Gloves",
@@ -5865,7 +7171,18 @@
 161
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "411603134": {
 "name": "Sharpshooter's Boots",
@@ -5892,7 +7209,18 @@
 161
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+136,
+169,
+204,
+238,
+272,
+306
 ]
+}
 },
 "411703131": {
 "name": "Dragon Knight's Helmet",
@@ -5919,7 +7247,18 @@
 334
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "411703132": {
 "name": "Dragon Knight's Body Armor",
@@ -5946,7 +7285,18 @@
 334
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "411703133": {
 "name": "Dragon Knight's Gloves",
@@ -5973,7 +7323,18 @@
 334
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "411703134": {
 "name": "Dragon Knight's Boots",
@@ -6000,7 +7361,18 @@
 334
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+136,
+169,
+204,
+238,
+272,
+306
 ]
+}
 },
 "411803131": {
 "name": "Archangel's Helmet",
@@ -6027,7 +7399,18 @@
 322
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "411803132": {
 "name": "Archangel's Robe",
@@ -6054,7 +7437,18 @@
 322
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "411803133": {
 "name": "Archangel's Gloves",
@@ -6081,7 +7475,18 @@
 322
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "411803134": {
 "name": "Archangel's Boots",
@@ -6108,7 +7513,18 @@
 322
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+136,
+169,
+204,
+238,
+272,
+306
 ]
+}
 },
 "411303231": {
 "name": "Dark Knight's Helmet",
@@ -6135,7 +7551,18 @@
 75
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "411303232": {
 "name": "Dark Knight's Body Armor",
@@ -6162,7 +7589,18 @@
 75
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "411303233": {
 "name": "Dark Knight's Gloves",
@@ -6189,7 +7627,18 @@
 75
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "411303234": {
 "name": "Dark Knight's Boots",
@@ -6216,7 +7665,18 @@
 75
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+152,
+190,
+228,
+267,
+304,
+342
 ]
+}
 },
 "411403231": {
 "name": "Almighty Kargalgan's Hat",
@@ -6243,7 +7703,18 @@
 358
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "411403232": {
 "name": "Almighty Kargalgan's Robe",
@@ -6270,7 +7741,18 @@
 358
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "411403233": {
 "name": "Almighty Kargalgan's Gloves",
@@ -6297,7 +7779,18 @@
 358
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "411403234": {
 "name": "Almighty Kargalgan's Boots",
@@ -6324,7 +7817,18 @@
 358
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+152,
+190,
+228,
+267,
+304,
+342
 ]
+}
 },
 "411503231": {
 "name": "Corrupted Knight's Helmet",
@@ -6351,7 +7855,18 @@
 358
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "411503232": {
 "name": "Corrupted Knight's Body Armor",
@@ -6378,7 +7893,18 @@
 358
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "411503233": {
 "name": "Corrupted Knight's Gloves",
@@ -6405,7 +7931,18 @@
 358
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "411503234": {
 "name": "Corrupted Knight's Boots",
@@ -6432,7 +7969,18 @@
 358
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+152,
+190,
+228,
+267,
+304,
+342
 ]
+}
 },
 "411603231": {
 "name": "Sharpshooter's Helmet",
@@ -6459,7 +8007,18 @@
 179
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "411603232": {
 "name": "Sharpshooter's Light Armor",
@@ -6486,7 +8045,18 @@
 179
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "411603233": {
 "name": "Sharpshooter's Gloves",
@@ -6513,7 +8083,18 @@
 179
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "411603234": {
 "name": "Sharpshooter's Boots",
@@ -6540,7 +8121,18 @@
 179
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+152,
+190,
+228,
+267,
+304,
+342
 ]
+}
 },
 "411703231": {
 "name": "Dragon Knight's Helmet",
@@ -6567,7 +8159,18 @@
 371
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "411703232": {
 "name": "Dragon Knight's Body Armor",
@@ -6594,7 +8197,18 @@
 371
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "411703233": {
 "name": "Dragon Knight's Gloves",
@@ -6621,7 +8235,18 @@
 371
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "411703234": {
 "name": "Dragon Knight's Boots",
@@ -6648,7 +8273,18 @@
 371
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+152,
+190,
+228,
+267,
+304,
+342
 ]
+}
 },
 "411803231": {
 "name": "Archangel's Helmet",
@@ -6675,7 +8311,18 @@
 358
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "411803232": {
 "name": "Archangel's Robe",
@@ -6702,7 +8349,18 @@
 358
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "411803233": {
 "name": "Archangel's Gloves",
@@ -6729,7 +8387,18 @@
 358
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "411803234": {
 "name": "Archangel's Boots",
@@ -6756,7 +8425,18 @@
 358
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+152,
+190,
+228,
+267,
+304,
+342
 ]
+}
 },
 "411303341": {
 "name": "Dark Knight's Helmet",
@@ -6783,7 +8463,18 @@
 91
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "411303342": {
 "name": "Dark Knight's Body Armor",
@@ -6810,7 +8501,18 @@
 91
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "411303343": {
 "name": "Dark Knight's Gloves",
@@ -6837,7 +8539,18 @@
 91
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "411303344": {
 "name": "Dark Knight's Boots",
@@ -6864,7 +8577,18 @@
 91
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+184,
+229,
+276,
+322,
+368,
+414
 ]
+}
 },
 "411403341": {
 "name": "Almighty Kargalgan's Hat",
@@ -6891,7 +8615,18 @@
 438
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "411403342": {
 "name": "Almighty Kargalgan's Robe",
@@ -6918,7 +8653,18 @@
 438
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "411403343": {
 "name": "Almighty Kargalgan's Gloves",
@@ -6945,7 +8691,18 @@
 438
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "411403344": {
 "name": "Almighty Kargalgan's Boots",
@@ -6972,7 +8729,18 @@
 438
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+184,
+229,
+276,
+322,
+368,
+414
 ]
+}
 },
 "411503341": {
 "name": "Corrupted Knight's Helmet",
@@ -6999,7 +8767,18 @@
 438
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "411503342": {
 "name": "Corrupted Knight's Body Armor",
@@ -7026,7 +8805,18 @@
 438
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "411503343": {
 "name": "Corrupted Knight's Gloves",
@@ -7053,7 +8843,18 @@
 438
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "411503344": {
 "name": "Corrupted Knight's Boots",
@@ -7080,7 +8881,18 @@
 438
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+184,
+229,
+276,
+322,
+368,
+414
 ]
+}
 },
 "411603341": {
 "name": "Sharpshooter's Helmet",
@@ -7107,7 +8919,18 @@
 219
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "411603342": {
 "name": "Sharpshooter's Light Armor",
@@ -7134,7 +8957,18 @@
 219
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "411603343": {
 "name": "Sharpshooter's Gloves",
@@ -7161,7 +8995,18 @@
 219
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "411603344": {
 "name": "Sharpshooter's Boots",
@@ -7188,7 +9033,18 @@
 219
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+184,
+229,
+276,
+322,
+368,
+414
 ]
+}
 },
 "411703341": {
 "name": "Dragon Knight's Helmet",
@@ -7215,7 +9071,18 @@
 453
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "411703342": {
 "name": "Dragon Knight's Body Armor",
@@ -7242,7 +9109,18 @@
 453
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "411703343": {
 "name": "Dragon Knight's Gloves",
@@ -7269,7 +9147,18 @@
 453
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "411703344": {
 "name": "Dragon Knight's Boots",
@@ -7296,7 +9185,18 @@
 453
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+184,
+229,
+276,
+322,
+368,
+414
 ]
+}
 },
 "411803341": {
 "name": "Archangel's Helmet",
@@ -7323,7 +9223,18 @@
 438
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "411803342": {
 "name": "Archangel's Robe",
@@ -7350,7 +9261,18 @@
 438
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "411803343": {
 "name": "Archangel's Gloves",
@@ -7377,7 +9299,18 @@
 438
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "411803344": {
 "name": "Archangel's Boots",
@@ -7404,7 +9337,18 @@
 438
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+184,
+229,
+276,
+322,
+368,
+414
 ]
+}
 },
 "470104151": {
 "name": "Burning Curse Helmet",
@@ -7431,7 +9375,18 @@
 118
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+3832,
+4778,
+5748,
+6718,
+7664,
+8622
 ]
+}
 },
 "470204152": {
 "name": "Burning Curse Body Armor",
@@ -7458,7 +9413,18 @@
 118
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+3832,
+4778,
+5748,
+6718,
+7664,
+8622
 ]
+}
 },
 "470304153": {
 "name": "Burning Curse Gloves",
@@ -7485,7 +9451,18 @@
 118
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+3832,
+4778,
+5748,
+6718,
+7664,
+8622
 ]
+}
 },
 "470404154": {
 "name": "Burning Curse Boots",
@@ -7512,7 +9489,18 @@
 118
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+247,
+308,
+371,
+433,
+494,
+556
 ]
+}
 },
 "471104151": {
 "name": "Burning Greed Helmet",
@@ -7539,7 +9527,18 @@
 589
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+3832,
+4778,
+5748,
+6718,
+7664,
+8622
 ]
+}
 },
 "471204152": {
 "name": "Burning Greed Body Armor",
@@ -7566,7 +9565,18 @@
 589
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+3832,
+4778,
+5748,
+6718,
+7664,
+8622
 ]
+}
 },
 "471304153": {
 "name": "Burning Greed Gloves",
@@ -7593,7 +9603,18 @@
 589
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+3832,
+4778,
+5748,
+6718,
+7664,
+8622
 ]
+}
 },
 "471404154": {
 "name": "Burning Greed Boots",
@@ -7620,7 +9641,18 @@
 589
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+247,
+308,
+371,
+433,
+494,
+556
 ]
+}
 },
 "472104151": {
 "name": "Burning Blessing Helmet",
@@ -7647,7 +9679,18 @@
 570
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+3832,
+4778,
+5748,
+6718,
+7664,
+8622
 ]
+}
 },
 "472204152": {
 "name": "Burning Blessing Robe",
@@ -7674,7 +9717,18 @@
 570
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+3832,
+4778,
+5748,
+6718,
+7664,
+8622
 ]
+}
 },
 "472304153": {
 "name": "Burning Blessing Gloves",
@@ -7701,7 +9755,18 @@
 570
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+3832,
+4778,
+5748,
+6718,
+7664,
+8622
 ]
+}
 },
 "472404154": {
 "name": "Burning Blessing Boots",
@@ -7728,7 +9793,18 @@
 570
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+247,
+308,
+371,
+433,
+494,
+556
 ]
+}
 },
 "473105151": {
 "name": "Advent of the White Flames Necklace",
@@ -7755,7 +9831,18 @@
 118
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+3832,
+4778,
+5748,
+6718,
+7664,
+8622
 ]
+}
 },
 "473205152": {
 "name": "Advent of the White Flames Ring",
@@ -7782,7 +9869,18 @@
 118
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+3832,
+4778,
+5748,
+6718,
+7664,
+8622
 ]
+}
 },
 "473305153": {
 "name": "Advent of the White Flames Earrings",
@@ -7809,7 +9907,18 @@
 118
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+247,
+308,
+371,
+433,
+494,
+556
 ]
+}
 },
 "473405154": {
 "name": "Advent of the White Flames Bracelet",
@@ -7836,7 +9945,18 @@
 118
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+3832,
+4778,
+5748,
+6718,
+7664,
+8622
 ]
+}
 },
 "474105151": {
 "name": "Desires of the White Flames Necklace",
@@ -7863,7 +9983,18 @@
 589
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+3832,
+4778,
+5748,
+6718,
+7664,
+8622
 ]
+}
 },
 "474205152": {
 "name": "Desires of the White Flames Ring",
@@ -7890,7 +10021,18 @@
 589
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+3832,
+4778,
+5748,
+6718,
+7664,
+8622
 ]
+}
 },
 "474305153": {
 "name": "Desires of the White Flames Earrings",
@@ -7917,7 +10059,18 @@
 589
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+247,
+308,
+371,
+433,
+494,
+556
 ]
+}
 },
 "474405154": {
 "name": "Desires of the White Flames Bracelet",
@@ -7944,7 +10097,18 @@
 589
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+3832,
+4778,
+5748,
+6718,
+7664,
+8622
 ]
+}
 },
 "475105151": {
 "name": "Salvation of the White Flames Necklace",
@@ -7971,7 +10135,18 @@
 589
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+3832,
+4778,
+5748,
+6718,
+7664,
+8622
 ]
+}
 },
 "475205152": {
 "name": "Salvation of the White Flames Ring",
@@ -7998,7 +10173,18 @@
 589
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+3832,
+4778,
+5748,
+6718,
+7664,
+8622
 ]
+}
 },
 "475305153": {
 "name": "Salvation of the White Flames Earrings",
@@ -8025,7 +10211,18 @@
 589
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+247,
+308,
+371,
+433,
+494,
+556
 ]
+}
 },
 "475405154": {
 "name": "Salvation of the White Flames Bracelet",
@@ -8052,7 +10249,18 @@
 589
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+3832,
+4778,
+5748,
+6718,
+7664,
+8622
 ]
+}
 },
 "440101111": {
 "name": "Red-eyed Necklace",
@@ -8079,7 +10287,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+381,
+475
 ]
+}
 },
 "440101112": {
 "name": "Red-eyed Ring",
@@ -8106,7 +10321,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+381,
+475
 ]
+}
 },
 "440101113": {
 "name": "Red-eyed Earrings",
@@ -8133,7 +10355,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+29,
+36
 ]
+}
 },
 "440101114": {
 "name": "Red-eyed Bracelet",
@@ -8160,7 +10389,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+381,
+475
 ]
+}
 },
 "440201111": {
 "name": "Aquamarine Necklace",
@@ -8187,7 +10423,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+381,
+475
 ]
+}
 },
 "440201112": {
 "name": "Aquamarine Ring",
@@ -8214,7 +10457,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+381,
+475
 ]
+}
 },
 "440201113": {
 "name": "Aquamarine Earrings",
@@ -8241,7 +10491,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+29,
+36
 ]
+}
 },
 "440201114": {
 "name": "Aquamarine Bracelet",
@@ -8268,7 +10525,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+381,
+475
 ]
+}
 },
 "440301111": {
 "name": "Peridot Necklace",
@@ -8295,7 +10559,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+381,
+475
 ]
+}
 },
 "440301112": {
 "name": "Peridot Ring",
@@ -8322,7 +10593,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+381,
+475
 ]
+}
 },
 "440301113": {
 "name": "Peridot Earrings",
@@ -8349,7 +10627,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+29,
+36
 ]
+}
 },
 "440301114": {
 "name": "Peridot Bracelet",
@@ -8376,7 +10661,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+381,
+475
 ]
+}
 },
 "440401111": {
 "name": "Shining Star Necklace",
@@ -8403,7 +10695,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+381,
+475
 ]
+}
 },
 "440401112": {
 "name": "Shining Star Ring",
@@ -8430,7 +10729,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+381,
+475
 ]
+}
 },
 "440401113": {
 "name": "Shining Star Earrings",
@@ -8457,7 +10763,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+29,
+36
 ]
+}
 },
 "440401114": {
 "name": "Shining Star Bracelet",
@@ -8484,7 +10797,14 @@
 43
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+381,
+475
 ]
+}
 },
 "440501111": {
 "name": "Obsidian Necklace",
@@ -8511,7 +10831,14 @@
 22
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+381,
+475
 ]
+}
 },
 "440501112": {
 "name": "Obsidian Ring",
@@ -8538,7 +10865,14 @@
 22
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+381,
+475
 ]
+}
 },
 "440501113": {
 "name": "Obsidian Earrings",
@@ -8565,7 +10899,14 @@
 22
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+29,
+36
 ]
+}
 },
 "440501114": {
 "name": "Obsidian Bracelet",
@@ -8592,7 +10933,14 @@
 22
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+381,
+475
 ]
+}
 },
 "440101211": {
 "name": "Red-eyed Necklace",
@@ -8619,7 +10967,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+458,
+571
 ]
+}
 },
 "440101212": {
 "name": "Red-eyed Ring",
@@ -8646,7 +11001,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+458,
+571
 ]
+}
 },
 "440101213": {
 "name": "Red-eyed Earrings",
@@ -8673,7 +11035,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+39,
+49
 ]
+}
 },
 "440101214": {
 "name": "Red-eyed Bracelet",
@@ -8700,7 +11069,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+458,
+571
 ]
+}
 },
 "440201211": {
 "name": "Aquamarine Necklace",
@@ -8727,7 +11103,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+458,
+571
 ]
+}
 },
 "440201212": {
 "name": "Aquamarine Ring",
@@ -8754,7 +11137,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+458,
+571
 ]
+}
 },
 "440201213": {
 "name": "Aquamarine Earrings",
@@ -8781,7 +11171,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+39,
+49
 ]
+}
 },
 "440201214": {
 "name": "Aquamarine Bracelet",
@@ -8808,7 +11205,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+458,
+571
 ]
+}
 },
 "440301211": {
 "name": "Peridot Necklace",
@@ -8835,7 +11239,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+458,
+571
 ]
+}
 },
 "440301212": {
 "name": "Peridot Ring",
@@ -8862,7 +11273,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+458,
+571
 ]
+}
 },
 "440301213": {
 "name": "Peridot Earrings",
@@ -8889,7 +11307,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+39,
+49
 ]
+}
 },
 "440301214": {
 "name": "Peridot Bracelet",
@@ -8916,7 +11341,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+458,
+571
 ]
+}
 },
 "440401211": {
 "name": "Shining Star Necklace",
@@ -8943,7 +11375,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+458,
+571
 ]
+}
 },
 "440401212": {
 "name": "Shining Star Ring",
@@ -8970,7 +11409,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+458,
+571
 ]
+}
 },
 "440401213": {
 "name": "Shining Star Earrings",
@@ -8997,7 +11443,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+39,
+49
 ]
+}
 },
 "440401214": {
 "name": "Shining Star Bracelet",
@@ -9024,7 +11477,14 @@
 58
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+458,
+571
 ]
+}
 },
 "440501211": {
 "name": "Obsidian Necklace",
@@ -9051,7 +11511,14 @@
 29
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+458,
+571
 ]
+}
 },
 "440501212": {
 "name": "Obsidian Ring",
@@ -9078,7 +11545,14 @@
 29
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+458,
+571
 ]
+}
 },
 "440501213": {
 "name": "Obsidian Earrings",
@@ -9105,7 +11579,14 @@
 29
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+39,
+49
 ]
+}
 },
 "440501214": {
 "name": "Obsidian Bracelet",
@@ -9132,7 +11613,14 @@
 29
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+458,
+571
 ]
+}
 },
 "440101321": {
 "name": "Red-eyed Necklace",
@@ -9159,7 +11647,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+839,
+1047
 ]
+}
 },
 "440101322": {
 "name": "Red-eyed Ring",
@@ -9186,7 +11681,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+839,
+1047
 ]
+}
 },
 "440101323": {
 "name": "Red-eyed Earrings",
@@ -9213,7 +11715,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+57,
+71
 ]
+}
 },
 "440101324": {
 "name": "Red-eyed Bracelet",
@@ -9240,7 +11749,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+839,
+1047
 ]
+}
 },
 "440201321": {
 "name": "Aquamarine Necklace",
@@ -9267,7 +11783,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+839,
+1047
 ]
+}
 },
 "440201322": {
 "name": "Aquamarine Ring",
@@ -9294,7 +11817,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+839,
+1047
 ]
+}
 },
 "440201323": {
 "name": "Aquamarine Earrings",
@@ -9321,7 +11851,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+57,
+71
 ]
+}
 },
 "440201324": {
 "name": "Aquamarine Bracelet",
@@ -9348,7 +11885,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+839,
+1047
 ]
+}
 },
 "440301321": {
 "name": "Peridot Necklace",
@@ -9375,7 +11919,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+839,
+1047
 ]
+}
 },
 "440301322": {
 "name": "Peridot Ring",
@@ -9402,7 +11953,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+839,
+1047
 ]
+}
 },
 "440301323": {
 "name": "Peridot Earrings",
@@ -9429,7 +11987,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+57,
+71
 ]
+}
 },
 "440301324": {
 "name": "Peridot Bracelet",
@@ -9456,7 +12021,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+839,
+1047
 ]
+}
 },
 "440401321": {
 "name": "Shining Star Necklace",
@@ -9483,7 +12055,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+839,
+1047
 ]
+}
 },
 "440401322": {
 "name": "Shining Star Ring",
@@ -9510,7 +12089,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+839,
+1047
 ]
+}
 },
 "440401323": {
 "name": "Shining Star Earrings",
@@ -9537,7 +12123,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+57,
+71
 ]
+}
 },
 "440401324": {
 "name": "Shining Star Bracelet",
@@ -9564,7 +12157,14 @@
 83
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+839,
+1047
 ]
+}
 },
 "440501321": {
 "name": "Obsidian Necklace",
@@ -9591,7 +12191,14 @@
 42
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+839,
+1047
 ]
+}
 },
 "440501322": {
 "name": "Obsidian Ring",
@@ -9618,7 +12225,14 @@
 42
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+839,
+1047
 ]
+}
 },
 "440501323": {
 "name": "Obsidian Earrings",
@@ -9645,7 +12259,14 @@
 42
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+57,
+71
 ]
+}
 },
 "440501324": {
 "name": "Obsidian Bracelet",
@@ -9672,7 +12293,14 @@
 42
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+839,
+1047
 ]
+}
 },
 "440602121": {
 "name": "Viridescent Necklace",
@@ -9699,7 +12327,16 @@
 54
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "440602122": {
 "name": "Viridescent Ring",
@@ -9726,7 +12363,16 @@
 54
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "440602123": {
 "name": "Viridescent Earrings",
@@ -9753,7 +12399,16 @@
 54
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+69,
+86,
+104,
+122
 ]
+}
 },
 "440602124": {
 "name": "Viridescent Bracelet",
@@ -9780,7 +12435,16 @@
 54
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "440702121": {
 "name": "Gatekeeper's Necklace",
@@ -9807,7 +12471,16 @@
 54
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "440702122": {
 "name": "Gatekeeper's Ring",
@@ -9834,7 +12507,16 @@
 54
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "440702123": {
 "name": "Gatekeeper's Earrings",
@@ -9861,7 +12543,16 @@
 54
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+69,
+86,
+104,
+122
 ]
+}
 },
 "440702124": {
 "name": "Gatekeeper's Bracelet",
@@ -9888,7 +12579,16 @@
 54
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "440802121": {
 "name": "Behemoth Necklace",
@@ -9915,7 +12615,16 @@
 109
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "440802122": {
 "name": "Behemoth Ring",
@@ -9942,7 +12651,16 @@
 109
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "440802123": {
 "name": "Behemoth Earrings",
@@ -9969,7 +12687,16 @@
 109
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+69,
+86,
+104,
+122
 ]
+}
 },
 "440802124": {
 "name": "Behemoth Bracelet",
@@ -9996,7 +12723,16 @@
 109
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1075,
+1340,
+1612,
+1884
 ]
+}
 },
 "440602221": {
 "name": "Viridescent Necklace",
@@ -10023,7 +12759,16 @@
 84
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "440602222": {
 "name": "Viridescent Ring",
@@ -10050,7 +12795,16 @@
 84
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "440602223": {
 "name": "Viridescent Earrings",
@@ -10077,7 +12831,16 @@
 84
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+84,
+104,
+126,
+147
 ]
+}
 },
 "440602224": {
 "name": "Viridescent Bracelet",
@@ -10104,7 +12867,16 @@
 84
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "440702221": {
 "name": "Gatekeeper's Necklace",
@@ -10131,7 +12903,16 @@
 84
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "440702222": {
 "name": "Gatekeeper's Ring",
@@ -10158,7 +12939,16 @@
 84
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "440702223": {
 "name": "Gatekeeper's Earrings",
@@ -10185,7 +12975,16 @@
 84
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+84,
+104,
+126,
+147
 ]
+}
 },
 "440702224": {
 "name": "Gatekeeper's Bracelet",
@@ -10212,7 +13011,16 @@
 84
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "440802221": {
 "name": "Behemoth Necklace",
@@ -10239,7 +13047,16 @@
 169
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "440802222": {
 "name": "Behemoth Ring",
@@ -10266,7 +13083,16 @@
 169
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "440802223": {
 "name": "Behemoth Earrings",
@@ -10293,7 +13119,16 @@
 169
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+84,
+104,
+126,
+147
 ]
+}
 },
 "440802224": {
 "name": "Behemoth Bracelet",
@@ -10320,7 +13155,16 @@
 169
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1343,
+1675,
+2015,
+2355
 ]
+}
 },
 "440602331": {
 "name": "Viridescent Necklace",
@@ -10347,7 +13191,16 @@
 144
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "440602332": {
 "name": "Viridescent Ring",
@@ -10374,7 +13227,16 @@
 144
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "440602333": {
 "name": "Viridescent Earrings",
@@ -10401,7 +13263,16 @@
 144
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+106,
+132,
+159,
+185
 ]
+}
 },
 "440602334": {
 "name": "Viridescent Bracelet",
@@ -10428,7 +13299,16 @@
 144
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "440702331": {
 "name": "Gatekeeper's Necklace",
@@ -10455,7 +13335,16 @@
 144
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "440702332": {
 "name": "Gatekeeper's Ring",
@@ -10482,7 +13371,16 @@
 144
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "440702333": {
 "name": "Gatekeeper's Earrings",
@@ -10509,7 +13407,16 @@
 144
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+106,
+132,
+159,
+185
 ]
+}
 },
 "440702334": {
 "name": "Gatekeeper's Bracelet",
@@ -10536,7 +13443,16 @@
 144
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "440802331": {
 "name": "Behemoth Necklace",
@@ -10563,7 +13479,16 @@
 287
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "440802332": {
 "name": "Behemoth Ring",
@@ -10590,7 +13515,16 @@
 287
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "440802333": {
 "name": "Behemoth Earrings",
@@ -10617,7 +13551,16 @@
 287
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+106,
+132,
+159,
+185
 ]
+}
 },
 "440802334": {
 "name": "Behemoth Bracelet",
@@ -10644,7 +13587,16 @@
 287
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+1727,
+2154,
+2591,
+3029
 ]
+}
 },
 "440903131": {
 "name": "Beast Necklace",
@@ -10671,7 +13623,18 @@
 322
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "440903132": {
 "name": "Beast Ring",
@@ -10698,7 +13661,18 @@
 322
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "440903133": {
 "name": "Beast Earrings",
@@ -10725,7 +13699,18 @@
 322
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+136,
+169,
+204,
+238,
+272,
+306
 ]
+}
 },
 "440903134": {
 "name": "Beast Bracelet",
@@ -10752,7 +13737,18 @@
 322
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "441003131": {
 "name": "Royal Orc's Necklace",
@@ -10779,7 +13775,18 @@
 322
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "441003132": {
 "name": "Royal Orc's Ring",
@@ -10806,7 +13813,18 @@
 322
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "441003133": {
 "name": "Royal Orc's Earrings",
@@ -10833,7 +13851,18 @@
 322
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+136,
+169,
+204,
+238,
+272,
+306
 ]
+}
 },
 "441003134": {
 "name": "Royal Orc's Bracelet",
@@ -10860,7 +13889,18 @@
 322
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "441103131": {
 "name": "Skeleton Necklace",
@@ -10887,7 +13927,18 @@
 334
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "441103132": {
 "name": "Skeleton Ring",
@@ -10914,7 +13965,18 @@
 334
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "441103133": {
 "name": "Skeleton Earrings",
@@ -10941,7 +14003,18 @@
 334
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+136,
+169,
+204,
+238,
+272,
+306
 ]
+}
 },
 "441103134": {
 "name": "Skeleton Bracelet",
@@ -10968,7 +14041,18 @@
 334
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2220,
+2769,
+3331,
+3893,
+4441,
+4997
 ]
+}
 },
 "440903231": {
 "name": "Beast Necklace",
@@ -10995,7 +14079,18 @@
 358
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "440903232": {
 "name": "Beast Ring",
@@ -11022,7 +14117,18 @@
 358
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "440903233": {
 "name": "Beast Earrings",
@@ -11049,7 +14155,18 @@
 358
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+152,
+190,
+228,
+267,
+304,
+342
 ]
+}
 },
 "440903234": {
 "name": "Beast Bracelet",
@@ -11076,7 +14193,18 @@
 358
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "441003231": {
 "name": "Royal Orc's Necklace",
@@ -11103,7 +14231,18 @@
 358
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "441003232": {
 "name": "Royal Orc's Ring",
@@ -11130,7 +14269,18 @@
 358
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "441003233": {
 "name": "Royal Orc's Earrings",
@@ -11157,7 +14307,18 @@
 358
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+152,
+190,
+228,
+267,
+304,
+342
 ]
+}
 },
 "441003234": {
 "name": "Royal Orc's Bracelet",
@@ -11184,7 +14345,18 @@
 358
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "441103231": {
 "name": "Skeleton Necklace",
@@ -11211,7 +14383,18 @@
 371
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "441103232": {
 "name": "Skeleton Ring",
@@ -11238,7 +14421,18 @@
 371
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "441103233": {
 "name": "Skeleton Earrings",
@@ -11265,7 +14459,18 @@
 371
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+152,
+190,
+228,
+267,
+304,
+342
 ]
+}
 },
 "441103234": {
 "name": "Skeleton Bracelet",
@@ -11292,7 +14497,18 @@
 371
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2482,
+3095,
+3723,
+4351,
+4964,
+5585
 ]
+}
 },
 "440903341": {
 "name": "Beast Necklace",
@@ -11319,7 +14535,18 @@
 438
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "440903342": {
 "name": "Beast Ring",
@@ -11346,7 +14573,18 @@
 438
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "440903343": {
 "name": "Beast Earrings",
@@ -11373,7 +14611,18 @@
 438
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+184,
+229,
+276,
+322,
+368,
+414
 ]
+}
 },
 "440903344": {
 "name": "Beast Bracelet",
@@ -11400,7 +14649,18 @@
 438
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "441003341": {
 "name": "Royal Orc's Necklace",
@@ -11427,7 +14687,18 @@
 438
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "441003342": {
 "name": "Royal Orc's Ring",
@@ -11454,7 +14725,18 @@
 438
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "441003343": {
 "name": "Royal Orc's Earrings",
@@ -11481,7 +14763,18 @@
 438
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+184,
+229,
+276,
+322,
+368,
+414
 ]
+}
 },
 "441003344": {
 "name": "Royal Orc's Bracelet",
@@ -11508,7 +14801,18 @@
 438
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "441103341": {
 "name": "Skeleton Necklace",
@@ -11535,7 +14839,18 @@
 453
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "441103342": {
 "name": "Skeleton Ring",
@@ -11562,7 +14877,18 @@
 453
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "441103343": {
 "name": "Skeleton Earrings",
@@ -11589,7 +14915,18 @@
 453
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+184,
+229,
+276,
+322,
+368,
+414
 ]
+}
 },
 "441103344": {
 "name": "Skeleton Bracelet",
@@ -11616,7 +14953,18 @@
 453
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+2961,
+3692,
+4441,
+5191,
+5922,
+6662
 ]
+}
 },
 "476105251": {
 "name": "Queen's Brand Helmet",
@@ -11643,7 +14991,18 @@
 620
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+3875,
+4832,
+5813,
+6794,
+7751,
+8720
 ]
+}
 },
 "476105252": {
 "name": "Queen's Brand Body Armor",
@@ -11670,7 +15029,18 @@
 620
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+3875,
+4832,
+5813,
+6794,
+7751,
+8720
 ]
+}
 },
 "476105253": {
 "name": "Queen's Brand Gloves",
@@ -11697,7 +15067,18 @@
 620
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+3875,
+4832,
+5813,
+6794,
+7751,
+8720
 ]
+}
 },
 "476105254": {
 "name": "Queen's Brand Boots",
@@ -11724,7 +15105,18 @@
 620
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+250,
+312,
+376,
+439,
+501,
+564
 ]
+}
 },
 "477105251": {
 "name": "Bewitching Poison Necklace",
@@ -11751,7 +15143,18 @@
 638
 ]
 }
+],
+"main": {
+"stat": "MHPR",
+"values": [
+4006,
+4995,
+6009,
+7023,
+8012,
+9014
 ]
+}
 },
 "477105252": {
 "name": "Bewitching Poison Ring",
@@ -11778,7 +15181,18 @@
 638
 ]
 }
+],
+"main": {
+"stat": "ArmR",
+"values": [
+4006,
+4995,
+6009,
+7023,
+8012,
+9014
 ]
+}
 },
 "477105253": {
 "name": "Bewitching Poison Earrings",
@@ -11805,7 +15219,18 @@
 638
 ]
 }
+],
+"main": {
+"stat": "AddMMP",
+"values": [
+260,
+325,
+391,
+457,
+521,
+587
 ]
+}
 },
 "477105254": {
 "name": "Bewitching Poison Bracelet",
@@ -11832,7 +15257,18 @@
 638
 ]
 }
+],
+"main": {
+"stat": "AttR",
+"values": [
+4006,
+4995,
+6009,
+7023,
+8012,
+9014
 ]
+}
 }
 },
 "stats": {
@@ -11911,5 +15347,11 @@
 "351": "Goto Ryuji",
 "371": "Esil Radiru",
 "381": "Tawata Kanae"
+},
+"main_stats": {
+"23": "AddMMP",
+"6": "ArmR",
+"10": "MHPR",
+"3": "AttR"
 }
 }

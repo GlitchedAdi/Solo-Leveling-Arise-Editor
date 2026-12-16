@@ -15,7 +15,7 @@ A save editor for the single-player game **Solo Leveling: ARISE OVERDRIVE** on W
 | Gold and materials | Raises amounts, up to 99,999,999 gold and 99,999 of each material |
 | Shadows | Raises level, promotion and advancement to the maximum |
 | Hunter skills and advancement | Raises them to the maximum |
-| Artifacts | Gives both bonus stats the best roll the game allows |
+| Artifacts | Enhances them to the maximum level and gives both bonus stats the best roll the game allows |
 
 Paid DLC and items that can be moved to a Steam inventory are not offered.
 

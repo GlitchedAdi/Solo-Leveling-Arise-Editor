@@ -267,7 +267,12 @@ def list_upgrades(db):
     for r in db.run(f'SELECT * FROM {ART}'):
         x = UP['artifacts'].get(str(r[3]))
         if not x: continue
-        e, old, new = [], [], []
+        e, old, new = [], [], []; m, lv = x['main'], r[6]; top = len(m['values']) - 1
+        # enhancement only touches the level and the main stat, which has one fixed value per level
+        if UP['main_stats'].get(str(r[8])) == m['stat'] and 0 <= lv <= top and r[9] == m['values'][lv]:
+            n, show = MAIN_NAMES.get(m['stat'], 'Main stat'), (lambda v: f'{v / 100:g}%') if m['stat'].endswith('R') else (lambda v: f'{v:g}')
+            old += [f'Level +{lv}', f'{n} {show(r[9])}']; new += [f'Level +{top}', f"{n} {show(m['values'][top])}"]
+            if lv < top: e += [(ART, r[0], 6, top), (ART, r[0], 9, float(m['values'][top]))]
         for lim, k in zip(x['rolls'], (10, 14)):
             rng = lim.get(str(r[k]))
             if not rng or not rng[0] <= r[k + 1] <= rng[1]: break    # a roll this tool cannot explain: leave the artifact alone
@@ -278,6 +283,7 @@ def list_upgrades(db):
             out[f'art:{r[0]}'] = dict(name=x['name'], kind='art', type=x['type'], rarity=x['rarity'], who=who, now=', '.join(old), new=', '.join(new), edits=e)
     return out
 
+MAIN_NAMES = dict(MHPR='Main HP', AttR='Main attack', ArmR='Main defense', AddMHP='Main HP', AddAtt='Main attack', AddArm='Main defense', AddMMP='Main MP')
 STAT_NAMES = dict(AddAtt='Attack', AddArm='Defense', AddMHP='HP', Critical='Crit rate', CriDam='Crit damage', ArmPen='Def. penetration', Precision='Precision', CoolRedu='Cooldown', Dam='Damage',
     HealIncreP='Healing given', ReceiveHealIncreP='Healing received', ElementDamFireP='Fire', ElementDamWaterP='Water', ElementDamWindP='Wind', ElementDamLightP='Light', ElementDamDarknessP='Dark')
 
@@ -317,7 +323,7 @@ def make_copy(source, steam_id, chosen, out_dir, cosmetics=(), amounts=None, upg
             edits = {}
             for t, i, k, v in (e for u in ups for e in u['edits']):
                 cols = {CHARS: CHAR_COLS, CHAR2: CHAR2_COLS, SKILL: SKILL_COLS, ART: ART_COLS}[t]
-                db.run(f'UPDATE {t} SET {cols[k]}={"CAST(? AS REAL)" if t == ART else "?"} WHERE {cols[0]}=?', (int(v), i))
+                db.run(f'UPDATE {t} SET {cols[k]}={"CAST(? AS REAL)" if type(v) is float else "?"} WHERE {cols[0]}=?', (int(v), i))
                 if db.L.sqlite3_changes(db.h) != 1: raise ToolError('An upgrade matched more than one record. Nothing was changed.')
                 edits.setdefault(t, {}).setdefault(i, {})[k] = v
             for t, e in edits.items():

@@ -25,7 +25,7 @@ PAGES = {   # key: (title, what it does)
     'shadow': ('Shadows', 'Tick a shadow to raise it to its highest level and promotion.'),
     'skill': ('Hunter skills', "Tick a hunter to raise all of their skills to the highest level."),
     'adv': ('Advancement', 'Tick a hunter to take them to the last advancement step.'),
-    'art': ('Artifacts', 'Tick an artifact to give both bonus stats the best roll the game allows.')}
+    'art': ('Artifacts', 'Tick an artifact to enhance it fully and give both bonus stats the best roll the game allows.')}
 WORDS = {'TwoHanded': 'Two-handed', 18: 'Icons', 19: 'Borders', 17: 'Backgrounds', 54: 'Profile cards'}
 KINDS = {'Crafting': 'Crafting', 'Rune Craft': 'Crafting', 'Potion': 'Crafting', 'Hunter Skill Up': 'Hunters', 'Hunter Upgrade': 'Hunters', 'Artifact Enhance': 'Artifacts', 'Artifact Enchant': 'Artifacts',
          'Shadow Upgrade': 'Shadows', 'Shadow Essence': 'Shadows', 'Shadow Level': 'Shadows'}
@@ -51,7 +51,8 @@ def pretty(line):
 def changes(now, new):
     """'level 15, promotion 0' and 'level 50, promotion 3' become 'Level 15 → 50, promotion 0 → 3'; unchanged parts are left out."""
     out = [f'{a} → {b.rsplit(" ", 1)[1]}' for a, b in zip(now.split(', '), new.split(', ')) if a != b]
-    return ', '.join(out)[:1].upper() + ', '.join(out)[1:]
+    main = [x for x in out if x.startswith(('Level +', 'Main '))]; rest = [x for x in out if x not in main]      # artifacts: enhancement on its own line
+    text = '\n'.join(', '.join(x) for x in (main, rest) if x); return text[:1].upper() + text[1:]
 
 def when(path): return time.strftime('%d %b, %H:%M', time.localtime(Path(path).stat().st_mtime))
 
@@ -284,7 +285,7 @@ class Window(QMainWindow):
         mats = [r['key'] for r in ok('material') if r['info'] == 'You have none']; gold = ok('material')[:1]; n = lambda x, one, many: f'{len(x)} {one if len(x) == 1 else many}'
         return [('Max my hunters and shadows', f"Skills, advancement and shadow levels. {n(up, 'upgrade', 'upgrades')} left.", {k: True for k in up}),
                 ('Upgrade my weapons', f"Swap each weapon you own for its best version. {n(best, 'weapon', 'weapons')} left.", {k: True for k in best.values()}),
-                ('Perfect the artifacts I wear', f"Give both bonus stats the best roll. {n(art, 'artifact', 'artifacts')} left.", {k: True for k in art}),
+                ('Perfect the artifacts I wear', f"Enhance them fully, with the best bonus stats. {n(art, 'artifact', 'artifacts')} left.", {k: True for k in art}),
                 ('Get every missing material', f"Adds 999 of each one you have none of. {n(mats, 'material', 'materials')} missing.", {k: 999 for k in mats}),
                 ('Fill up my gold', f"From {self.data['now'].get(E.GOLD, 0):,} to the game's limit of {E.GOLD_MAX:,}.", {g['key']: E.GOLD_MAX for g in gold if g['key'] == f'm{E.GOLD}'})]
 
