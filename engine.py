@@ -56,6 +56,8 @@ SHADOW_LEVEL, SHADOW_PROMO, ADV_MAX, ADV_LEVEL = 50, 3, 9, 50   # ADV_LEVEL: lev
 POINTS = {2: ('Stat points', 'c_c982c144a0', None), 3: ('Combat skill points', 'c_418025e253', 'SkillPoint'), 4: ('Weapon skill points', 'c_ac7e41767f', 'WeaponPoint'), 5: ("Monarch skill points", 'c_a9d19edb77', 'SpecialPoint'),
           6: ('[Identity] Skill Scroll', 'c_8ecb8b7c8e', 'IdentityPoint')}
 UNLOCKS, UNLOCK_COL = 'tb_5728192105', 'c_a50dcb42a2'      # features the story has opened so far
+# Each stat starts at 1, so the game shows one more than the save holds. Order proven by spending 1 to 5 points in the game.
+BASE = {11: ('Strength', 'c_7e92e023a5'), 12: ('Vitality', 'c_1c77e26632'), 13: ('Agility', 'c_b91b1c4561'), 14: ('Intelligence', 'c_3cd914b873'), 15: ('Sense', 'c_795582f14f')}
 STATS, STAT_MAX = ['c_7e92e023a5', 'c_1c77e26632', 'c_b91b1c4561', 'c_3cd914b873', 'c_795582f14f'], 999      # the game's stat table ends at 999
 PRESET_COLS = ['c_1692f32794', 'c_bc37480bfc', 'c_d4f6740b9b', *STATS] + [p[1] for p in POINTS.values()]
 
@@ -250,7 +252,8 @@ def _points(db):
             room = UP['tree_cost'][kind] - earned.pop()
         else: room = STAT_MAX * len(STATS) - max(r[col] + sum(r[s] for s in STATS) for r in rows)
         out[i] = active[0][col]; out['cap', i] = out[i] + max(room, 0)
-    return out
+    for i, (_, col) in BASE.items(): out[i], out['cap', i] = active[0][col] + 1, STAT_MAX
+    out['profile'] = active[0]['c_1692f32794'] + 1; return out
 
 def _trees(db):
     """Return {key: entry} for Jinwoo's skill trees; 'fill' = [(skill id, record id or None, is active skill, top level, points needed)] for the loadout in use."""
@@ -273,7 +276,7 @@ def check_amounts(now, want):
     out = []
     for i, n in sorted(want.items()):
         name, cap = ('Gold', GOLD_MAX) if i == GOLD else (MATERIALS[i]['name'], MATERIAL_MAX) if i in MATERIALS else (None, 0)
-        if i in POINTS and i in now: name, cap = POINTS[i][0], now['cap', i]
+        if ('cap', i) in now: name, cap = (POINTS.get(i) or BASE[i])[0], now['cap', i]
         if not name: raise ToolError(f'{i} is not a material this tool offers.')
         if type(n) is not int or not 0 < n <= cap: raise ToolError(f'{name} must be between 1 and {cap:,}.')
         if n <= now.get(i, 0): raise ToolError(f'You already have {now[i]:,} {name}. Amounts can only be raised.')
@@ -388,6 +391,12 @@ def make_copy(source, steam_id, chosen, out_dir, cosmetics=(), amounts=None, upg
                     for t, cols in [(LOADOUT, loadout_cols)] + [(WALLET, wallet_cols)] * bool(kind):
                         k = cols.index(col); db.run(f'UPDATE {t} SET {col}={col}+?', (count - had,))
                         want[t] = Counter(r[:k] + (r[k] + count - had,) + r[k + 1:] for r in want[t].elements())
+                elif i in BASE:
+                    # spend the profile's own stat points first; what is missing is given to every profile, as the game does
+                    k, p, on = loadout_cols.index(BASE[i][1]), loadout_cols.index(POINTS[2][1]), loadout_cols.index('c_bc37480bfc'); cost = count - had
+                    extra = max(0, cost - next(r[p] for r in want[LOADOUT].elements() if r[on] == 1))
+                    db.run(f'UPDATE {LOADOUT} SET {POINTS[2][1]}={POINTS[2][1]}+?', (extra,)); db.run(f'UPDATE {LOADOUT} SET {POINTS[2][1]}={POINTS[2][1]}-?, {BASE[i][1]}={BASE[i][1]}+? WHERE c_bc37480bfc=1', (cost, cost))
+                    want[LOADOUT] = Counter(tuple(v + (extra - cost * (r[on] == 1)) * (x == p) + cost * (x == k and r[on] == 1) if x in (k, p) else v for x, v in enumerate(r)) for r in want[LOADOUT].elements())
                 elif had is not None:
                     db.run(f'UPDATE {BAG} SET c_8eb30bb564=? WHERE c_4ec2cde1a1=? AND c_29b96fe9bd=?', (count, i, BAG_MATERIAL))
                     want[BAG] = Counter(r[:4] + (count,) + r[5:] if r[3] == i and r[2] == BAG_MATERIAL else r for r in want[BAG].elements())

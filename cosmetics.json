@@ -1763,5 +1763,447 @@
 "source": "Gate drop",
 "owner": 1,
 "rarity": "Mythical"
+},
+{
+"id": 201003,
+"kind": "costume",
+"name": "Incapable of Evaluation",
+"source": "Not given out by the game",
+"owner": 1,
+"rarity": "Rare"
+},
+{
+"id": 201013,
+"kind": "costume",
+"name": "Summer Vacation",
+"source": "Not given out by the game",
+"owner": 1,
+"rarity": "Epic"
+},
+{
+"id": 211020,
+"kind": "costume",
+"name": "Scorching Sun",
+"source": "Not given out by the game",
+"owner": 11,
+"rarity": "Epic"
+},
+{
+"id": 211021,
+"kind": "costume",
+"name": "[Stellar] Scorching Sun",
+"source": "Not given out by the game",
+"owner": 11,
+"rarity": "Mythical"
+},
+{
+"id": 211022,
+"kind": "costume",
+"name": "[Refreshing] Scorching Sun",
+"source": "Not given out by the game",
+"owner": 11,
+"rarity": "Epic"
+},
+{
+"id": 211023,
+"kind": "costume",
+"name": "[Cheerful] Scorching Sun",
+"source": "Not given out by the game",
+"owner": 11,
+"rarity": "Epic"
+},
+{
+"id": 391020,
+"kind": "costume",
+"name": "Lazy Break",
+"source": "Not given out by the game",
+"owner": 191,
+"rarity": "Legendary"
+},
+{
+"id": 391021,
+"kind": "costume",
+"name": "[Elegant] Lazy Break",
+"source": "Not given out by the game",
+"owner": 191,
+"rarity": "Legendary"
+},
+{
+"id": 391022,
+"kind": "costume",
+"name": "[Refreshing] Lazy Break",
+"source": "Not given out by the game",
+"owner": 191,
+"rarity": "Legendary"
+},
+{
+"id": 391023,
+"kind": "costume",
+"name": "[Passionate] Lazy Break",
+"source": "Not given out by the game",
+"owner": 191,
+"rarity": "Mythical"
+},
+{
+"id": 401010,
+"kind": "costume",
+"name": "Sizzling Summer",
+"source": "Not given out by the game",
+"owner": 201,
+"rarity": "Legendary"
+},
+{
+"id": 401011,
+"kind": "costume",
+"name": "[Exciting] Sizzling Summer",
+"source": "Not given out by the game",
+"owner": 201,
+"rarity": "Legendary"
+},
+{
+"id": 401012,
+"kind": "costume",
+"name": "[Stellar] Sizzling Summer",
+"source": "Not given out by the game",
+"owner": 201,
+"rarity": "Mythical"
+},
+{
+"id": 401013,
+"kind": "costume",
+"name": "[Cheerful] Sizzling Summer",
+"source": "Not given out by the game",
+"owner": 201,
+"rarity": "Legendary"
+},
+{
+"id": 381010,
+"kind": "costume",
+"name": "Summer Night Dream",
+"source": "Not given out by the game",
+"owner": 181,
+"rarity": "Legendary"
+},
+{
+"id": 381011,
+"kind": "costume",
+"name": "[Refreshing] Summer Night Dream",
+"source": "Not given out by the game",
+"owner": 181,
+"rarity": "Legendary"
+},
+{
+"id": 381012,
+"kind": "costume",
+"name": "[Passionate] Summer Night Dream",
+"source": "Not given out by the game",
+"owner": 181,
+"rarity": "Legendary"
+},
+{
+"id": 381013,
+"kind": "costume",
+"name": "[Lily] Summer Night Dream",
+"source": "Not given out by the game",
+"owner": 181,
+"rarity": "Mythical"
+},
+{
+"id": 451010,
+"kind": "costume",
+"name": "Seaside Spirit",
+"source": "Not given out by the game",
+"owner": 251,
+"rarity": "Legendary"
+},
+{
+"id": 451011,
+"kind": "costume",
+"name": "[Refreshing] Seaside Spirit",
+"source": "Not given out by the game",
+"owner": 251,
+"rarity": "Legendary"
+},
+{
+"id": 451012,
+"kind": "costume",
+"name": "[Fire] Seaside Spirit",
+"source": "Not given out by the game",
+"owner": 251,
+"rarity": "Mythical"
+},
+{
+"id": 451013,
+"kind": "costume",
+"name": "[Stellar] Seaside Spirit",
+"source": "Not given out by the game",
+"owner": 251,
+"rarity": "Legendary"
+},
+{
+"id": 491010,
+"kind": "costume",
+"name": "Summer Break",
+"source": "Not given out by the game",
+"owner": 291,
+"rarity": "Legendary"
+},
+{
+"id": 491011,
+"kind": "costume",
+"name": "[Stellar] Summer Break",
+"source": "Not given out by the game",
+"owner": 291,
+"rarity": "Legendary"
+},
+{
+"id": 491012,
+"kind": "costume",
+"name": "[Wave] Summer Break",
+"source": "Not given out by the game",
+"owner": 291,
+"rarity": "Mythical"
+},
+{
+"id": 491013,
+"kind": "costume",
+"name": "[Innocence] Summer Break",
+"source": "Not given out by the game",
+"owner": 291,
+"rarity": "Legendary"
+},
+{
+"id": 601186,
+"kind": "costume",
+"name": "The Perfect Vacation",
+"source": "Not given out by the game",
+"owner": 1,
+"rarity": "Epic",
+"part": "hairstyle"
+},
+{
+"id": 611016,
+"kind": "costume",
+"name": "Sunlike Brilliance",
+"source": "Not given out by the game",
+"owner": 11,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 611017,
+"kind": "costume",
+"name": "[Stellar] Sunlike Brilliance",
+"source": "Not given out by the game",
+"owner": 11,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 611018,
+"kind": "costume",
+"name": "[Refreshing] Sunlike Brilliance",
+"source": "Not given out by the game",
+"owner": 11,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 611019,
+"kind": "costume",
+"name": "[Cheerful] Sunlike Brilliance",
+"source": "Not given out by the game",
+"owner": 11,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 791016,
+"kind": "costume",
+"name": "Lazy Summer",
+"source": "Not given out by the game",
+"owner": 191,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 791017,
+"kind": "costume",
+"name": "[Elegant] Lazy Summer",
+"source": "Not given out by the game",
+"owner": 191,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 791018,
+"kind": "costume",
+"name": "[Refreshing] Lazy Summer",
+"source": "Not given out by the game",
+"owner": 191,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 791019,
+"kind": "costume",
+"name": "[Passionate] Lazy Summer",
+"source": "Not given out by the game",
+"owner": 191,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 801016,
+"kind": "costume",
+"name": "Blazing Kickoff",
+"source": "Not given out by the game",
+"owner": 201,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 801017,
+"kind": "costume",
+"name": "[Exciting] Blazing Kickoff",
+"source": "Not given out by the game",
+"owner": 201,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 801018,
+"kind": "costume",
+"name": "[Stellar] Blazing Kickoff",
+"source": "Not given out by the game",
+"owner": 201,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 801019,
+"kind": "costume",
+"name": "[Cheerful] Blazing Kickoff",
+"source": "Not given out by the game",
+"owner": 201,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 781016,
+"kind": "costume",
+"name": "Summer Night Echoes",
+"source": "Not given out by the game",
+"owner": 181,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 781017,
+"kind": "costume",
+"name": "[Refreshing] Summer Night Echoes",
+"source": "Not given out by the game",
+"owner": 181,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 781018,
+"kind": "costume",
+"name": "[Passionate] Summer Night Echoes",
+"source": "Not given out by the game",
+"owner": 181,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 781019,
+"kind": "costume",
+"name": "[Lily-like] Summer Night Echoes",
+"source": "Not given out by the game",
+"owner": 181,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 891016,
+"kind": "costume",
+"name": "Her Summer",
+"source": "Not given out by the game",
+"owner": 291,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 891017,
+"kind": "costume",
+"name": "[Stellar] Her Summer",
+"source": "Not given out by the game",
+"owner": 291,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 891018,
+"kind": "costume",
+"name": "[Oceanic] Her Summer",
+"source": "Not given out by the game",
+"owner": 291,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 891019,
+"kind": "costume",
+"name": "[Innocent] Her Summer",
+"source": "Not given out by the game",
+"owner": 291,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 851016,
+"kind": "costume",
+"name": "Sun-kissed Beach",
+"source": "Not given out by the game",
+"owner": 251,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 851017,
+"kind": "costume",
+"name": "[Refreshing] Sun-kissed Beach",
+"source": "Not given out by the game",
+"owner": 251,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 851018,
+"kind": "costume",
+"name": "[Blazing] Sun-kissed Beach",
+"source": "Not given out by the game",
+"owner": 251,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 851019,
+"kind": "costume",
+"name": "[Stellar] Sun-kissed Beach",
+"source": "Not given out by the game",
+"owner": 251,
+"rarity": "Legendary",
+"part": "hairstyle"
+},
+{
+"id": 2001012,
+"kind": "costume",
+"name": "[Passionate] Chain Mask",
+"source": "Not given out by the game",
+"owner": 1,
+"rarity": "Epic",
+"part": "face accessory"
 }
 ]

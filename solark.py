@@ -10,6 +10,7 @@ from PyQt6.QtWidgets import (QAbstractItemView, QApplication, QButtonGroup, QChe
 import engine as E
 import slots as L
 
+VERSION = '1.0.0'
 HERE = Path(__file__).resolve().parent
 TEXT, MUTED, DIM = '#ECE8F5', '#A59DB8', '#7F7892'
 RARITY = {'Common': '#B9B3C8', 'Rare': '#7FB2FF', 'Epic': '#F08BE6', 'Legendary': '#F2B45C', 'Mythical': '#FF7F7F',
@@ -17,12 +18,12 @@ RARITY = {'Common': '#B9B3C8', 'Rare': '#7FB2FF', 'Epic': '#F08BE6', 'Legendary'
 PAGES = {   # key: (title, what it does)
     'home': ('Home', ''),
     'weapon': ('Weapons', 'Tick a weapon to get it. If you own a weaker version, it is swapped and stays equipped.'),
-    'costume': ('Outfits', 'Tick an outfit to add it to your wardrobe.'),
+    'costume': ('Outfits and hair', 'Tick an outfit, hairstyle or face accessory to add it to your wardrobe.'),
     'emote': ('Emotes', 'Tick an emote to add it to your collection.'),
     'profile': ('Profile items', 'Tick an icon, border or background to use it on your profile.'),
     'title': ('Titles', 'Tick a title to add it to your collection.'),
     'material': ('Gold and materials', 'Tick an item, then type how many you want to have. Amounts can only go up.'),
-    'jinwoo': ('Sung Jinwoo', 'Tick the points you want, then spend them in the game on his stats and skill tree pages.'),
+    'jinwoo': ('Sung Jinwoo', 'Type the stat you want to see in the game, or add points and spend them there yourself.'),
     'tree': ('Skill trees', 'Tick a tree to learn all of its skills. Points you have are used first, and Solark adds the rest.'),
     'shadow': ('Shadows', 'Tick a shadow to raise it to its highest level and promotion.'),
     'skill': ('Hunter skills', "Tick a hunter to raise all of their skills to the highest level."),
@@ -30,7 +31,8 @@ PAGES = {   # key: (title, what it does)
     'art': ('Artifacts', 'Tick an artifact to enhance it fully and give both bonus stats the best roll the game allows.')}
 WORDS = {'TwoHanded': 'Two-handed', 18: 'Icons', 19: 'Borders', 17: 'Backgrounds', 54: 'Profile cards'}
 POINT_USE = {2: 'For his basic stats', 3: 'For the Assassin, Duelist, Elementalist and Ruler trees', 4: 'For the weapon trees: Sword, Dagger, Bow and the rest', 5: "For Physique and Monarch's Awakening", 6: 'Each one unlocks the Overdrive skill of one combat tree'}
-AMOUNTS = ('material', 'jinwoo')
+STAT_USE = {11: 'Raises attack and damage', 12: 'Raises HP and defense', 13: 'Raises crit rate and crit damage', 14: 'Raises MP and MP recovery', 15: 'Raises precision'}
+AMOUNTS, JINWOO = ('material', 'jinwoo'), {**E.BASE, **E.POINTS}
 KINDS = {'Crafting': 'Crafting', 'Rune Craft': 'Crafting', 'Potion': 'Crafting', 'Hunter Skill Up': 'Hunters', 'Hunter Upgrade': 'Hunters', 'Artifact Enhance': 'Artifacts', 'Artifact Enchant': 'Artifacts',
          'Shadow Upgrade': 'Shadows', 'Shadow Essence': 'Shadows', 'Shadow Level': 'Shadows'}
 UPGRADES = ('shadow', 'skill', 'adv', 'art')
@@ -121,7 +123,7 @@ class Window(QMainWindow):
         s = QFrame(); s.setObjectName('side'); s.setFixedWidth(226); v = QVBoxLayout(s); v.setContentsMargins(12, 18, 12, 12); v.setSpacing(2)
         r = self.devicePixelRatioF(); n = int(42 * r); pic = QLabel()
         p = QPixmap(str(HERE / 'solark_mark.png')).scaled(n, n, Qt.AspectRatioMode.KeepAspectRatio, Qt.TransformationMode.SmoothTransformation); p.setDevicePixelRatio(r); pic.setPixmap(p)
-        top = QHBoxLayout(); top.addWidget(pic); top.addSpacing(4); top.addWidget(label('Solark', 'brand')); top.addStretch(); v.addLayout(top)
+        top = QHBoxLayout(); top.addWidget(pic); top.addSpacing(4); top.addWidget(label('Solark', 'brand')); top.addSpacing(4); top.addWidget(label(f'v{VERSION}', 'version')); top.addStretch(); v.addLayout(top)
         self.navs, role, off = {}, Qt.ItemDataRole.UserRole, Qt.ScrollBarPolicy.ScrollBarAlwaysOff
         for g, kinds in GROUPS:
             v.addWidget(label(g, 'group')) if g else v.addSpacing(8); n = QListWidget(); n.setObjectName('nav'); n.setItemDelegate(NavCell(n)); n.setFixedHeight(31 * len(kinds) + 2); n.setHorizontalScrollBarPolicy(off); n.setVerticalScrollBarPolicy(off); v.addWidget(n)
@@ -247,7 +249,7 @@ class Window(QMainWindow):
         self.work('Loading...', lambda: E.read_owned(path, sid) + (E.read_amounts(path, sid), E.read_upgrades(path, sid)), done)
 
     # ---------- the list ----------
-    def cap(self, i): return self.data['now']['cap', i] if i in E.POINTS else E.GOLD_MAX if i == E.GOLD else E.MATERIAL_MAX
+    def cap(self, i): return self.data['now']['cap', i] if i in JINWOO else E.GOLD_MAX if i == E.GOLD else E.MATERIAL_MAX
 
     def rows(self, kind):
         """Return the items of a category: key, name, sub (detail line), tag (grade or rarity), info (what happens), ok (can be picked), group (sub-category)."""
@@ -267,8 +269,8 @@ class Window(QMainWindow):
             have = d['now'].get(E.GOLD, 0); add(f'm{E.GOLD}', 'Gold', 'Currency', '', f'You have {have:,}', have < E.GOLD_MAX, 'Gold')
             for m in sorted(E.MATERIALS.values(), key=lambda m: (d['now'].get(m['id'], 0), m['name'])): have, g = d['now'].get(m['id'], 0), KINDS.get(m['group'], 'Other'); add(f"m{m['id']}", m['name'], f'For {g.lower()}', m['rarity'], f'You have {have:,}' if have else 'You have none', have < E.MATERIAL_MAX, g)
         elif kind == 'jinwoo':
-            for i, (name, _, _) in E.POINTS.items():
-                if i in d['now']: add(f'm{i}', name, POINT_USE[i], '', f"{d['now'][i]:,} left to spend", d['now'][i] < self.cap(i), '')
+            for i, x in JINWOO.items():
+                if i in d['now']: add(f'm{i}', x[0], POINT_USE.get(i, STAT_USE.get(i)), '', f"{d['now'][i]:,} left to spend" if i in E.POINTS else f"{d['now'][i]:,} now", d['now'][i] < self.cap(i), 'Points to spend' if i in E.POINTS else 'Stats')
         elif kind == 'tree':
             for k, u in d['ups'].items():
                 if u['kind'] == 'tree': add(k, u['name'], ' and '.join(u['parts']), '', 'Opens later in the story' if u['locked'] else f"{u['now']}" if u['edits'] else 'All skills learned', bool(u['edits']), u['group'])
@@ -278,8 +280,8 @@ class Window(QMainWindow):
                 who = 'Sung Jinwoo' if c.get('owner') == 1 else E.UP['hunters'].get(str(c.get('owner')), 'Other'); s, ok = 'New', True
                 if c['id'] in d['have']: s, ok = 'You have this', False
                 elif kind == 'costume' and c['owner'] not in d['chars']: s, ok = f'You need {who} first', False
-                src = 'From: ' + c['source'] if c['source'] else ''
-                add(c['id'], c['name'], f'{who}. {src}' if kind == 'costume' else src, c['rarity'], s, ok, who if kind == 'costume' else WORDS.get(c.get('code'), 'Other') if kind == 'profile' else '')
+                src = c['source'] if c['source'].startswith('Not ') else 'From: ' + c['source'] if c['source'] else ''
+                add(c['id'], c['name'], f"{who}, {c.get('part', 'outfit')}. {src}" if kind == 'costume' else src, c['rarity'], s, ok, who if kind == 'costume' else WORDS.get(c.get('code'), 'Other') if kind == 'profile' else '')
             out.sort(key=lambda r: not r['ok'])
         else:
             for k, u in sorted(d['ups'].items(), key=lambda x: (not x[1]['edits'], x[1].get('who') != 'Sung Jinwoo', not x[1].get('who'), x[1].get('who', ''), x[1]['name'])):
@@ -322,7 +324,7 @@ class Window(QMainWindow):
         self.switching = False
         if not self.data: return
         if kind == 'home': return self.show_home()
-        self.stack.setCurrentIndex(1); self.title.setText(PAGES[kind][0]); self.about.setText(PAGES[kind][1]); self.all.setVisible(kind not in ('weapon', *AMOUNTS)); self.group = ''
+        self.stack.setCurrentIndex(1); self.title.setText(PAGES[kind][0]); self.about.setText(PAGES[kind][1] + (f" This changes profile {self.data['now']['profile']}, the one you use in the game." if kind in ('jinwoo', 'tree') and 'profile' in self.data['now'] else '')); self.all.setVisible(kind not in ('weapon', *AMOUNTS)); self.group = ''
         self.hide_box.setText('Hide what is full' if kind == 'material' else 'Hide what is maxed' if kind in ('tree', *UPGRADES) else 'Hide what I have')
         self.q.blockSignals(True); self.q.clear(); self.q.blockSignals(False); self.make_chips(); self.fill(); self.table.scrollToTop()
 
@@ -370,7 +372,7 @@ class Window(QMainWindow):
         if not self.shown[r]['ok']: return
         if key in self.sel: del self.sel[key]
         elif key == 'm6': self.sel[key] = self.data['now'][6] + 1
-        elif self.kind == 'jinwoo': i = int(key[1:]); self.sel[key] = self.cap(i) if E.POINTS[i][2] else min(self.cap(i), self.data['now'][i] + 500)
+        elif self.kind == 'jinwoo': i = int(key[1:]); self.sel[key] = min(self.cap(i), self.data['now'][i] + 100) if i in E.BASE else self.cap(i) if E.POINTS[i][2] else min(self.cap(i), self.data['now'][i] + 500)
         elif self.kind == 'material': i = int(key[1:]); self.sel[key] = self.cap(i) if i == E.GOLD or self.data['now'].get(i, 0) >= 9999 else 9999
         else:
             if self.kind == 'weapon':      # only one version of each weapon
@@ -393,7 +395,7 @@ class Window(QMainWindow):
 
     def belongs(self, key, kind):
         if kind == 'weapon': return key in E.WEAPONS
-        if kind in AMOUNTS: return str(key)[0] == 'm' and (int(key[1:]) in E.POINTS) == (kind == 'jinwoo')
+        if kind in AMOUNTS: return str(key)[0] == 'm' and (int(key[1:]) in JINWOO) == (kind == 'jinwoo')
         if kind in E.COS: return key in E.COSMETICS and E.COSMETICS[key]['kind'] == kind
         return str(key).startswith(kind + ':')
 
@@ -454,7 +456,8 @@ class Window(QMainWindow):
         self.ask('How Solark works', '1.  Pick what you want: use a shortcut on Home, or tick items in a category.\n2.  Close the game.\n3.  Choose Review and apply.\n4.  Start the game and enjoy.\n\n'
                  "Your whole save is backed up before every change. If you don't like the result, choose Undo last change.\n\n"
                  'Paid DLC and items that can be moved to your Steam inventory are not offered.\n\n'
-                 "Solark is a fan-made tool for your own single-player save. It is not made or supported by the game's developers.", (('Got it', 1),))
+                 "Solark is a fan-made tool for your own single-player save. It is not made or supported by the game's developers.\n\n"
+                 f'Version {VERSION}. Free and open source (GPL-3): github.com/GlitchedAdi/Solo-Leveling-Arise-Editor', (('Got it', 1),))
 
 
 def main():

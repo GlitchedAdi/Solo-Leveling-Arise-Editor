@@ -2,7 +2,7 @@
 QMainWindow, QDialog, #page { background: #100E17; }
 #side { background: #0B0910; border-right: 1px solid #241F31; }
 #brand { font-size: 21px; font-weight: 600; } #h1 { font-size: 24px; font-weight: 600; } #h2 { font-size: 18px; font-weight: 600; }
-#muted { color: #A59DB8; } #group { color: #9890AD; font-size: 12px; padding: 10px 0 2px 12px; }
+#muted { color: #A59DB8; } #version { color: #7F7892; font-size: 12px; padding-top: 6px; } #group { color: #9890AD; font-size: 12px; padding: 10px 0 2px 12px; }
 #nav { background: transparent; border: none; outline: none; }
 #nav::item { height: 31px; padding: 0 12px; border-radius: 6px; } #nav::item:hover { background: #17141F; } #nav::item:selected { background: #2A2140; color: #FFFFFF; }
 QPushButton { background: #211D2E; border: 1px solid #352E49; border-radius: 6px; padding: 8px 14px; }
