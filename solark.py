@@ -22,15 +22,18 @@ PAGES = {   # key: (title, what it does)
     'profile': ('Profile items', 'Tick an icon, border or background to use it on your profile.'),
     'title': ('Titles', 'Tick a title to add it to your collection.'),
     'material': ('Gold and materials', 'Tick an item, then type how many you want to have. Amounts can only go up.'),
+    'jinwoo': ('Sung Jinwoo', 'Tick the points you want, then spend them in the game on his stats and skill tree pages.'),
     'shadow': ('Shadows', 'Tick a shadow to raise it to its highest level and promotion.'),
     'skill': ('Hunter skills', "Tick a hunter to raise all of their skills to the highest level."),
     'adv': ('Advancement', 'Tick a hunter to take them to the last advancement step.'),
     'art': ('Artifacts', 'Tick an artifact to enhance it fully and give both bonus stats the best roll the game allows.')}
 WORDS = {'TwoHanded': 'Two-handed', 18: 'Icons', 19: 'Borders', 17: 'Backgrounds', 54: 'Profile cards'}
+POINT_USE = {2: 'For his basic stats', 3: 'For the Assassin, Duelist, Elementalist and Ruler trees', 4: 'For the weapon trees: Sword, Dagger, Bow and the rest', 5: "For Physique and Monarch's Awakening"}
+AMOUNTS = ('material', 'jinwoo')
 KINDS = {'Crafting': 'Crafting', 'Rune Craft': 'Crafting', 'Potion': 'Crafting', 'Hunter Skill Up': 'Hunters', 'Hunter Upgrade': 'Hunters', 'Artifact Enhance': 'Artifacts', 'Artifact Enchant': 'Artifacts',
          'Shadow Upgrade': 'Shadows', 'Shadow Essence': 'Shadows', 'Shadow Level': 'Shadows'}
 UPGRADES = ('shadow', 'skill', 'adv', 'art')
-GROUPS = [('', ['home']), ('Collection', ['weapon', 'costume', 'emote', 'profile', 'title']), ('Resources', ['material']), ('Characters', list(UPGRADES))]
+GROUPS = [('', ['home']), ('Collection', ['weapon', 'costume', 'emote', 'profile', 'title']), ('Resources', ['material']), ('Characters', ['jinwoo', *UPGRADES])]
 
 
 def label(text='', name=None, wrap=False):
@@ -243,7 +246,7 @@ class Window(QMainWindow):
         self.work('Loading...', lambda: E.read_owned(path, sid) + (E.read_amounts(path, sid), E.read_upgrades(path, sid)), done)
 
     # ---------- the list ----------
-    def cap(self, i): return E.GOLD_MAX if i == E.GOLD else E.MATERIAL_MAX
+    def cap(self, i): return self.data['now']['cap', i] if i in E.POINTS else E.GOLD_MAX if i == E.GOLD else E.MATERIAL_MAX
 
     def rows(self, kind):
         """Return the items of a category: key, name, sub (detail line), tag (grade or rarity), info (what happens), ok (can be picked), group (sub-category)."""
@@ -262,6 +265,9 @@ class Window(QMainWindow):
         elif kind == 'material':
             have = d['now'].get(E.GOLD, 0); add(f'm{E.GOLD}', 'Gold', 'Currency', '', f'You have {have:,}', have < E.GOLD_MAX, 'Gold')
             for m in sorted(E.MATERIALS.values(), key=lambda m: (d['now'].get(m['id'], 0), m['name'])): have, g = d['now'].get(m['id'], 0), KINDS.get(m['group'], 'Other'); add(f"m{m['id']}", m['name'], f'For {g.lower()}', m['rarity'], f'You have {have:,}' if have else 'You have none', have < E.MATERIAL_MAX, g)
+        elif kind == 'jinwoo':
+            for i, (name, _, _) in E.POINTS.items():
+                if i in d['now']: add(f'm{i}', name, POINT_USE[i], '', f"{d['now'][i]:,} left to spend", d['now'][i] < self.cap(i), '')
         elif kind in E.COS:
             for c in E.COSMETICS.values():
                 if c['kind'] != kind: continue
@@ -283,9 +289,11 @@ class Window(QMainWindow):
         for r in ok('weapon'):
             if r['info'].startswith('Replaces') and E.WEAPONS[r['key']]['tier'] > E.WEAPONS.get(best.get(E.WEAPONS[r['key']]['family']), {'tier': -1})['tier']: best[E.WEAPONS[r['key']]['family']] = r['key']
         mats = [r['key'] for r in ok('material') if r['info'] == 'You have none']; gold = ok('material')[:1]; n = lambda x, one, many: f'{len(x)} {one if len(x) == 1 else many}'
+        tree = [int(r['key'][1:]) for r in ok('jinwoo') if E.POINTS[int(r['key'][1:])][2]]
         return [('Max my hunters and shadows', f"Skills, advancement and shadow levels. {n(up, 'upgrade', 'upgrades')} left.", {k: True for k in up}),
                 ('Upgrade my weapons', f"Swap each weapon you own for its best version. {n(best, 'weapon', 'weapons')} left.", {k: True for k in best.values()}),
                 ('Perfect the artifacts I wear', f"Enhance them fully, with the best bonus stats. {n(art, 'artifact', 'artifacts')} left.", {k: True for k in art}),
+                ("Unlock Jinwoo's skill trees", 'Gives enough points for every combat, weapon and Monarch skill. You spend them in the game.', {f'm{i}': self.cap(i) for i in tree}),
                 ('Get every missing material', f"Adds 999 of each one you have none of. {n(mats, 'material', 'materials')} missing.", {k: 999 for k in mats}),
                 ('Fill up my gold', f"From {self.data['now'].get(E.GOLD, 0):,} to the game's limit of {E.GOLD_MAX:,}.", {g['key']: E.GOLD_MAX for g in gold if g['key'] == f'm{E.GOLD}'})]
 
@@ -310,7 +318,7 @@ class Window(QMainWindow):
         self.switching = False
         if not self.data: return
         if kind == 'home': return self.show_home()
-        self.stack.setCurrentIndex(1); self.title.setText(PAGES[kind][0]); self.about.setText(PAGES[kind][1]); self.all.setVisible(kind not in ('weapon', 'material')); self.group = ''
+        self.stack.setCurrentIndex(1); self.title.setText(PAGES[kind][0]); self.about.setText(PAGES[kind][1]); self.all.setVisible(kind not in ('weapon', *AMOUNTS)); self.group = ''
         self.hide_box.setText('Hide what is full' if kind == 'material' else 'Hide what is maxed' if kind in UPGRADES else 'Hide what I have')
         self.q.blockSignals(True); self.q.clear(); self.q.blockSignals(False); self.make_chips(); self.fill(); self.table.scrollToTop()
 
@@ -339,15 +347,15 @@ class Window(QMainWindow):
                 i = QTableWidgetItem(text); i.setFlags(Qt.ItemFlag.ItemIsEnabled | Qt.ItemFlag.ItemIsSelectable); i.setForeground(QColor(col if r['ok'] else DIM)); t.setItem(n, c, i)
                 if c == 1: i.setData(Qt.ItemDataRole.UserRole, r['sub'])
             self.paint(n)
-        h, mode = t.horizontalHeader(), QHeaderView.ResizeMode; h.setSectionResizeMode(mode.ResizeToContents); h.setSectionResizeMode(0, mode.Fixed); t.setColumnWidth(0, 46); h.setSectionResizeMode(1, mode.Stretch); t.setColumnHidden(4, self.kind != 'material'); t.setColumnHidden(2, not any(r['tag'] for r in self.shown))
-        if self.kind == 'material': h.setSectionResizeMode(4, mode.Fixed); t.setColumnWidth(4, 180)
+        h, mode = t.horizontalHeader(), QHeaderView.ResizeMode; h.setSectionResizeMode(mode.ResizeToContents); h.setSectionResizeMode(0, mode.Fixed); t.setColumnWidth(0, 46); h.setSectionResizeMode(1, mode.Stretch); t.setColumnHidden(4, self.kind not in AMOUNTS); t.setColumnHidden(2, not any(r['tag'] for r in self.shown))
+        if self.kind in AMOUNTS: h.setSectionResizeMode(4, mode.Fixed); t.setColumnWidth(4, 180)
         t.setUpdatesEnabled(True); t.setVisible(bool(self.shown)); self.empty.setVisible(not self.shown); self.all.setEnabled(any(r['ok'] for r in self.shown))
         self.empty.setText('Nothing matches your search.' if q else 'All done. There is nothing left to add or raise here.' if every else 'Your save has nothing here yet.'); self.update_bar()
 
     def paint(self, r):
         x = self.shown[r]; key, on = x['key'], x['key'] in self.sel
         if x['ok']: self.table.item(r, 0).setCheckState(Qt.CheckState.Checked if on else Qt.CheckState.Unchecked)
-        if self.kind != 'material': return
+        if self.kind not in AMOUNTS: return
         if on and not self.table.cellWidget(r, 4):
             i = int(key[1:]); s = QSpinBox(); s.setLocale(QLocale(QLocale.Language.English, QLocale.Country.UnitedStates)); s.setRange(self.data['now'].get(i, 0) + 1, self.cap(i)); s.setGroupSeparatorShown(True); s.setButtonSymbols(QSpinBox.ButtonSymbols.NoButtons)
             s.setValue(self.sel[key]); s.setToolTip(f'Up to {self.cap(i):,}'); s.setAccessibleName(f"New total for {x['name']}"); s.valueChanged.connect(lambda v, k=key: self.sel.__setitem__(k, v)); self.table.setCellWidget(r, 4, s)
@@ -357,13 +365,14 @@ class Window(QMainWindow):
         key = self.shown[r]['key']
         if not self.shown[r]['ok']: return
         if key in self.sel: del self.sel[key]
+        elif self.kind == 'jinwoo': i = int(key[1:]); self.sel[key] = self.cap(i) if E.POINTS[i][2] else min(self.cap(i), self.data['now'][i] + 500)
         elif self.kind == 'material': i = int(key[1:]); self.sel[key] = self.cap(i) if i == E.GOLD or self.data['now'].get(i, 0) >= 9999 else 9999
         else:
             if self.kind == 'weapon':      # only one version of each weapon
                 for k in [k for k in self.sel if k in E.WEAPONS and E.WEAPONS[k]['family'] == E.WEAPONS[key]['family']]: del self.sel[k]
             self.sel[key] = True
         for i in range(len(self.shown)): self.paint(i)
-        box = self.table.cellWidget(r, 4) if self.kind == 'material' else None
+        box = self.table.cellWidget(r, 4) if self.kind in AMOUNTS else None
         for i in range(len(self.shown) if box else 0):
             other = self.table.cellWidget(i, 4)
             if other: other.lineEdit().deselect()
@@ -379,7 +388,7 @@ class Window(QMainWindow):
 
     def belongs(self, key, kind):
         if kind == 'weapon': return key in E.WEAPONS
-        if kind == 'material': return str(key)[0] == 'm'
+        if kind in AMOUNTS: return str(key)[0] == 'm' and (int(key[1:]) in E.POINTS) == (kind == 'jinwoo')
         if kind in E.COS: return key in E.COSMETICS and E.COSMETICS[key]['kind'] == kind
         return str(key).startswith(kind + ':')
 
@@ -393,7 +402,7 @@ class Window(QMainWindow):
     # ---------- apply and undo ----------
     def picks(self):
         s = self.sel; return dict(chosen=sorted(k for k in s if k in E.WEAPONS), cosmetics=sorted(k for k in s if k in E.COSMETICS),
-                                  amounts={int(k[1:]): v for k, v in s.items() if self.belongs(k, 'material')}, upgrades=sorted(k for k in s if k in self.data['ups']))
+                                  amounts={int(k[1:]): v for k, v in s.items() if str(k)[0] == 'm'}, upgrades=sorted(k for k in s if k in self.data['ups']))
 
     def review(self):
         if self.running and L.in_slot(self.path): return self.ask('Close the game first', 'Save your progress in the game and close it completely. Then come back here: your picks stay ready.')

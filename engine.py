@@ -52,6 +52,11 @@ ART, ART_COLS = 'tb_adfb9b0bf5', ['c_20bfd7b86b', 'c_3536de9619', 'c_eb64faa203'
     'c_597929921b', 'c_4a74dd029c', 'c_3560eda649', 'c_d6e290d47a', 'c_6c1d5d1bd8', 'c_3efad3b667', 'c_e3a43fc510', 'c_0f31ae5404']
 SHADOW_LEVEL, SHADOW_PROMO, ADV_MAX, ADV_LEVEL = 50, 3, 9, 50   # ADV_LEVEL: level the game requires for the last advancement step
 
+# Jinwoo's points. The game gives every point to all of his presets at once; skill tree points are also added to a running total in the wallet.
+POINTS = {2: ('Stat points', 'c_c982c144a0', None), 3: ('Combat skill points', 'c_418025e253', 'SkillPoint'), 4: ('Weapon skill points', 'c_ac7e41767f', 'WeaponPoint'), 5: ("Monarch skill points", 'c_a9d19edb77', 'SpecialPoint')}
+STATS, STAT_MAX = ['c_7e92e023a5', 'c_1c77e26632', 'c_b91b1c4561', 'c_3cd914b873', 'c_795582f14f'], 999      # the game's stat table ends at 999
+PRESET_COLS = ['c_1692f32794', 'c_bc37480bfc', 'c_d4f6740b9b', *STATS] + [p[1] for p in POINTS.values()]
+
 class ToolError(Exception):
     pass
 
@@ -223,13 +228,34 @@ def read_amounts(path, steam_id):
 def _amounts(db, scope):
     gold = db.run(f'SELECT {GOLD_COL} FROM {WALLET} WHERE c_3536de9619=?', (scope,))
     if len(gold) != 1: raise ToolError('Expected exactly one wallet in the save.')
-    return {GOLD: gold[0][0], **{r[3]: r[4] for r in db.run(f'SELECT * FROM {BAG} WHERE c_29b96fe9bd={BAG_MATERIAL}')}}
+    return {GOLD: gold[0][0], **_points(db), **{r[3]: r[4] for r in db.run(f'SELECT * FROM {BAG} WHERE c_29b96fe9bd={BAG_MATERIAL}')}}
+
+def _points(db):
+    """Return {point id: points left to spend, ('cap', point id): most that can be useful}. Empty if this save does not follow the known rules."""
+    have = {r[1] for r in db.run(f'PRAGMA table_info("{LOADOUT}")')}; wallet = {r[1] for r in db.run(f'PRAGMA table_info("{WALLET}")')}
+    main = db.run(f'SELECT c_d4f6740b9b FROM {CHARS} WHERE c_d79538c3b8=0')
+    if not set(PRESET_COLS) <= have or not {p[1] for p in POINTS.values() if p[2]} <= wallet or len(main) != 1: return {}
+    rows = [dict(zip(PRESET_COLS, r)) for r in db.run(f"SELECT {','.join(PRESET_COLS)} FROM {LOADOUT}")]; active = [r for r in rows if r['c_bc37480bfc'] == 1]
+    if len(active) != 1 or any(r['c_d4f6740b9b'] != main[0][0] for r in rows) or any(r[c] < 0 for r in rows for c in PRESET_COLS[3:]): return {}
+    spent = Counter()
+    for preset, skill, level in db.run(f'SELECT c_a2eedee461, c_bb428f8ca1, c_00b83fab96 FROM {SKILL} WHERE c_d4f6740b9b=?', (main[0][0],)):
+        if preset >= 0 and str(skill) in UP['tree']: kind, cost = UP['tree'][str(skill)]; spent[preset, kind] += sum(cost[:level])
+    out = {}
+    for i, (_, col, kind) in POINTS.items():
+        if kind:
+            earned = {r[col] + spent[r['c_1692f32794'], kind] for r in rows}
+            if len(earned) != 1: return {}          # spent + left must be the same in every preset
+            room = UP['tree_cost'][kind] - earned.pop()
+        else: room = STAT_MAX * len(STATS) - max(r[col] + sum(r[s] for s in STATS) for r in rows)
+        out[i] = active[0][col]; out['cap', i] = out[i] + max(room, 0)
+    return out
 
 def check_amounts(now, want):
     """Return [(id, name, old count or None, new count)]; amounts may only go up, within the caps."""
     out = []
     for i, n in sorted(want.items()):
         name, cap = ('Gold', GOLD_MAX) if i == GOLD else (MATERIALS[i]['name'], MATERIAL_MAX) if i in MATERIALS else (None, 0)
+        if i in POINTS and i in now: name, cap = POINTS[i][0], now['cap', i]
         if not name: raise ToolError(f'{i} is not a material this tool offers.')
         if type(n) is not int or not 0 < n <= cap: raise ToolError(f'{name} must be between 1 and {cap:,}.')
         if n <= now.get(i, 0): raise ToolError(f'You already have {now[i]:,} {name}. Amounts can only be raised.')
@@ -338,6 +364,11 @@ def make_copy(source, steam_id, chosen, out_dir, cosmetics=(), amounts=None, upg
                     k = wallet_cols.index(GOLD_COL); w = wallet_cols.index('c_3536de9619')
                     db.run(f'UPDATE {WALLET} SET {GOLD_COL}=? WHERE c_3536de9619=?', (count, scope))
                     want[WALLET] = Counter(r[:k] + (count,) + r[k + 1:] if r[w] == scope else r for r in want[WALLET].elements())
+                elif i in POINTS:
+                    col, kind = POINTS[i][1:]
+                    for t, cols in [(LOADOUT, loadout_cols)] + [(WALLET, wallet_cols)] * bool(kind):
+                        k = cols.index(col); db.run(f'UPDATE {t} SET {col}={col}+?', (count - had,))
+                        want[t] = Counter(r[:k] + (r[k] + count - had,) + r[k + 1:] for r in want[t].elements())
                 elif had is not None:
                     db.run(f'UPDATE {BAG} SET c_8eb30bb564=? WHERE c_4ec2cde1a1=? AND c_29b96fe9bd=?', (count, i, BAG_MATERIAL))
                     want[BAG] = Counter(r[:4] + (count,) + r[5:] if r[3] == i and r[2] == BAG_MATERIAL else r for r in want[BAG].elements())
