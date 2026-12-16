@@ -4,7 +4,7 @@ QMainWindow, QDialog, #page { background: #100E17; }
 #brand { font-size: 21px; font-weight: 600; } #h1 { font-size: 24px; font-weight: 600; } #h2 { font-size: 18px; font-weight: 600; }
 #muted { color: #A59DB8; } #group { color: #9890AD; font-size: 12px; padding: 10px 0 2px 12px; }
 #nav { background: transparent; border: none; outline: none; }
-#nav::item { height: 34px; padding: 0 12px; border-radius: 6px; } #nav::item:hover { background: #17141F; } #nav::item:selected { background: #2A2140; color: #FFFFFF; }
+#nav::item { height: 31px; padding: 0 12px; border-radius: 6px; } #nav::item:hover { background: #17141F; } #nav::item:selected { background: #2A2140; color: #FFFFFF; }
 QPushButton { background: #211D2E; border: 1px solid #352E49; border-radius: 6px; padding: 8px 14px; }
 QPushButton:hover { background: #2A253A; } QPushButton:focus { border-color: #B794FF; } QPushButton:disabled { color: #7F7892; background: #17141F; border-color: #241F31; }
 #main { background: #B794FF; color: #160E26; border-color: #B794FF; font-weight: 600; padding: 8px 20px; }

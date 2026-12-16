@@ -23,17 +23,18 @@ PAGES = {   # key: (title, what it does)
     'title': ('Titles', 'Tick a title to add it to your collection.'),
     'material': ('Gold and materials', 'Tick an item, then type how many you want to have. Amounts can only go up.'),
     'jinwoo': ('Sung Jinwoo', 'Tick the points you want, then spend them in the game on his stats and skill tree pages.'),
+    'tree': ('Skill trees', 'Tick a tree to learn all of its skills. Points you have are used first, and Solark adds the rest.'),
     'shadow': ('Shadows', 'Tick a shadow to raise it to its highest level and promotion.'),
     'skill': ('Hunter skills', "Tick a hunter to raise all of their skills to the highest level."),
     'adv': ('Advancement', 'Tick a hunter to take them to the last advancement step.'),
     'art': ('Artifacts', 'Tick an artifact to enhance it fully and give both bonus stats the best roll the game allows.')}
 WORDS = {'TwoHanded': 'Two-handed', 18: 'Icons', 19: 'Borders', 17: 'Backgrounds', 54: 'Profile cards'}
-POINT_USE = {2: 'For his basic stats', 3: 'For the Assassin, Duelist, Elementalist and Ruler trees', 4: 'For the weapon trees: Sword, Dagger, Bow and the rest', 5: "For Physique and Monarch's Awakening"}
+POINT_USE = {2: 'For his basic stats', 3: 'For the Assassin, Duelist, Elementalist and Ruler trees', 4: 'For the weapon trees: Sword, Dagger, Bow and the rest', 5: "For Physique and Monarch's Awakening", 6: 'Each one unlocks the Overdrive skill of one combat tree'}
 AMOUNTS = ('material', 'jinwoo')
 KINDS = {'Crafting': 'Crafting', 'Rune Craft': 'Crafting', 'Potion': 'Crafting', 'Hunter Skill Up': 'Hunters', 'Hunter Upgrade': 'Hunters', 'Artifact Enhance': 'Artifacts', 'Artifact Enchant': 'Artifacts',
          'Shadow Upgrade': 'Shadows', 'Shadow Essence': 'Shadows', 'Shadow Level': 'Shadows'}
 UPGRADES = ('shadow', 'skill', 'adv', 'art')
-GROUPS = [('', ['home']), ('Collection', ['weapon', 'costume', 'emote', 'profile', 'title']), ('Resources', ['material']), ('Characters', ['jinwoo', *UPGRADES])]
+GROUPS = [('', ['home']), ('Collection', ['weapon', 'costume', 'emote', 'profile', 'title']), ('Resources', ['material']), ('Characters', ['jinwoo', 'tree', *UPGRADES])]
 
 
 def label(text='', name=None, wrap=False):
@@ -106,7 +107,7 @@ class Message(QDialog):
 
 class Window(QMainWindow):
     def __init__(self, auto=True):
-        super().__init__(); self.setWindowTitle('Solark'); self.setWindowIcon(QIcon(str(HERE / 'solark.ico'))); self.resize(1160, 780); self.setMinimumSize(1010, 660)
+        super().__init__(); self.setWindowTitle('Solark'); self.setWindowIcon(QIcon(str(HERE / 'solark.ico'))); self.resize(1160, 780); self.setMinimumSize(1010, 680)
         self.path, self.sid, self.data, self.sel, self.kind = None, '', None, {}, 'home'
         self.shown, self.jobs, self.busy, self.running, self.switching = [], set(), False, None, False; self.bars = []
         root = QWidget(); self.setCentralWidget(root); h = QHBoxLayout(root); h.setContentsMargins(0, 0, 0, 0); h.setSpacing(0)
@@ -123,7 +124,7 @@ class Window(QMainWindow):
         top = QHBoxLayout(); top.addWidget(pic); top.addSpacing(4); top.addWidget(label('Solark', 'brand')); top.addStretch(); v.addLayout(top)
         self.navs, role, off = {}, Qt.ItemDataRole.UserRole, Qt.ScrollBarPolicy.ScrollBarAlwaysOff
         for g, kinds in GROUPS:
-            v.addWidget(label(g, 'group')) if g else v.addSpacing(8); n = QListWidget(); n.setObjectName('nav'); n.setItemDelegate(NavCell(n)); n.setFixedHeight(34 * len(kinds) + 2); n.setHorizontalScrollBarPolicy(off); n.setVerticalScrollBarPolicy(off); v.addWidget(n)
+            v.addWidget(label(g, 'group')) if g else v.addSpacing(8); n = QListWidget(); n.setObjectName('nav'); n.setItemDelegate(NavCell(n)); n.setFixedHeight(31 * len(kinds) + 2); n.setHorizontalScrollBarPolicy(off); n.setVerticalScrollBarPolicy(off); v.addWidget(n)
             for k in kinds: i = QListWidgetItem(PAGES[k][0]); i.setData(role, k); n.addItem(i); self.navs[k] = (n, i)
             n.currentItemChanged.connect(lambda i, _: i and not self.switching and self.show_kind(i.data(role)))
         v.addStretch()
@@ -268,6 +269,9 @@ class Window(QMainWindow):
         elif kind == 'jinwoo':
             for i, (name, _, _) in E.POINTS.items():
                 if i in d['now']: add(f'm{i}', name, POINT_USE[i], '', f"{d['now'][i]:,} left to spend", d['now'][i] < self.cap(i), '')
+        elif kind == 'tree':
+            for k, u in d['ups'].items():
+                if u['kind'] == 'tree': add(k, u['name'], ' and '.join(u['parts']), '', 'Opens later in the story' if u['locked'] else f"{u['now']}" if u['edits'] else 'All skills learned', bool(u['edits']), u['group'])
         elif kind in E.COS:
             for c in E.COSMETICS.values():
                 if c['kind'] != kind: continue
@@ -289,11 +293,11 @@ class Window(QMainWindow):
         for r in ok('weapon'):
             if r['info'].startswith('Replaces') and E.WEAPONS[r['key']]['tier'] > E.WEAPONS.get(best.get(E.WEAPONS[r['key']]['family']), {'tier': -1})['tier']: best[E.WEAPONS[r['key']]['family']] = r['key']
         mats = [r['key'] for r in ok('material') if r['info'] == 'You have none']; gold = ok('material')[:1]; n = lambda x, one, many: f'{len(x)} {one if len(x) == 1 else many}'
-        tree = [int(r['key'][1:]) for r in ok('jinwoo') if E.POINTS[int(r['key'][1:])][2]]
+        tree = [r['key'] for r in ok('tree')]
         return [('Max my hunters and shadows', f"Skills, advancement and shadow levels. {n(up, 'upgrade', 'upgrades')} left.", {k: True for k in up}),
                 ('Upgrade my weapons', f"Swap each weapon you own for its best version. {n(best, 'weapon', 'weapons')} left.", {k: True for k in best.values()}),
                 ('Perfect the artifacts I wear', f"Enhance them fully, with the best bonus stats. {n(art, 'artifact', 'artifacts')} left.", {k: True for k in art}),
-                ("Unlock Jinwoo's skill trees", 'Gives enough points for every combat, weapon and Monarch skill. You spend them in the game.', {f'm{i}': self.cap(i) for i in tree}),
+                ("Fill Jinwoo's skill trees", f"Learn every combat, weapon and Monarch skill. {n(tree, 'tree', 'trees')} left.", {k: True for k in tree}),
                 ('Get every missing material', f"Adds 999 of each one you have none of. {n(mats, 'material', 'materials')} missing.", {k: 999 for k in mats}),
                 ('Fill up my gold', f"From {self.data['now'].get(E.GOLD, 0):,} to the game's limit of {E.GOLD_MAX:,}.", {g['key']: E.GOLD_MAX for g in gold if g['key'] == f'm{E.GOLD}'})]
 
@@ -319,7 +323,7 @@ class Window(QMainWindow):
         if not self.data: return
         if kind == 'home': return self.show_home()
         self.stack.setCurrentIndex(1); self.title.setText(PAGES[kind][0]); self.about.setText(PAGES[kind][1]); self.all.setVisible(kind not in ('weapon', *AMOUNTS)); self.group = ''
-        self.hide_box.setText('Hide what is full' if kind == 'material' else 'Hide what is maxed' if kind in UPGRADES else 'Hide what I have')
+        self.hide_box.setText('Hide what is full' if kind == 'material' else 'Hide what is maxed' if kind in ('tree', *UPGRADES) else 'Hide what I have')
         self.q.blockSignals(True); self.q.clear(); self.q.blockSignals(False); self.make_chips(); self.fill(); self.table.scrollToTop()
 
     def make_chips(self):
@@ -365,6 +369,7 @@ class Window(QMainWindow):
         key = self.shown[r]['key']
         if not self.shown[r]['ok']: return
         if key in self.sel: del self.sel[key]
+        elif key == 'm6': self.sel[key] = self.data['now'][6] + 1
         elif self.kind == 'jinwoo': i = int(key[1:]); self.sel[key] = self.cap(i) if E.POINTS[i][2] else min(self.cap(i), self.data['now'][i] + 500)
         elif self.kind == 'material': i = int(key[1:]); self.sel[key] = self.cap(i) if i == E.GOLD or self.data['now'].get(i, 0) >= 9999 else 9999
         else:

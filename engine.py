@@ -53,7 +53,9 @@ ART, ART_COLS = 'tb_adfb9b0bf5', ['c_20bfd7b86b', 'c_3536de9619', 'c_eb64faa203'
 SHADOW_LEVEL, SHADOW_PROMO, ADV_MAX, ADV_LEVEL = 50, 3, 9, 50   # ADV_LEVEL: level the game requires for the last advancement step
 
 # Jinwoo's points. The game gives every point to all of his presets at once; skill tree points are also added to a running total in the wallet.
-POINTS = {2: ('Stat points', 'c_c982c144a0', None), 3: ('Combat skill points', 'c_418025e253', 'SkillPoint'), 4: ('Weapon skill points', 'c_ac7e41767f', 'WeaponPoint'), 5: ("Monarch skill points", 'c_a9d19edb77', 'SpecialPoint')}
+POINTS = {2: ('Stat points', 'c_c982c144a0', None), 3: ('Combat skill points', 'c_418025e253', 'SkillPoint'), 4: ('Weapon skill points', 'c_ac7e41767f', 'WeaponPoint'), 5: ("Monarch skill points", 'c_a9d19edb77', 'SpecialPoint'),
+          6: ('[Identity] Skill Scroll', 'c_8ecb8b7c8e', 'IdentityPoint')}
+UNLOCKS, UNLOCK_COL = 'tb_5728192105', 'c_a50dcb42a2'      # features the story has opened so far
 STATS, STAT_MAX = ['c_7e92e023a5', 'c_1c77e26632', 'c_b91b1c4561', 'c_3cd914b873', 'c_795582f14f'], 999      # the game's stat table ends at 999
 PRESET_COLS = ['c_1692f32794', 'c_bc37480bfc', 'c_d4f6740b9b', *STATS] + [p[1] for p in POINTS.values()]
 
@@ -250,6 +252,22 @@ def _points(db):
         out[i] = active[0][col]; out['cap', i] = out[i] + max(room, 0)
     return out
 
+def _trees(db):
+    """Return {key: entry} for Jinwoo's skill trees; 'fill' = [(skill id, record id or None, is active skill, top level, points needed)] for the loadout in use."""
+    if not _points(db): return {}
+    opened = {r[0] for r in db.run(f'SELECT {UNLOCK_COL} FROM {UNLOCKS}')}; out = {}
+    who, preset = db.run(f'SELECT c_d4f6740b9b, c_1692f32794 FROM {LOADOUT} WHERE c_bc37480bfc=1')[0]
+    have = {r[3]: r for r in db.run(f'SELECT * FROM {SKILL} WHERE c_d4f6740b9b=? AND c_a2eedee461=?', (who, preset))}
+    for t in UP['trees']:
+        fill, known = [], 0
+        for skill, top, active in t['skills']:
+            r = have.get(skill); level = r[5] if r else 0; known += level >= top
+            if level < top: fill.append((skill, r and r[0], active, top, sum(UP['tree'][str(skill)][1][level:top])))
+        n, locked = len(t['skills']), not set(t['need']) <= opened
+        out[f"tree:{t['id']}"] = dict(name=t['name'], kind='tree', type='Skill tree', rarity='', group=t['group'], parts=t['parts'], locked=locked, edits=[] if locked else fill, fill=True,
+            point=UP['tree'][str(t['skills'][0][0])][0], now=f'{known} of {n} skills maxed', new=f'{n} of {n} skills maxed')
+    return out
+
 def check_amounts(now, want):
     """Return [(id, name, old count or None, new count)]; amounts may only go up, within the caps."""
     out = []
@@ -307,7 +325,7 @@ def list_upgrades(db):
         else:
             o = chars.get(r[5]); who = '' if not o else 'Sung Jinwoo' if o[3] == 1 else UP['hunters'].get(str(o[3]), 'a hunter')
             out[f'art:{r[0]}'] = dict(name=x['name'], kind='art', type=x['type'], rarity=x['rarity'], who=who, now=', '.join(old), new=', '.join(new), edits=e)
-    return out
+    out.update(_trees(db)); return out
 
 MAIN_NAMES = dict(MHPR='Main HP', AttR='Main attack', ArmR='Main defense', AddMHP='Main HP', AddAtt='Main attack', AddArm='Main defense', AddMMP='Main MP')
 STAT_NAMES = dict(AddAtt='Attack', AddArm='Defense', AddMHP='HP', Critical='Crit rate', CriDam='Crit damage', ArmPen='Def. penetration', Precision='Precision', CoolRedu='Cooldown', Dam='Damage',
@@ -316,6 +334,7 @@ STAT_NAMES = dict(AddAtt='Attack', AddArm='Defense', AddMHP='HP', Critical='Crit
 def check_upgrades(avail, keys):
     for k in keys:
         if k not in avail: raise ToolError(f'{k} is not an upgrade this tool offers for this save.')
+        if avail[k].get('locked'): raise ToolError(f"{avail[k]['name']} opens later in the story.")
         if not avail[k]['edits']: raise ToolError(f"{avail[k]['name']} ({avail[k]['type']}) is already at its limit.")
     return [avail[k] for k in keys]
 
@@ -347,7 +366,7 @@ def make_copy(source, steam_id, chosen, out_dir, cosmetics=(), amounts=None, upg
             wallet_cols = [r[1] for r in db.run(f'PRAGMA table_info("{WALLET}")')]
             db.run('BEGIN IMMEDIATE')
             edits = {}
-            for t, i, k, v in (e for u in ups for e in u['edits']):
+            for t, i, k, v in (e for u in ups if not u.get('fill') for e in u['edits']):
                 cols = {CHARS: CHAR_COLS, CHAR2: CHAR2_COLS, SKILL: SKILL_COLS, ART: ART_COLS}[t]
                 db.run(f'UPDATE {t} SET {cols[k]}={"CAST(? AS REAL)" if type(v) is float else "?"} WHERE {cols[0]}=?', (int(v), i))
                 if db.L.sqlite3_changes(db.h) != 1: raise ToolError('An upgrade matched more than one record. Nothing was changed.')
@@ -377,6 +396,23 @@ def make_copy(source, steam_id, chosen, out_dir, cosmetics=(), amounts=None, upg
                     if iid in used: raise ToolError('A generated ID was already in use. Try again.')
                     used.add(iid); row = (iid, scope, BAG_MATERIAL, i, count, 0, local, local)
                     db.run(f"INSERT INTO {BAG} ({','.join(BAG_COLS)}) VALUES (?,?,?,?,?,?,?,?)", row); want[BAG][row] += 1
+            used |= {r[0] for r in before[SKILL]}; n = len(plan) + len(extras) + len(amts)
+            on = loadout_cols.index('c_bc37480bfc')
+            for u in (u for u in ups if u.get('fill')):
+                # points already there are used first; what is missing is given to every loadout, as the game does
+                col = next(p[1] for p in POINTS.values() if p[2] == u['point']); cost = sum(f[4] for f in u['edits']); k, w = loadout_cols.index(col), wallet_cols.index(col)
+                left = next(r[k] for r in want[LOADOUT].elements() if r[on] == 1); extra = max(0, cost - left)
+                db.run(f'UPDATE {LOADOUT} SET {col}={col}+?', (extra,)); db.run(f'UPDATE {WALLET} SET {col}={col}+?', (extra,)); db.run(f'UPDATE {LOADOUT} SET {col}={col}-? WHERE c_bc37480bfc=1', (cost,))
+                want[LOADOUT] = Counter(r[:k] + (r[k] + extra - cost * (r[on] == 1),) + r[k + 1:] for r in want[LOADOUT].elements()); want[WALLET] = Counter(r[:w] + (r[w] + extra,) + r[w + 1:] for r in want[WALLET].elements())
+                who, preset = db.run(f'SELECT c_d4f6740b9b, c_1692f32794 FROM {LOADOUT} WHERE c_bc37480bfc=1')[0]
+                for skill, rid, active, top, _ in u['edits']:
+                    if rid:
+                        db.run(f'UPDATE {SKILL} SET c_00b83fab96=?, c_e3a43fc510=?, c_0f31ae5404=? WHERE c_547aa5d61c=?', (top, local, local, rid))
+                        want[SKILL] = Counter(r[:5] + (top, local, local) if r[0] == rid else r for r in want[SKILL].elements()); continue
+                    iid = (ms << 22) | (16384 + n); n += 1
+                    if iid in used: raise ToolError('A generated ID was already in use. Try again.')
+                    used.add(iid); row = (iid, who, preset, skill, active, top, local, local)
+                    db.run(f"INSERT INTO {SKILL} ({','.join(SKILL_COLS)}) VALUES (?,?,?,?,?,?,?,?)", row); want[SKILL][row] += 1
             for n, (cid, old) in enumerate(plan):
                 iid = (ms << 22) | (16384 + n)
                 if iid in used: raise ToolError('A generated ID was already in use. Try again.')

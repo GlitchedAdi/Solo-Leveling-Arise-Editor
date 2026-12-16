@@ -1755,5 +1755,13 @@
 "name": "Impulsive",
 "source": "Achievement",
 "rarity": "Epic"
+},
+{
+"id": 201016,
+"kind": "costume",
+"name": "[Inferno] God of Death",
+"source": "Gate drop",
+"owner": 1,
+"rarity": "Mythical"
 }
 ]
