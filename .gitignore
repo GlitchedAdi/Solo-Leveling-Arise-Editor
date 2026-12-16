@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+# Never upload saves, backups or personal settings
+*.db
+*.bak
+output/
+Backups/
+Copies/
+settings.json
+install.json
+changes.txt
+.env
+build/
+dist/

@@ -1,0 +1,1691 @@
+{
+"obtainable": [
+{
+"id": 200010001,
+"name": "Arachnid's Hand Crossbow I",
+"grade": "E",
+"type": "Bow",
+"element": "Darkness",
+"family": 10001,
+"tier": 0
+},
+{
+"id": 200011001,
+"name": "Arachnid's Hand Crossbow II",
+"grade": "D",
+"type": "Bow",
+"element": "Darkness",
+"family": 10001,
+"tier": 1
+},
+{
+"id": 200012001,
+"name": "Arachnid's Hand Crossbow III",
+"grade": "C",
+"type": "Bow",
+"element": "Darkness",
+"family": 10001,
+"tier": 2
+},
+{
+"id": 200010002,
+"name": "Kim Sangshik's Sword I",
+"grade": "E",
+"type": "Sword",
+"element": "Wind",
+"family": 10002,
+"tier": 0
+},
+{
+"id": 200011002,
+"name": "Kim Sangshik's Sword II",
+"grade": "D",
+"type": "Sword",
+"element": "Wind",
+"family": 10002,
+"tier": 1
+},
+{
+"id": 200012002,
+"name": "Kim Sangshik's Sword III",
+"grade": "C",
+"type": "Sword",
+"element": "Wind",
+"family": 10002,
+"tier": 2
+},
+{
+"id": 200010003,
+"name": "Lycan Slayer I",
+"grade": "E",
+"type": "Gun",
+"element": "Light",
+"family": 10003,
+"tier": 0
+},
+{
+"id": 200011003,
+"name": "Lycan Slayer II",
+"grade": "D",
+"type": "Gun",
+"element": "Light",
+"family": 10003,
+"tier": 1
+},
+{
+"id": 200012003,
+"name": "Lycan Slayer III",
+"grade": "C",
+"type": "Gun",
+"element": "Light",
+"family": 10003,
+"tier": 2
+},
+{
+"id": 200010004,
+"name": "Ice Elf's Bow I",
+"grade": "E",
+"type": "Bow",
+"element": "Water",
+"family": 10004,
+"tier": 0
+},
+{
+"id": 200011004,
+"name": "Ice Elf's Bow II",
+"grade": "D",
+"type": "Bow",
+"element": "Water",
+"family": 10004,
+"tier": 1
+},
+{
+"id": 200012004,
+"name": "Ice Elf's Bow III",
+"grade": "C",
+"type": "Bow",
+"element": "Water",
+"family": 10004,
+"tier": 2
+},
+{
+"id": 200013004,
+"name": "Ice Elf's Bow IV",
+"grade": "B",
+"type": "Bow",
+"element": "Water",
+"family": 10004,
+"tier": 3
+},
+{
+"id": 200014004,
+"name": "Ice Elf's Bow V",
+"grade": "A",
+"type": "Bow",
+"element": "Water",
+"family": 10004,
+"tier": 4
+},
+{
+"id": 200010005,
+"name": "Razan's Blade I",
+"grade": "E",
+"type": "Sword",
+"element": "Fire",
+"family": 10005,
+"tier": 0
+},
+{
+"id": 200011005,
+"name": "Razan's Blade II",
+"grade": "C",
+"type": "Sword",
+"element": "Fire",
+"family": 10005,
+"tier": 1
+},
+{
+"id": 200012005,
+"name": "Razan's Blade III",
+"grade": "B",
+"type": "Sword",
+"element": "Fire",
+"family": 10005,
+"tier": 2
+},
+{
+"id": 200013005,
+"name": "Razan's Blade IV",
+"grade": "A",
+"type": "Sword",
+"element": "Fire",
+"family": 10005,
+"tier": 3
+},
+{
+"id": 200014005,
+"name": "Razan's Blade V",
+"grade": "S",
+"type": "Sword",
+"element": "Fire",
+"family": 10005,
+"tier": 4
+},
+{
+"id": 200010006,
+"name": "Lizard Glaive I",
+"grade": "E",
+"type": "Polearm",
+"element": "Water",
+"family": 10006,
+"tier": 0
+},
+{
+"id": 200011006,
+"name": "Lizard Glaive II",
+"grade": "D",
+"type": "Polearm",
+"element": "Water",
+"family": 10006,
+"tier": 1
+},
+{
+"id": 200012006,
+"name": "Lizard Glaive III",
+"grade": "C",
+"type": "Polearm",
+"element": "Water",
+"family": 10006,
+"tier": 2
+},
+{
+"id": 200010007,
+"name": "Burning Demon's Grimoire I",
+"grade": "E",
+"type": "Catalyst",
+"element": "Fire",
+"family": 10007,
+"tier": 0
+},
+{
+"id": 200011007,
+"name": "Burning Demon's Grimoire II",
+"grade": "D",
+"type": "Catalyst",
+"element": "Fire",
+"family": 10007,
+"tier": 1
+},
+{
+"id": 200012007,
+"name": "Burning Demon's Grimoire III",
+"grade": "B",
+"type": "Catalyst",
+"element": "Fire",
+"family": 10007,
+"tier": 2
+},
+{
+"id": 200013007,
+"name": "Burning Demon's Grimoire IV",
+"grade": "A",
+"type": "Catalyst",
+"element": "Fire",
+"family": 10007,
+"tier": 3
+},
+{
+"id": 200010008,
+"name": "Kasaka's Venom Fang I",
+"grade": "E",
+"type": "Dagger",
+"element": "Water",
+"family": 10008,
+"tier": 0
+},
+{
+"id": 200011008,
+"name": "Kasaka's Venom Fang II",
+"grade": "C",
+"type": "Dagger",
+"element": "Water",
+"family": 10008,
+"tier": 1
+},
+{
+"id": 200012008,
+"name": "Kasaka's Venom Fang III",
+"grade": "B",
+"type": "Dagger",
+"element": "Water",
+"family": 10008,
+"tier": 2
+},
+{
+"id": 200013008,
+"name": "Kasaka's Venom Fang IV",
+"grade": "A",
+"type": "Dagger",
+"element": "Water",
+"family": 10008,
+"tier": 3
+},
+{
+"id": 200010009,
+"name": "Orc's Broadsword I",
+"grade": "C",
+"type": "TwoHanded",
+"element": "Darkness",
+"family": 10009,
+"tier": 0
+},
+{
+"id": 200011009,
+"name": "Orc's Broadsword II",
+"grade": "B",
+"type": "TwoHanded",
+"element": "Darkness",
+"family": 10009,
+"tier": 1
+},
+{
+"id": 200012009,
+"name": "Orc's Broadsword III",
+"grade": "A",
+"type": "TwoHanded",
+"element": "Darkness",
+"family": 10009,
+"tier": 2
+},
+{
+"id": 200013009,
+"name": "Orc's Broadsword IV",
+"grade": "S",
+"type": "TwoHanded",
+"element": "Darkness",
+"family": 10009,
+"tier": 3
+},
+{
+"id": 200010010,
+"name": "Sandstorm Cube I",
+"grade": "E",
+"type": "Catalyst",
+"element": "Light",
+"family": 10010,
+"tier": 0
+},
+{
+"id": 200011010,
+"name": "Sandstorm Cube II",
+"grade": "D",
+"type": "Catalyst",
+"element": "Light",
+"family": 10010,
+"tier": 1
+},
+{
+"id": 200012010,
+"name": "Sandstorm Cube III",
+"grade": "B",
+"type": "Catalyst",
+"element": "Light",
+"family": 10010,
+"tier": 2
+},
+{
+"id": 200010011,
+"name": "Rock Golem Hammer I",
+"grade": "E",
+"type": "TwoHanded",
+"element": "Wind",
+"family": 10011,
+"tier": 0
+},
+{
+"id": 200011011,
+"name": "Rock Golem Hammer II",
+"grade": "D",
+"type": "TwoHanded",
+"element": "Wind",
+"family": 10011,
+"tier": 1
+},
+{
+"id": 200012011,
+"name": "Rock Golem Hammer III",
+"grade": "C",
+"type": "TwoHanded",
+"element": "Wind",
+"family": 10011,
+"tier": 2
+},
+{
+"id": 200013011,
+"name": "Rock Golem Hammer IV",
+"grade": "B",
+"type": "TwoHanded",
+"element": "Wind",
+"family": 10011,
+"tier": 3
+},
+{
+"id": 200010012,
+"name": "Knight Killer I",
+"grade": "C",
+"type": "Dagger",
+"element": "Fire",
+"family": 10012,
+"tier": 0
+},
+{
+"id": 200011012,
+"name": "Knight Killer II",
+"grade": "B",
+"type": "Dagger",
+"element": "Fire",
+"family": 10012,
+"tier": 1
+},
+{
+"id": 200012012,
+"name": "Knight Killer III",
+"grade": "A",
+"type": "Dagger",
+"element": "Fire",
+"family": 10012,
+"tier": 2
+},
+{
+"id": 200013012,
+"name": "Knight Killer IV",
+"grade": "S",
+"type": "Dagger",
+"element": "Fire",
+"family": 10012,
+"tier": 3
+},
+{
+"id": 200010013,
+"name": "Grave Keeper's Scythe I",
+"grade": "C",
+"type": "Polearm",
+"element": "Darkness",
+"family": 10013,
+"tier": 0
+},
+{
+"id": 200012013,
+"name": "Grave Keeper's Scythe II",
+"grade": "A",
+"type": "Polearm",
+"element": "Darkness",
+"family": 10013,
+"tier": 2
+},
+{
+"id": 200020002,
+"name": "Naga Guardian Dragon's Trident I",
+"grade": "E",
+"type": "Polearm",
+"element": "Water",
+"family": 20002,
+"tier": 0
+},
+{
+"id": 200021002,
+"name": "Naga Guardian Dragon's Trident II",
+"grade": "C",
+"type": "Polearm",
+"element": "Water",
+"family": 20002,
+"tier": 1
+},
+{
+"id": 200022002,
+"name": "Naga Guardian Dragon's Trident III",
+"grade": "B",
+"type": "Polearm",
+"element": "Water",
+"family": 20002,
+"tier": 2
+},
+{
+"id": 200023002,
+"name": "Naga Guardian Dragon's Trident IV",
+"grade": "A",
+"type": "Polearm",
+"element": "Water",
+"family": 20002,
+"tier": 3
+},
+{
+"id": 200024002,
+"name": "Naga Guardian Dragon's Trident V",
+"grade": "S",
+"type": "Polearm",
+"element": "Water",
+"family": 20002,
+"tier": 4
+},
+{
+"id": 200020003,
+"name": "Baruka's Dagger I",
+"grade": "D",
+"type": "Dagger",
+"element": "Wind",
+"family": 20003,
+"tier": 0
+},
+{
+"id": 200021003,
+"name": "Baruka's Dagger II",
+"grade": "C",
+"type": "Dagger",
+"element": "Wind",
+"family": 20003,
+"tier": 1
+},
+{
+"id": 200022003,
+"name": "Baruka's Dagger III",
+"grade": "B",
+"type": "Dagger",
+"element": "Wind",
+"family": 20003,
+"tier": 2
+},
+{
+"id": 200023003,
+"name": "Baruka's Dagger IV",
+"grade": "A",
+"type": "Dagger",
+"element": "Wind",
+"family": 20003,
+"tier": 3
+},
+{
+"id": 200024003,
+"name": "Baruka's Dagger V",
+"grade": "S",
+"type": "Dagger",
+"element": "Wind",
+"family": 20003,
+"tier": 4
+},
+{
+"id": 200020004,
+"name": "Radiru Family's Longbow I",
+"grade": "D",
+"type": "Bow",
+"element": "Light",
+"family": 20004,
+"tier": 0
+},
+{
+"id": 200021004,
+"name": "Radiru Family's Longbow II",
+"grade": "C",
+"type": "Bow",
+"element": "Light",
+"family": 20004,
+"tier": 1
+},
+{
+"id": 200022004,
+"name": "Radiru Family's Longbow III",
+"grade": "B",
+"type": "Bow",
+"element": "Light",
+"family": 20004,
+"tier": 2
+},
+{
+"id": 200023004,
+"name": "Radiru Family's Longbow IV",
+"grade": "A",
+"type": "Bow",
+"element": "Light",
+"family": 20004,
+"tier": 3
+},
+{
+"id": 200020005,
+"name": "Shadow Scythe I",
+"grade": "B",
+"type": "Polearm",
+"element": "Darkness",
+"family": 20005,
+"tier": 0
+},
+{
+"id": 200021005,
+"name": "Shadow Scythe II",
+"grade": "A",
+"type": "Polearm",
+"element": "Darkness",
+"family": 20005,
+"tier": 1
+},
+{
+"id": 200022005,
+"name": "Shadow Scythe III",
+"grade": "S",
+"type": "Polearm",
+"element": "Darkness",
+"family": 20005,
+"tier": 2
+},
+{
+"id": 200020006,
+"name": "Frostbite Falchion I",
+"grade": "C",
+"type": "Sword",
+"element": "Water",
+"family": 20006,
+"tier": 0
+},
+{
+"id": 200021006,
+"name": "Frostbite Falchion II",
+"grade": "B",
+"type": "Sword",
+"element": "Water",
+"family": 20006,
+"tier": 1
+},
+{
+"id": 200022006,
+"name": "Frostbite Falchion III",
+"grade": "S",
+"type": "Sword",
+"element": "Water",
+"family": 20006,
+"tier": 2
+},
+{
+"id": 200020007,
+"name": "Black Falcon I",
+"grade": "E",
+"type": "Gun",
+"element": "Darkness",
+"family": 20007,
+"tier": 0
+},
+{
+"id": 200021007,
+"name": "Black Falcon II",
+"grade": "C",
+"type": "Gun",
+"element": "Darkness",
+"family": 20007,
+"tier": 1
+},
+{
+"id": 200022007,
+"name": "Black Falcon III",
+"grade": "B",
+"type": "Gun",
+"element": "Darkness",
+"family": 20007,
+"tier": 2
+},
+{
+"id": 200020008,
+"name": "Lustrous Dragon Sword I",
+"grade": "C",
+"type": "Sword",
+"element": "Light",
+"family": 20008,
+"tier": 0
+},
+{
+"id": 200021008,
+"name": "Lustrous Dragon Sword II",
+"grade": "B",
+"type": "Sword",
+"element": "Light",
+"family": 20008,
+"tier": 1
+},
+{
+"id": 200022008,
+"name": "Lustrous Dragon Sword III",
+"grade": "S",
+"type": "Sword",
+"element": "Light",
+"family": 20008,
+"tier": 2
+},
+{
+"id": 200020010,
+"name": "West Wind I",
+"grade": "C",
+"type": "Gun",
+"element": "Wind",
+"family": 20010,
+"tier": 0
+},
+{
+"id": 200021010,
+"name": "West Wind II",
+"grade": "A",
+"type": "Gun",
+"element": "Wind",
+"family": 20010,
+"tier": 1
+},
+{
+"id": 200022010,
+"name": "West Wind III",
+"grade": "S",
+"type": "Gun",
+"element": "Wind",
+"family": 20010,
+"tier": 2
+},
+{
+"id": 200030001,
+"name": "Demon King's Longsword I",
+"grade": "B",
+"type": "Sword",
+"element": "Wind",
+"family": 30001,
+"tier": 0
+},
+{
+"id": 200031001,
+"name": "Demon King's Longsword II",
+"grade": "A",
+"type": "Sword",
+"element": "Wind",
+"family": 30001,
+"tier": 1
+},
+{
+"id": 200032001,
+"name": "Demon King's Longsword III",
+"grade": "S",
+"type": "Sword",
+"element": "Wind",
+"family": 30001,
+"tier": 2
+},
+{
+"id": 200030002,
+"name": "Thetis' Grimoire I",
+"grade": "C",
+"type": "Catalyst",
+"element": "Water",
+"family": 30002,
+"tier": 0
+},
+{
+"id": 200031002,
+"name": "Thetis' Grimoire II",
+"grade": "B",
+"type": "Catalyst",
+"element": "Water",
+"family": 30002,
+"tier": 1
+},
+{
+"id": 200032002,
+"name": "Thetis' Grimoire III",
+"grade": "A",
+"type": "Catalyst",
+"element": "Water",
+"family": 30002,
+"tier": 2
+},
+{
+"id": 200033002,
+"name": "Thetis' Grimoire IV",
+"grade": "S",
+"type": "Catalyst",
+"element": "Water",
+"family": 30002,
+"tier": 3
+},
+{
+"id": 200030003,
+"name": "Vulcan's Rage I",
+"grade": "B",
+"type": "TwoHanded",
+"element": "Fire",
+"family": 30003,
+"tier": 0
+},
+{
+"id": 200031003,
+"name": "Vulcan's Rage II",
+"grade": "A",
+"type": "TwoHanded",
+"element": "Fire",
+"family": 30003,
+"tier": 1
+},
+{
+"id": 200032003,
+"name": "Vulcan's Rage III",
+"grade": "S",
+"type": "TwoHanded",
+"element": "Fire",
+"family": 30003,
+"tier": 2
+},
+{
+"id": 200030005,
+"name": "Demonic Plum Flower Sword I",
+"grade": "A",
+"type": "Sword",
+"element": "Darkness",
+"family": 30005,
+"tier": 0
+},
+{
+"id": 200031005,
+"name": "Demonic Plum Flower Sword II",
+"grade": "S",
+"type": "Sword",
+"element": "Darkness",
+"family": 30005,
+"tier": 1
+},
+{
+"id": 200030007,
+"name": "Phoenix Soul I",
+"grade": "D",
+"type": "Bow",
+"element": "Fire",
+"family": 30007,
+"tier": 0
+},
+{
+"id": 200031007,
+"name": "Phoenix Soul II",
+"grade": "B",
+"type": "Bow",
+"element": "Fire",
+"family": 30007,
+"tier": 1
+},
+{
+"id": 200032007,
+"name": "Phoenix Soul III",
+"grade": "A",
+"type": "Bow",
+"element": "Fire",
+"family": 30007,
+"tier": 2
+},
+{
+"id": 200033007,
+"name": "Phoenix Soul IV",
+"grade": "S",
+"type": "Bow",
+"element": "Fire",
+"family": 30007,
+"tier": 3
+},
+{
+"id": 200030016,
+"name": "Demon King's Daggers I",
+"grade": "A",
+"type": "Dagger",
+"element": "Wind",
+"family": 30016,
+"tier": 0
+},
+{
+"id": 200031016,
+"name": "Demon King's Daggers II",
+"grade": "S",
+"type": "Dagger",
+"element": "Wind",
+"family": 30016,
+"tier": 1
+},
+{
+"id": 200030018,
+"name": "Divine Quarterstaff I",
+"grade": "A",
+"type": "Polearm",
+"element": "Light",
+"family": 30018,
+"tier": 0
+},
+{
+"id": 200031018,
+"name": "Divine Quarterstaff II",
+"grade": "S",
+"type": "Polearm",
+"element": "Light",
+"family": 30018,
+"tier": 1
+},
+{
+"id": 200030019,
+"name": "Troll's Hammer I",
+"grade": "D",
+"type": "TwoHanded",
+"element": "Wind",
+"family": 30019,
+"tier": 0
+},
+{
+"id": 200031019,
+"name": "Troll's Hammer II",
+"grade": "B",
+"type": "TwoHanded",
+"element": "Wind",
+"family": 30019,
+"tier": 1
+},
+{
+"id": 200032019,
+"name": "Troll's Hammer III",
+"grade": "A",
+"type": "TwoHanded",
+"element": "Wind",
+"family": 30019,
+"tier": 2
+},
+{
+"id": 200030022,
+"name": "Ennio's Roar I",
+"grade": "B",
+"type": "TwoHanded",
+"element": "Fire",
+"family": 30022,
+"tier": 0
+},
+{
+"id": 200031022,
+"name": "Ennio's Roar II",
+"grade": "A",
+"type": "TwoHanded",
+"element": "Fire",
+"family": 30022,
+"tier": 1
+},
+{
+"id": 200032022,
+"name": "Ennio's Roar III",
+"grade": "S",
+"type": "TwoHanded",
+"element": "Fire",
+"family": 30022,
+"tier": 2
+},
+{
+"id": 200030023,
+"name": "Winchester Roke I",
+"grade": "B",
+"type": "Gun",
+"element": "Darkness",
+"family": 30023,
+"tier": 0
+},
+{
+"id": 200031023,
+"name": "Winchester Roke II",
+"grade": "A",
+"type": "Gun",
+"element": "Darkness",
+"family": 30023,
+"tier": 1
+},
+{
+"id": 200032023,
+"name": "Winchester Roke III",
+"grade": "S",
+"type": "Gun",
+"element": "Darkness",
+"family": 30023,
+"tier": 2
+}
+],
+"all": {
+"200010001": {
+"family": 10001,
+"tier": 0,
+"name": "Arachnid's Hand Crossbow I"
+},
+"200011001": {
+"family": 10001,
+"tier": 1,
+"name": "Arachnid's Hand Crossbow II"
+},
+"200012001": {
+"family": 10001,
+"tier": 2,
+"name": "Arachnid's Hand Crossbow III"
+},
+"200010002": {
+"family": 10002,
+"tier": 0,
+"name": "Kim Sangshik's Sword I"
+},
+"200011002": {
+"family": 10002,
+"tier": 1,
+"name": "Kim Sangshik's Sword II"
+},
+"200012002": {
+"family": 10002,
+"tier": 2,
+"name": "Kim Sangshik's Sword III"
+},
+"200010003": {
+"family": 10003,
+"tier": 0,
+"name": "Lycan Slayer I"
+},
+"200011003": {
+"family": 10003,
+"tier": 1,
+"name": "Lycan Slayer II"
+},
+"200012003": {
+"family": 10003,
+"tier": 2,
+"name": "Lycan Slayer III"
+},
+"200010004": {
+"family": 10004,
+"tier": 0,
+"name": "Ice Elf's Bow I"
+},
+"200011004": {
+"family": 10004,
+"tier": 1,
+"name": "Ice Elf's Bow II"
+},
+"200012004": {
+"family": 10004,
+"tier": 2,
+"name": "Ice Elf's Bow III"
+},
+"200013004": {
+"family": 10004,
+"tier": 3,
+"name": "Ice Elf's Bow IV"
+},
+"200014004": {
+"family": 10004,
+"tier": 4,
+"name": "Ice Elf's Bow V"
+},
+"200010005": {
+"family": 10005,
+"tier": 0,
+"name": "Razan's Blade I"
+},
+"200011005": {
+"family": 10005,
+"tier": 1,
+"name": "Razan's Blade II"
+},
+"200012005": {
+"family": 10005,
+"tier": 2,
+"name": "Razan's Blade III"
+},
+"200013005": {
+"family": 10005,
+"tier": 3,
+"name": "Razan's Blade IV"
+},
+"200014005": {
+"family": 10005,
+"tier": 4,
+"name": "Razan's Blade V"
+},
+"200010006": {
+"family": 10006,
+"tier": 0,
+"name": "Lizard Glaive I"
+},
+"200011006": {
+"family": 10006,
+"tier": 1,
+"name": "Lizard Glaive II"
+},
+"200012006": {
+"family": 10006,
+"tier": 2,
+"name": "Lizard Glaive III"
+},
+"200010007": {
+"family": 10007,
+"tier": 0,
+"name": "Burning Demon's Grimoire I"
+},
+"200011007": {
+"family": 10007,
+"tier": 1,
+"name": "Burning Demon's Grimoire II"
+},
+"200012007": {
+"family": 10007,
+"tier": 2,
+"name": "Burning Demon's Grimoire III"
+},
+"200013007": {
+"family": 10007,
+"tier": 3,
+"name": "Burning Demon's Grimoire IV"
+},
+"200010008": {
+"family": 10008,
+"tier": 0,
+"name": "Kasaka's Venom Fang I"
+},
+"200011008": {
+"family": 10008,
+"tier": 1,
+"name": "Kasaka's Venom Fang II"
+},
+"200012008": {
+"family": 10008,
+"tier": 2,
+"name": "Kasaka's Venom Fang III"
+},
+"200013008": {
+"family": 10008,
+"tier": 3,
+"name": "Kasaka's Venom Fang IV"
+},
+"200010009": {
+"family": 10009,
+"tier": 0,
+"name": "Orc's Broadsword I"
+},
+"200011009": {
+"family": 10009,
+"tier": 1,
+"name": "Orc's Broadsword II"
+},
+"200012009": {
+"family": 10009,
+"tier": 2,
+"name": "Orc's Broadsword III"
+},
+"200013009": {
+"family": 10009,
+"tier": 3,
+"name": "Orc's Broadsword IV"
+},
+"200010010": {
+"family": 10010,
+"tier": 0,
+"name": "Sandstorm Cube I"
+},
+"200011010": {
+"family": 10010,
+"tier": 1,
+"name": "Sandstorm Cube II"
+},
+"200012010": {
+"family": 10010,
+"tier": 2,
+"name": "Sandstorm Cube III"
+},
+"200010011": {
+"family": 10011,
+"tier": 0,
+"name": "Rock Golem Hammer I"
+},
+"200011011": {
+"family": 10011,
+"tier": 1,
+"name": "Rock Golem Hammer II"
+},
+"200012011": {
+"family": 10011,
+"tier": 2,
+"name": "Rock Golem Hammer III"
+},
+"200013011": {
+"family": 10011,
+"tier": 3,
+"name": "Rock Golem Hammer IV"
+},
+"200010012": {
+"family": 10012,
+"tier": 0,
+"name": "Knight Killer I"
+},
+"200011012": {
+"family": 10012,
+"tier": 1,
+"name": "Knight Killer II"
+},
+"200012012": {
+"family": 10012,
+"tier": 2,
+"name": "Knight Killer III"
+},
+"200013012": {
+"family": 10012,
+"tier": 3,
+"name": "Knight Killer IV"
+},
+"200010013": {
+"family": 10013,
+"tier": 0,
+"name": "Grave Keeper's Scythe I"
+},
+"200011013": {
+"family": 10013,
+"tier": 1,
+"name": "Grave Keeper's Scythe II"
+},
+"200012013": {
+"family": 10013,
+"tier": 2,
+"name": "Grave Keeper's Scythe II"
+},
+"200010014": {
+"family": 10014,
+"tier": 0,
+"name": "Knight's Sword"
+},
+"200011014": {
+"family": 10014,
+"tier": 1,
+"name": "Knight's Sword"
+},
+"200020001": {
+"family": 20001,
+"tier": 0,
+"name": "Orb of Avarice"
+},
+"200021001": {
+"family": 20001,
+"tier": 1,
+"name": "Orb of Avarice"
+},
+"200022001": {
+"family": 20001,
+"tier": 2,
+"name": "Orb of Avarice"
+},
+"200020002": {
+"family": 20002,
+"tier": 0,
+"name": "Naga Guardian Dragon's Trident I"
+},
+"200021002": {
+"family": 20002,
+"tier": 1,
+"name": "Naga Guardian Dragon's Trident II"
+},
+"200022002": {
+"family": 20002,
+"tier": 2,
+"name": "Naga Guardian Dragon's Trident III"
+},
+"200023002": {
+"family": 20002,
+"tier": 3,
+"name": "Naga Guardian Dragon's Trident IV"
+},
+"200024002": {
+"family": 20002,
+"tier": 4,
+"name": "Naga Guardian Dragon's Trident V"
+},
+"200020003": {
+"family": 20003,
+"tier": 0,
+"name": "Baruka's Dagger I"
+},
+"200021003": {
+"family": 20003,
+"tier": 1,
+"name": "Baruka's Dagger II"
+},
+"200022003": {
+"family": 20003,
+"tier": 2,
+"name": "Baruka's Dagger III"
+},
+"200023003": {
+"family": 20003,
+"tier": 3,
+"name": "Baruka's Dagger IV"
+},
+"200024003": {
+"family": 20003,
+"tier": 4,
+"name": "Baruka's Dagger V"
+},
+"200020004": {
+"family": 20004,
+"tier": 0,
+"name": "Radiru Family's Longbow I"
+},
+"200021004": {
+"family": 20004,
+"tier": 1,
+"name": "Radiru Family's Longbow II"
+},
+"200022004": {
+"family": 20004,
+"tier": 2,
+"name": "Radiru Family's Longbow III"
+},
+"200023004": {
+"family": 20004,
+"tier": 3,
+"name": "Radiru Family's Longbow IV"
+},
+"200024004": {
+"family": 20004,
+"tier": 4,
+"name": "Radiru Family's Longbow V"
+},
+"200020005": {
+"family": 20005,
+"tier": 0,
+"name": "Shadow Scythe I"
+},
+"200021005": {
+"family": 20005,
+"tier": 1,
+"name": "Shadow Scythe II"
+},
+"200022005": {
+"family": 20005,
+"tier": 2,
+"name": "Shadow Scythe III"
+},
+"200020006": {
+"family": 20006,
+"tier": 0,
+"name": "Frostbite Falchion I"
+},
+"200021006": {
+"family": 20006,
+"tier": 1,
+"name": "Frostbite Falchion II"
+},
+"200022006": {
+"family": 20006,
+"tier": 2,
+"name": "Frostbite Falchion III"
+},
+"200020007": {
+"family": 20007,
+"tier": 0,
+"name": "Black Falcon I"
+},
+"200021007": {
+"family": 20007,
+"tier": 1,
+"name": "Black Falcon II"
+},
+"200022007": {
+"family": 20007,
+"tier": 2,
+"name": "Black Falcon III"
+},
+"200020008": {
+"family": 20008,
+"tier": 0,
+"name": "Lustrous Dragon Sword I"
+},
+"200021008": {
+"family": 20008,
+"tier": 1,
+"name": "Lustrous Dragon Sword II"
+},
+"200022008": {
+"family": 20008,
+"tier": 2,
+"name": "Lustrous Dragon Sword III"
+},
+"200023008": {
+"family": 20008,
+"tier": 3,
+"name": "Lustrous Dragon Sword IV"
+},
+"200024008": {
+"family": 20008,
+"tier": 4,
+"name": "Lustrous Dragon Sword V"
+},
+"200020009": {
+"family": 20009,
+"tier": 0,
+"name": "Demon Knight's Spear"
+},
+"200021009": {
+"family": 20009,
+"tier": 1,
+"name": "Demon Knight's Spear"
+},
+"200022009": {
+"family": 20009,
+"tier": 2,
+"name": "Demon Knight's Spear"
+},
+"200020010": {
+"family": 20010,
+"tier": 0,
+"name": "West Wind I"
+},
+"200021010": {
+"family": 20010,
+"tier": 1,
+"name": "West Wind II"
+},
+"200022010": {
+"family": 20010,
+"tier": 2,
+"name": "West Wind III"
+},
+"200020011": {
+"family": 20011,
+"tier": 0,
+"name": "Dragonscale Broadsword"
+},
+"200021011": {
+"family": 20011,
+"tier": 1,
+"name": "Dragonscale Broadsword"
+},
+"200022011": {
+"family": 20011,
+"tier": 2,
+"name": "Dragonscale Broadsword"
+},
+"200030001": {
+"family": 30001,
+"tier": 0,
+"name": "Demon King's Longsword I"
+},
+"200031001": {
+"family": 30001,
+"tier": 1,
+"name": "Demon King's Longsword II"
+},
+"200032001": {
+"family": 30001,
+"tier": 2,
+"name": "Demon King's Longsword III"
+},
+"200030002": {
+"family": 30002,
+"tier": 0,
+"name": "Thetis' Grimoire I"
+},
+"200031002": {
+"family": 30002,
+"tier": 1,
+"name": "Thetis' Grimoire II"
+},
+"200032002": {
+"family": 30002,
+"tier": 2,
+"name": "Thetis' Grimoire III"
+},
+"200033002": {
+"family": 30002,
+"tier": 3,
+"name": "Thetis' Grimoire IV"
+},
+"200030003": {
+"family": 30003,
+"tier": 0,
+"name": "Vulcan's Rage I"
+},
+"200031003": {
+"family": 30003,
+"tier": 1,
+"name": "Vulcan's Rage II"
+},
+"200032003": {
+"family": 30003,
+"tier": 2,
+"name": "Vulcan's Rage III"
+},
+"200030004": {
+"family": 30004,
+"tier": 0,
+"name": "The Huntsman"
+},
+"200031004": {
+"family": 30004,
+"tier": 1,
+"name": "The Huntsman"
+},
+"200032004": {
+"family": 30004,
+"tier": 2,
+"name": "The Huntsman"
+},
+"200030005": {
+"family": 30005,
+"tier": 0,
+"name": "Demonic Plum Flower Sword I"
+},
+"200031005": {
+"family": 30005,
+"tier": 1,
+"name": "Demonic Plum Flower Sword II"
+},
+"200030006": {
+"family": 30006,
+"tier": 0,
+"name": "Moonshadow"
+},
+"200031006": {
+"family": 30006,
+"tier": 1,
+"name": "Moonshadow"
+},
+"200032006": {
+"family": 30006,
+"tier": 2,
+"name": "Moonshadow"
+},
+"200030007": {
+"family": 30007,
+"tier": 0,
+"name": "Phoenix Soul I"
+},
+"200031007": {
+"family": 30007,
+"tier": 1,
+"name": "Phoenix Soul II"
+},
+"200032007": {
+"family": 30007,
+"tier": 2,
+"name": "Phoenix Soul III"
+},
+"200033007": {
+"family": 30007,
+"tier": 3,
+"name": "Phoenix Soul IV"
+},
+"200030008": {
+"family": 30008,
+"tier": 0,
+"name": "Skadi"
+},
+"200031008": {
+"family": 30008,
+"tier": 1,
+"name": "Skadi"
+},
+"200032008": {
+"family": 30008,
+"tier": 2,
+"name": "Skadi"
+},
+"200033008": {
+"family": 30008,
+"tier": 3,
+"name": "Skadi"
+},
+"200030009": {
+"family": 10008,
+"tier": 0,
+"name": "Truth: Kasaka's Venom Fang"
+},
+"200030010": {
+"family": 20009,
+"tier": 0,
+"name": "Truth: Demon Knight's Spear"
+},
+"200030013": {
+"family": 30013,
+"tier": 0,
+"name": "Zeke's Fragment"
+},
+"200031013": {
+"family": 30013,
+"tier": 1,
+"name": "Zeke's Fragment"
+},
+"200032013": {
+"family": 30013,
+"tier": 2,
+"name": "Zeke's Fragment"
+},
+"200033013": {
+"family": 30013,
+"tier": 3,
+"name": "Zeke's Fragment"
+},
+"200030014": {
+"family": 30014,
+"tier": 0,
+"name": "Secured Marlin Surfboard"
+},
+"200030015": {
+"family": 30015,
+"tier": 0,
+"name": "Juicy Grilled Skewer"
+},
+"200030016": {
+"family": 30016,
+"tier": 0,
+"name": "Demon King's Daggers I"
+},
+"200031016": {
+"family": 30016,
+"tier": 1,
+"name": "Demon King's Daggers II"
+},
+"200032016": {
+"family": 30016,
+"tier": 2,
+"name": "Demon King's Daggers I"
+},
+"200033016": {
+"family": 30016,
+"tier": 3,
+"name": "Demon King's Daggers I"
+},
+"200030017": {
+"family": 30017,
+"tier": 0,
+"name": "Spooky Pumpkin"
+},
+"200030018": {
+"family": 30018,
+"tier": 0,
+"name": "Divine Quarterstaff I"
+},
+"200031018": {
+"family": 30018,
+"tier": 1,
+"name": "Divine Quarterstaff II"
+},
+"200030011": {
+"family": 10005,
+"tier": 0,
+"name": "Razan's Blade I"
+},
+"200020012": {
+"family": 10005,
+"tier": 0,
+"name": "Razan's Blade I"
+},
+"200030019": {
+"family": 30019,
+"tier": 0,
+"name": "Troll's Hammer I"
+},
+"200031019": {
+"family": 30019,
+"tier": 1,
+"name": "Troll's Hammer II"
+},
+"200032019": {
+"family": 30019,
+"tier": 2,
+"name": "Troll's Hammer III"
+},
+"200030020": {
+"family": 30019,
+"tier": 0,
+"name": "E-Class Fist"
+},
+"200030021": {
+"family": 30020,
+"tier": 0,
+"name": "E-Class Kim Sang-sik's Sword"
+},
+"200030022": {
+"family": 30022,
+"tier": 0,
+"name": "Ennio's Roar I"
+},
+"200031022": {
+"family": 30022,
+"tier": 1,
+"name": "Ennio's Roar II"
+},
+"200032022": {
+"family": 30022,
+"tier": 2,
+"name": "Ennio's Roar III"
+},
+"200030023": {
+"family": 30023,
+"tier": 0,
+"name": "Winchester Roke I"
+},
+"200031023": {
+"family": 30023,
+"tier": 1,
+"name": "Winchester Roke II"
+},
+"200032023": {
+"family": 30023,
+"tier": 2,
+"name": "Winchester Roke III"
+},
+"200030024": {
+"family": 30024,
+"tier": 0,
+"name": "Razor Frost"
+},
+"200031024": {
+"family": 30024,
+"tier": 1,
+"name": "Razor Frost"
+},
+"200032024": {
+"family": 30024,
+"tier": 2,
+"name": "Razor Frost"
+}
+}
+}

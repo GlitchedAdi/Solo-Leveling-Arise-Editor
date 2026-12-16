@@ -1,0 +1,1076 @@
+[
+{
+"id": 11100001,
+"name": "Hardened Spider Legs",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100002,
+"name": "Shining Gold Shells",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100003,
+"name": "Glacier Spring Water",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100004,
+"name": "Crimson Body Armor Fragment",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100005,
+"name": "Frostbound Scales",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100006,
+"name": "Glowstone",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100007,
+"name": "Burning Leather",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100008,
+"name": "Budding Branches",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100009,
+"name": "Mysterious Chain Links",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11100010,
+"name": "Firm Tendons",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100011,
+"name": "Fallen Moon Fragment",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11100012,
+"name": "Shard of Purple Lightning",
+"group": "Crafting",
+"rarity": "Legendary"
+},
+{
+"id": 11100013,
+"name": "Slayer's Soul",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11100014,
+"name": "Spiritstone of Vigilance",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11100015,
+"name": "Wind and Lightning Chime",
+"group": "Crafting",
+"rarity": "Legendary"
+},
+{
+"id": 11100016,
+"name": "Extinguished Flame Core",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11100017,
+"name": "Ignition Crystal",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100018,
+"name": "Broken Sword Fragments",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11100019,
+"name": "Kasaka's Venom Gland",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100020,
+"name": "Lycan's Fangs",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100021,
+"name": "Mana Rock",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100022,
+"name": "Broken Sword",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100023,
+"name": "Wraith Hearts",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100024,
+"name": "Dragon Horns",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100025,
+"name": "Iron Ore",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100026,
+"name": "Ceremonial Accessory",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11100027,
+"name": "Ice Cap",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11100028,
+"name": "Ferocious Eyes",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100029,
+"name": "Ceremonial Pouch",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11100030,
+"name": "Cerberus's Fang",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100031,
+"name": "Fragment of the World Tree",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100032,
+"name": "First Flame",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11100033,
+"name": "Tears of the Vast Sea",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11100034,
+"name": "Mana-imbued Ingots",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11100035,
+"name": "Wyvern's Fang",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11100036,
+"name": "Tesseract",
+"group": "Crafting",
+"rarity": "Legendary"
+},
+{
+"id": 11100037,
+"name": "Charm of Protection",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100038,
+"name": "Poisonous Fluid",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100039,
+"name": "Predator's Jaw",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100040,
+"name": "Rainbow Cocoon",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100041,
+"name": "Golden Scarab",
+"group": "Crafting",
+"rarity": "Legendary"
+},
+{
+"id": 11100042,
+"name": "Red Claw",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11100043,
+"name": "Heavy Pauldrons",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11100044,
+"name": "Massive Tentacle",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11100045,
+"name": "Soul Stone",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11100046,
+"name": "Broken Horn",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11100047,
+"name": "Watcher's Eye",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11100048,
+"name": "Abyssal Crystal",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110001,
+"name": "Deformed Hardened Spider Legs",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11110002,
+"name": "Deformed Shining Gold Shells",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110003,
+"name": "Deformed Glacier Spring Water",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110004,
+"name": "Deformed Crimson Body Armor Fragment",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110005,
+"name": "Deformed Frostbound Scales",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11110006,
+"name": "Deformed Glowstone",
+"group": "Crafting",
+"rarity": "Legendary"
+},
+{
+"id": 11110007,
+"name": "Deformed Burning Leather",
+"group": "Crafting",
+"rarity": "Legendary"
+},
+{
+"id": 11110008,
+"name": "Deformed Budding Branches",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11110009,
+"name": "Deformed Mysterious Chain Links",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110010,
+"name": "Deformed Firm Tendons",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110011,
+"name": "Deformed Fallen Moon Fragment",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110012,
+"name": "Deformed Shard of Purple Lightning",
+"group": "Crafting",
+"rarity": "Legendary"
+},
+{
+"id": 11110013,
+"name": "Deformed Slayer's Soul",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110014,
+"name": "Deformed Spiritstone of Vigilance",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110015,
+"name": "Deformed Wind and Lightning Chime",
+"group": "Crafting",
+"rarity": "Legendary"
+},
+{
+"id": 11110016,
+"name": "Deformed Extinguished Flame Core",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110017,
+"name": "Deformed Ignition Crystal",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110018,
+"name": "Deformed Broken Sword Fragments",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110019,
+"name": "Deformed Kasaka's Venom Gland",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11110020,
+"name": "Deformed Lycan's Fangs",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11110021,
+"name": "Deformed Mana Rock",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11110022,
+"name": "Deformed Broken Sword",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11110023,
+"name": "Deformed Wraith Hearts",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110024,
+"name": "Deformed Dragon Horns",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11110025,
+"name": "Deformed Iron Ore",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110026,
+"name": "Deformed Ceremonial Accessory",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110027,
+"name": "Deformed Ice Cap",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110028,
+"name": "Deformed Ferocious Eyes",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110029,
+"name": "Deformed Ceremonial Pouch",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110030,
+"name": "Deformed Cerberus's Fang",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11110031,
+"name": "Deformed Fragment of the World Tree",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11110032,
+"name": "Deformed First Flame",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110033,
+"name": "Deformed Tears of the Vast Sea",
+"group": "Crafting",
+"rarity": "Legendary"
+},
+{
+"id": 11110034,
+"name": "Deformed Mana-imbued Ingot",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110035,
+"name": "Deformed Wyvern's Fang",
+"group": "Crafting",
+"rarity": "Legendary"
+},
+{
+"id": 11110036,
+"name": "Deformed Tesseract",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110037,
+"name": "Deformed Charm of Protection",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11110038,
+"name": "Deformed Poisonous Fluid",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11110039,
+"name": "Deformed Predator's Jaw",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11110040,
+"name": "Deformed Rainbow Cocoon",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11110041,
+"name": "Deformed Golden Scarab",
+"group": "Crafting",
+"rarity": "Legendary"
+},
+{
+"id": 11110042,
+"name": "Deformed Red Claw",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11110045,
+"name": "Deformed Soul Stone",
+"group": "Crafting",
+"rarity": "Legendary"
+},
+{
+"id": 11110046,
+"name": "Deformed Broken Horn",
+"group": "Crafting",
+"rarity": "Legendary"
+},
+{
+"id": 11110047,
+"name": "Deformed Watcher's Eye",
+"group": "Crafting",
+"rarity": "Legendary"
+},
+{
+"id": 11200001,
+"name": "Tough Armor",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 11200002,
+"name": "Shattered Bone Fragments",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 11200003,
+"name": "Contract Parchment",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 11200004,
+"name": "Sharp Claws",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 11200005,
+"name": "Shreds of Bloodstained Cloth",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 11200006,
+"name": "Cursed Remnants",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 11200007,
+"name": "Pouches of Lost Belongings",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 11400001,
+"name": "Holy Mana Power Crystal Fragment",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 11400002,
+"name": "Holy Mana Power Crystal Gemstones",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11400003,
+"name": "Holy Mana Power Crystal Chunk",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11400004,
+"name": "Dark Mana Power Crystal Fragment",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 11400005,
+"name": "Dark Mana Power Crystal Gemstones",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11400006,
+"name": "Dark Mana Power Crystal Chunk",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11400007,
+"name": "Fire Mana Power Crystal Fragment",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 11400008,
+"name": "Fire Mana Power Crystal Gemstones",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11400009,
+"name": "Fire Mana Power Crystal Chunk",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11400010,
+"name": "Ice Mana Power Crystal Fragment",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 11400011,
+"name": "Ice Mana Power Crystal Gemstones",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11400012,
+"name": "Ice Mana Power Crystal Chunk",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11400013,
+"name": "Wind Mana Power Crystal Fragment",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 11400014,
+"name": "Wind Mana Power Crystal Gemstones",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11400015,
+"name": "Wind Mana Power Crystal Chunk",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 11400016,
+"name": "Holy Mana Power Potion",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11400017,
+"name": "Dark Mana Power Potion",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11400018,
+"name": "Fire Mana Power Potion",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11400019,
+"name": "Ice Mana Power Potion",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 11400020,
+"name": "Wind Mana Power Potion",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 13310001,
+"name": "Lesser Manadium Fragments",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 13310002,
+"name": "Flawless Lesser Manadium",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 13310003,
+"name": "Average Manadium Fragments",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 13310004,
+"name": "Flawless Average Manadium",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 13310005,
+"name": "Advanced Manadium Fragments",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 13310006,
+"name": "Flawless Advanced Manadium",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 13110001,
+"name": "Meteorites",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 13110002,
+"name": "Red Lotus Crystal",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 13110003,
+"name": "Epidote",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 13120001,
+"name": "Twin Blossoms",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 13120002,
+"name": "Spark Blossoms",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 13120003,
+"name": "Viper Blossoms",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 13130001,
+"name": "Bursting Mushrooms",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 13130002,
+"name": "Snowflake Mushrooms",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 13130003,
+"name": "Honey Mushrooms",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 15510001,
+"name": "Mana Power Extract",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 15510002,
+"name": "[Tank] Special Recording Device",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 15510003,
+"name": "[Assassin] Special Recording Device",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 15510004,
+"name": "[Mage] Special Recording Device",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 15510005,
+"name": "[Healer] Special Recording Device",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 15510006,
+"name": "[Ranger] Special Recording Device",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 15510007,
+"name": "[Fighter] Special Recording Device",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 15510008,
+"name": "[Assassin] Special Module",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 15510009,
+"name": "[Fighter] Special Module",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 15510010,
+"name": "[Tank] Special Module",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 15510011,
+"name": "[Mage] Special Module",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 15510012,
+"name": "[Ranger] Special Module",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 15510013,
+"name": "[Healer] Special Module",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 15300001,
+"name": "Low-tier Mana Crystal",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 15300002,
+"name": "Advanced Mana Crystal",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 15300003,
+"name": "Superior Mana Crystal",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 15300004,
+"name": "Mana-imbued Fragments",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 15300008,
+"name": "Abyssal Fragments",
+"group": "Shadow Upgrade",
+"rarity": "Common"
+},
+{
+"id": 15300009,
+"name": "Abyssal Energy",
+"group": "Shadow Upgrade",
+"rarity": "Rare"
+},
+{
+"id": 15300010,
+"name": "Abyssal Essence",
+"group": "Shadow Upgrade",
+"rarity": "Epic"
+},
+{
+"id": 15600001,
+"name": "Mana Power Refinement Tool",
+"group": "Artifact Enchant",
+"rarity": "Epic"
+},
+{
+"id": 15600003,
+"name": "Designs",
+"group": "Crafting",
+"rarity": "Rare"
+},
+{
+"id": 15600004,
+"name": "Precision Designs",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 15700001,
+"name": "Artifact Enhancement Chip I",
+"group": "Artifact Enhance",
+"rarity": "Rare"
+},
+{
+"id": 15700002,
+"name": "Artifact Enhancement Chip II",
+"group": "Artifact Enhance",
+"rarity": "Epic"
+},
+{
+"id": 15700003,
+"name": "Artifact Enhancement Chip III",
+"group": "Artifact Enhance",
+"rarity": "Legendary"
+},
+{
+"id": 15700004,
+"name": "Skill Scroll I",
+"group": "Hunter Skill Up",
+"rarity": "Rare"
+},
+{
+"id": 15700005,
+"name": "Skill Scroll II",
+"group": "Hunter Skill Up",
+"rarity": "Epic"
+},
+{
+"id": 15700006,
+"name": "Skill Scroll III",
+"group": "Hunter Skill Up",
+"rarity": "Legendary"
+},
+{
+"id": 25600001,
+"name": "Traces of Shadow",
+"group": "Shadow Essence",
+"rarity": "Epic"
+},
+{
+"id": 25700001,
+"name": "Igris Fragment",
+"group": "Shadow Essence",
+"rarity": "Epic"
+},
+{
+"id": 25700003,
+"name": "Tank Fragment",
+"group": "Shadow Essence",
+"rarity": "Epic"
+},
+{
+"id": 25710001,
+"name": "Shadow Energy",
+"group": "Shadow Level",
+"rarity": "Rare"
+},
+{
+"id": 15800001,
+"name": "Pure Water",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 15800002,
+"name": "Fragments of Thought",
+"group": "Crafting",
+"rarity": "Common"
+},
+{
+"id": 15800003,
+"name": "Rune Fragment",
+"group": "Rune Craft",
+"rarity": "Rare"
+},
+{
+"id": 15800004,
+"name": "Powder of Blessing",
+"group": "Rune Craft",
+"rarity": "Rare"
+},
+{
+"id": 15800005,
+"name": "High-purity Powder of Blessing",
+"group": "Rune Craft",
+"rarity": "Legendary"
+},
+{
+"id": 15800006,
+"name": "Mana Power Elixir I",
+"group": "Hunter Upgrade",
+"rarity": "Rare"
+},
+{
+"id": 15800007,
+"name": "Mana Power Elixir II",
+"group": "Hunter Upgrade",
+"rarity": "Epic"
+},
+{
+"id": 15800008,
+"name": "Mana Power Elixir III",
+"group": "Hunter Upgrade",
+"rarity": "Legendary"
+},
+{
+"id": 15800009,
+"name": "Skill Rune Stones",
+"group": "Crafting",
+"rarity": "Epic"
+},
+{
+"id": 15900001,
+"name": "Hunter Reports",
+"group": "Crafting",
+"rarity": "Legendary"
+},
+{
+"id": 30000001,
+"name": "Spirit Breath",
+"group": "Potion",
+"rarity": "Epic"
+}
+]

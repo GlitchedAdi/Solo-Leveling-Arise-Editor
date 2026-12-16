@@ -1,0 +1,1759 @@
+[
+{
+"id": 201002,
+"kind": "costume",
+"name": "Experienced",
+"source": "Starter",
+"owner": 1,
+"rarity": "Common"
+},
+{
+"id": 201006,
+"kind": "costume",
+"name": "Urban Shadow",
+"source": "Monarch rewards, Job change",
+"owner": 1,
+"rarity": "Epic"
+},
+{
+"id": 201009,
+"kind": "costume",
+"name": "Mining Work Clothes",
+"source": "Challenge mission",
+"owner": 1,
+"rarity": "Rare"
+},
+{
+"id": 201011,
+"kind": "costume",
+"name": "Black Suit",
+"source": "Monarch rewards",
+"owner": 1,
+"rarity": "Epic"
+},
+{
+"id": 201014,
+"kind": "costume",
+"name": "God of Death",
+"source": "Achievement",
+"owner": 1,
+"rarity": "Legendary"
+},
+{
+"id": 201017,
+"kind": "costume",
+"name": "Midnight Suit",
+"source": "Achievement",
+"owner": 1,
+"rarity": "Legendary"
+},
+{
+"id": 201032,
+"kind": "costume",
+"name": "Luminous Force",
+"source": "Achievement, Exchange shop",
+"owner": 1,
+"rarity": "Legendary"
+},
+{
+"id": 201033,
+"kind": "costume",
+"name": "A Wish Come True",
+"source": "Main quest",
+"owner": 1,
+"rarity": "Epic"
+},
+{
+"id": 211010,
+"kind": "costume",
+"name": "Growing Flame",
+"source": "Monarch rewards",
+"owner": 11,
+"rarity": "Legendary"
+},
+{
+"id": 391010,
+"kind": "costume",
+"name": "Snowflake's Resolve",
+"source": "Monarch rewards",
+"owner": 191,
+"rarity": "Legendary"
+},
+{
+"id": 361010,
+"kind": "costume",
+"name": "Ruler of the Night",
+"source": "Monarch rewards",
+"owner": 161,
+"rarity": "Epic"
+},
+{
+"id": 22000001,
+"kind": "emote",
+"name": "Hello! (Emoji: Sung Jinwoo)",
+"source": "Starter",
+"rarity": "Common"
+},
+{
+"id": 22000002,
+"kind": "emote",
+"name": "Let's go! (Emoji: Sung Jinwoo)",
+"source": "Starter",
+"rarity": "Common"
+},
+{
+"id": 22000003,
+"kind": "emote",
+"name": "You're the best! (Emoji: Sung Jinwoo)",
+"source": "Starter",
+"rarity": "Common"
+},
+{
+"id": 22000004,
+"kind": "emote",
+"name": "I'm sorry! (Emoji: Sung Jinwoo)",
+"source": "Starter",
+"rarity": "Common"
+},
+{
+"id": 22000005,
+"kind": "emote",
+"name": "Thanks! (Emoji: Sung Jinwoo)",
+"source": "Starter",
+"rarity": "Common"
+},
+{
+"id": 22000006,
+"kind": "emote",
+"name": "Help! (Emoji: Sung Jinwoo)",
+"source": "Starter",
+"rarity": "Common"
+},
+{
+"id": 22000007,
+"kind": "emote",
+"name": "Run! (Emoji: Sung Jinwoo)",
+"source": "Starter",
+"rarity": "Common"
+},
+{
+"id": 22000008,
+"kind": "emote",
+"name": "Over here! (Emoji: Sung Jinwoo)",
+"source": "Starter",
+"rarity": "Common"
+},
+{
+"id": 22000022,
+"kind": "emote",
+"name": "Let's go! (Emoji: Seo Jiwoo)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000023,
+"kind": "emote",
+"name": "You're the best! (Emoji: Seo Jiwoo)",
+"source": "Monarch rewards",
+"rarity": "Common"
+},
+{
+"id": 22000025,
+"kind": "emote",
+"name": "Thanks! (Emoji: Seo Jiwoo)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000028,
+"kind": "emote",
+"name": "Over here! (Emoji: Seo Jiwoo)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000031,
+"kind": "emote",
+"name": "Hello! (Emoji: Lee Bora)",
+"source": "Monarch rewards",
+"rarity": "Common"
+},
+{
+"id": 22000034,
+"kind": "emote",
+"name": "I'm sorry! (Emoji: Lee Bora)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000036,
+"kind": "emote",
+"name": "Help! (Emoji: Lee Bora)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000037,
+"kind": "emote",
+"name": "Run! (Emoji: Lee Bora)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000042,
+"kind": "emote",
+"name": "Let's go! (Emoji: Park Heejin)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000044,
+"kind": "emote",
+"name": "I'm sorry! (Emoji: Park Heejin)",
+"source": "Monarch rewards",
+"rarity": "Common"
+},
+{
+"id": 22000046,
+"kind": "emote",
+"name": "Help! (Emoji: Park Heejin)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000048,
+"kind": "emote",
+"name": "Over here! (Emoji: Park Heejin)",
+"source": "Monarch rewards",
+"rarity": "Common"
+},
+{
+"id": 22000051,
+"kind": "emote",
+"name": "Hello! (Emoji: Lee Joohee)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000053,
+"kind": "emote",
+"name": "You're the best! (Emoji: Lee Joohee)",
+"source": "Challenge mission",
+"rarity": "Common"
+},
+{
+"id": 22000055,
+"kind": "emote",
+"name": "Thanks! (Emoji: Lee Joohee)",
+"source": "Challenge mission",
+"rarity": "Common"
+},
+{
+"id": 22000057,
+"kind": "emote",
+"name": "Run! (Emoji: Lee Joohee)",
+"source": "Monarch rewards",
+"rarity": "Common"
+},
+{
+"id": 22000072,
+"kind": "emote",
+"name": "Let's go! (Emoji: Emma Laurent)",
+"source": "Monarch rewards",
+"rarity": "Common"
+},
+{
+"id": 22000075,
+"kind": "emote",
+"name": "Thanks! (Emoji: Emma Laurent)",
+"source": "Monarch rewards",
+"rarity": "Common"
+},
+{
+"id": 22000076,
+"kind": "emote",
+"name": "Help! (Emoji: Emma Laurent)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000078,
+"kind": "emote",
+"name": "Over here! (Emoji: Emma Laurent)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000091,
+"kind": "emote",
+"name": "Hello! (Emoji: Amamiya Mirei)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000094,
+"kind": "emote",
+"name": "I'm sorry! (Emoji: Amamiya Mirei)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000095,
+"kind": "emote",
+"name": "Thanks! (Emoji: Amamiya Mirei)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000096,
+"kind": "emote",
+"name": "Help! (Emoji: Amamiya Mirei)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000102,
+"kind": "emote",
+"name": "Let's go! (Emoji: Choi Jong-In)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000103,
+"kind": "emote",
+"name": "You're the best! (Emoji: Choi Jong-In)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000107,
+"kind": "emote",
+"name": "Run! (Emoji: Choi Jong-In)",
+"source": "Monarch rewards",
+"rarity": "Common"
+},
+{
+"id": 22000108,
+"kind": "emote",
+"name": "Over here! (Emoji: Choi Jong-In)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000111,
+"kind": "emote",
+"name": "Hello! (Emoji: Lim Tae-Gyu)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000114,
+"kind": "emote",
+"name": "I'm sorry! (Emoji: Lim Tae-Gyu)",
+"source": "Monarch rewards",
+"rarity": "Common"
+},
+{
+"id": 22000116,
+"kind": "emote",
+"name": "Help! (Emoji: Lim Tae-Gyu)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000118,
+"kind": "emote",
+"name": "Over here! (Emoji: Lim Tae-Gyu)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000121,
+"kind": "emote",
+"name": "Hello! (Emoji: Min Byung-Gu)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000123,
+"kind": "emote",
+"name": "You're the best! (Emoji: Min Byung-Gu)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000125,
+"kind": "emote",
+"name": "Thanks! (Emoji: Min Byung-Gu)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000131,
+"kind": "emote",
+"name": "Hello! (Emoji: Kang Taeshik)",
+"source": "Challenge mission",
+"rarity": "Common"
+},
+{
+"id": 22000136,
+"kind": "emote",
+"name": "Help! (Emoji: Kang Taeshik)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000138,
+"kind": "emote",
+"name": "Over here! (Emoji: Kang Taeshik)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000141,
+"kind": "emote",
+"name": "Hello! (Emoji: Hwang Dongsoo)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000143,
+"kind": "emote",
+"name": "You're the best! (Emoji: Hwang Dongsoo)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000145,
+"kind": "emote",
+"name": "Thanks! (Emoji: Hwang Dongsoo)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000148,
+"kind": "emote",
+"name": "Over here! (Emoji: Hwang Dongsoo)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000151,
+"kind": "emote",
+"name": "Hello! (Emoji: Hwang Dongsuk)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000152,
+"kind": "emote",
+"name": "Let's go! (Emoji: Hwang Dongsuk)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000157,
+"kind": "emote",
+"name": "Run! (Emoji: Hwang Dongsuk)",
+"source": "Challenge mission",
+"rarity": "Common"
+},
+{
+"id": 22000158,
+"kind": "emote",
+"name": "Over here! (Emoji: Hwang Dongsuk)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000161,
+"kind": "emote",
+"name": "Hello! (Emoji: Kim Chul)",
+"source": "Challenge mission",
+"rarity": "Common"
+},
+{
+"id": 22000162,
+"kind": "emote",
+"name": "Let's go! (Emoji: Kim Chul)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000167,
+"kind": "emote",
+"name": "Run! (Emoji: Kim Chul)",
+"source": "Exchange shop",
+"rarity": "Common"
+},
+{
+"id": 22000168,
+"kind": "emote",
+"name": "Over here! (Emoji: Kim Chul)",
+"source": "Monarch rewards",
+"rarity": "Common"
+},
+{
+"id": 21010001,
+"kind": "profile",
+"name": "Background: Streets",
+"source": "Starter",
+"code": 17,
+"rarity": "Common"
+},
+{
+"id": 21010002,
+"kind": "profile",
+"name": "Background: Cafe",
+"source": "Starter",
+"code": 17,
+"rarity": "Common"
+},
+{
+"id": 21010003,
+"kind": "profile",
+"name": "Background: Dungeon",
+"source": "Starter",
+"code": 17,
+"rarity": "Common"
+},
+{
+"id": 21011001,
+"kind": "profile",
+"name": "Background: The Ruler of the Lower Floors",
+"source": "Achievement",
+"code": 17,
+"rarity": "Epic"
+},
+{
+"id": 21011002,
+"kind": "profile",
+"name": "Background: The Monarch of White Flames",
+"source": "Achievement",
+"code": 17,
+"rarity": "Epic"
+},
+{
+"id": 21040001,
+"kind": "profile",
+"name": "Card: Basic",
+"source": "Starter",
+"code": 54,
+"rarity": "Epic"
+},
+{
+"id": 21040002,
+"kind": "profile",
+"name": "Card: Gradation",
+"source": "Starter",
+"code": 54,
+"rarity": "Epic"
+},
+{
+"id": 21040003,
+"kind": "profile",
+"name": "Card: Hunters Association",
+"source": "Monarch rewards",
+"code": 54,
+"rarity": "Rare"
+},
+{
+"id": 21046001,
+"kind": "profile",
+"name": "Card: Silent Grave",
+"source": "Exchange shop",
+"code": 54,
+"rarity": "Rare"
+},
+{
+"id": 21046002,
+"kind": "profile",
+"name": "Card: Dungeon Break",
+"source": "Monarch rewards",
+"code": 54,
+"rarity": "Rare"
+},
+{
+"id": 21046003,
+"kind": "profile",
+"name": "Card: Dragon Sanctuary",
+"source": "Exchange shop",
+"code": 54,
+"rarity": "Rare"
+},
+{
+"id": 21046004,
+"kind": "profile",
+"name": "Card: Ruined Civilization",
+"source": "Monarch rewards",
+"code": 54,
+"rarity": "Rare"
+},
+{
+"id": 21046005,
+"kind": "profile",
+"name": "Card: The Beginning of the Story",
+"source": "Monarch rewards",
+"code": 54,
+"rarity": "Rare"
+},
+{
+"id": 21046006,
+"kind": "profile",
+"name": "Card: The Monarch of Shadows",
+"source": "Monarch rewards",
+"code": 54,
+"rarity": "Rare"
+},
+{
+"id": 21046008,
+"kind": "profile",
+"name": "Card: Crystal Ravine",
+"source": "Exchange shop",
+"code": 54,
+"rarity": "Rare"
+},
+{
+"id": 21041001,
+"kind": "profile",
+"name": "Card: The Ruler of the Lower Floors",
+"source": "Achievement",
+"code": 54,
+"rarity": "Rare"
+},
+{
+"id": 21041002,
+"kind": "profile",
+"name": "Card: The Monarch of White Flames",
+"source": "Achievement",
+"code": 54,
+"rarity": "Rare"
+},
+{
+"id": 21020001,
+"kind": "profile",
+"name": "Icon: Sung Jinwoo - Leveled Up",
+"source": "Starter",
+"code": 18,
+"rarity": "Common"
+},
+{
+"id": 21020002,
+"kind": "profile",
+"name": "Icon: Sung Jinwoo - Experienced",
+"source": "Starter",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21020003,
+"kind": "profile",
+"name": "Icon: Sung Jinwoo - Incapable of Evaluation",
+"source": "Exchange shop",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21020004,
+"kind": "profile",
+"name": "Icon: Sung Jinwoo - Umbral Force",
+"source": "Challenge mission",
+"code": 18,
+"rarity": "Legendary"
+},
+{
+"id": 21021001,
+"kind": "profile",
+"name": "Icon: Han Song-Yi",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021002,
+"kind": "profile",
+"name": "Icon: Nam Chae-Young",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021003,
+"kind": "profile",
+"name": "Icon: Yoo Jinho",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021006,
+"kind": "profile",
+"name": "Icon: Song Chiyul",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021009,
+"kind": "profile",
+"name": "Icon: Park Heejin",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021010,
+"kind": "profile",
+"name": "Icon: Kang Taeshik",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021011,
+"kind": "profile",
+"name": "Icon: Lee Joohee",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021013,
+"kind": "profile",
+"name": "Icon: Kim Chul",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021014,
+"kind": "profile",
+"name": "Icon: Woo Jinchul",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021015,
+"kind": "profile",
+"name": "Icon: Lee Bora",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021017,
+"kind": "profile",
+"name": "Icon: Seo Jiwoo",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021024,
+"kind": "profile",
+"name": "Icon: Cha Hae-In",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021025,
+"kind": "profile",
+"name": "Icon: Baek Yoonho",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021027,
+"kind": "profile",
+"name": "Icon: Lim Tae-Gyu",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021028,
+"kind": "profile",
+"name": "Icon: Choi Jong-In",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021029,
+"kind": "profile",
+"name": "Icon: Min Byung-Gu",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021031,
+"kind": "profile",
+"name": "Icon: Alicia Blanche",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021032,
+"kind": "profile",
+"name": "Icon: Emma Laurent",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021034,
+"kind": "profile",
+"name": "Icon: Amamiya Mirei",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021036,
+"kind": "profile",
+"name": "Icon: Esil Radiru",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021044,
+"kind": "profile",
+"name": "Icon: Red Mane Lycan",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021045,
+"kind": "profile",
+"name": "Icon: Igris the Red",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021046,
+"kind": "profile",
+"name": "Icon: Almighty Shaman, Kargalgan",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021047,
+"kind": "profile",
+"name": "Icon: Ice Witch Beste",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021048,
+"kind": "profile",
+"name": "Icon: Blue Venom-fanged Kasaka",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021049,
+"kind": "profile",
+"name": "Icon: Viridescent Mage Fores",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021050,
+"kind": "profile",
+"name": "Icon: The Gatekeeper of Hell, Cerberus",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021051,
+"kind": "profile",
+"name": "Icon: Giant Arachnid",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021052,
+"kind": "profile",
+"name": "Icon: Scorching Stone Guardian",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021053,
+"kind": "profile",
+"name": "Icon: Pursuing Death Stalker",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021054,
+"kind": "profile",
+"name": "Icon: Cursed Giant Eiberg",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021055,
+"kind": "profile",
+"name": "Icon: Kaisellin",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021056,
+"kind": "profile",
+"name": "Icon: Watcher of Brilliant Light Luxis",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021057,
+"kind": "profile",
+"name": "Icon: Twin-headed Ogre",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021058,
+"kind": "profile",
+"name": "Icon: Hobgoblin Leader",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021061,
+"kind": "profile",
+"name": "Icon: Chief Higos",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021063,
+"kind": "profile",
+"name": "Icon: [Gold Badge] Red Mane Lycan",
+"source": "Achievement",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21021064,
+"kind": "profile",
+"name": "Icon: [Gold Badge] Igris the Red",
+"source": "Achievement",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21021065,
+"kind": "profile",
+"name": "Icon: [Gold Badge] Almighty Shaman, Kargalgan",
+"source": "Achievement",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21021066,
+"kind": "profile",
+"name": "Icon: [Gold Badge] Cursed Giant Eiberg",
+"source": "Achievement",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21021067,
+"kind": "profile",
+"name": "Icon: [Gold Badge] Blue Venom-fanged Kasaka",
+"source": "Achievement",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21021068,
+"kind": "profile",
+"name": "Icon: [Gold Badge] Viridescent Mage Fores",
+"source": "Achievement",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21021069,
+"kind": "profile",
+"name": "Icon: [Gold Badge] The Gatekeeper of Hell, Cerberus",
+"source": "Achievement",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21021070,
+"kind": "profile",
+"name": "Icon: [Gold Badge] Giant Arachnid",
+"source": "Achievement",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21021071,
+"kind": "profile",
+"name": "Icon: [Gold Badge] Scorching Stone Guardian",
+"source": "Achievement",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21021072,
+"kind": "profile",
+"name": "Icon: [Gold Badge] Pursuing Death Stalker",
+"source": "Achievement",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21021073,
+"kind": "profile",
+"name": "Icon: [Gold Badge] Ice Witch Beste",
+"source": "Achievement",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21021074,
+"kind": "profile",
+"name": "Icon: [Gold Badge] Kaisellin",
+"source": "Achievement",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21021075,
+"kind": "profile",
+"name": "Icon: [Gold Badge] Watcher of Brilliant Light Luxis",
+"source": "Achievement",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21021076,
+"kind": "profile",
+"name": "Icon: [Gold Badge] Twin-headed Ogre",
+"source": "Achievement",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21021082,
+"kind": "profile",
+"name": "Icon: [Gold Badge] Chief Higos",
+"source": "Achievement",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21021085,
+"kind": "profile",
+"name": "Icon: The Ruler of the Lower Floors",
+"source": "Achievement",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21021086,
+"kind": "profile",
+"name": "Icon: The Monarch of White Flames",
+"source": "Achievement",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21021089,
+"kind": "profile",
+"name": "Icon: Shadow Iron",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021090,
+"kind": "profile",
+"name": "Icon: Shadow Igris",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021092,
+"kind": "profile",
+"name": "Icon: Shadow Tank",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021095,
+"kind": "profile",
+"name": "Icon: Shadow Tusk",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021096,
+"kind": "profile",
+"name": "Icon: Shadow Kaisel",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21021098,
+"kind": "profile",
+"name": "Icon: Growing Flame",
+"source": "Exchange shop",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21021099,
+"kind": "profile",
+"name": "Icon: Snowflake's Resolve",
+"source": "Exchange shop",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21021116,
+"kind": "profile",
+"name": "Icon: Ruler of the Night",
+"source": "Exchange shop",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21021120,
+"kind": "profile",
+"name": "Icon: The Buffet of Everyday Life",
+"source": "Exchange shop",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21030001,
+"kind": "profile",
+"name": "Frame: Default 1",
+"source": "Starter",
+"code": 19,
+"rarity": "Common"
+},
+{
+"id": 21030002,
+"kind": "profile",
+"name": "Frame: Default 2",
+"source": "Starter",
+"code": 19,
+"rarity": "Common"
+},
+{
+"id": 21030003,
+"kind": "profile",
+"name": "Frame: Default 3",
+"source": "Starter",
+"code": 19,
+"rarity": "Common"
+},
+{
+"id": 21030004,
+"kind": "profile",
+"name": "Frame: Default 4",
+"source": "Starter",
+"code": 19,
+"rarity": "Common"
+},
+{
+"id": 21030005,
+"kind": "profile",
+"name": "Frame: Default 5",
+"source": "Starter",
+"code": 19,
+"rarity": "Common"
+},
+{
+"id": 21036001,
+"kind": "profile",
+"name": "Frame: Default 6",
+"source": "Monarch rewards",
+"code": 19,
+"rarity": "Common"
+},
+{
+"id": 21036002,
+"kind": "profile",
+"name": "Frame: Default 7",
+"source": "Monarch rewards",
+"code": 19,
+"rarity": "Common"
+},
+{
+"id": 21036003,
+"kind": "profile",
+"name": "Frame: Default 8",
+"source": "Monarch rewards",
+"code": 19,
+"rarity": "Common"
+},
+{
+"id": 21036004,
+"kind": "profile",
+"name": "Frame: Default 9",
+"source": "Monarch rewards",
+"code": 19,
+"rarity": "Common"
+},
+{
+"id": 21036005,
+"kind": "profile",
+"name": "Frame: Default 10",
+"source": "Monarch rewards",
+"code": 19,
+"rarity": "Common"
+},
+{
+"id": 21036006,
+"kind": "profile",
+"name": "Frame: Default 11",
+"source": "Monarch rewards",
+"code": 19,
+"rarity": "Common"
+},
+{
+"id": 21036007,
+"kind": "profile",
+"name": "Frame: Default 12",
+"source": "Monarch rewards",
+"code": 19,
+"rarity": "Common"
+},
+{
+"id": 21036008,
+"kind": "profile",
+"name": "Frame: Default 13",
+"source": "Monarch rewards",
+"code": 19,
+"rarity": "Common"
+},
+{
+"id": 21036009,
+"kind": "profile",
+"name": "Frame: Default 14",
+"source": "Monarch rewards",
+"code": 19,
+"rarity": "Common"
+},
+{
+"id": 21036010,
+"kind": "profile",
+"name": "Frame: Default 15",
+"source": "Monarch rewards",
+"code": 19,
+"rarity": "Common"
+},
+{
+"id": 21036011,
+"kind": "profile",
+"name": "Frame: Default 16",
+"source": "Monarch rewards",
+"code": 19,
+"rarity": "Common"
+},
+{
+"id": 21036012,
+"kind": "profile",
+"name": "Frame: Growing Flame",
+"source": "Exchange shop",
+"code": 19,
+"rarity": "Epic"
+},
+{
+"id": 21036013,
+"kind": "profile",
+"name": "Frame: Snowflake's Resolve",
+"source": "Monarch rewards",
+"code": 19,
+"rarity": "Epic"
+},
+{
+"id": 21036030,
+"kind": "profile",
+"name": "Frame: The Buffet of Everyday Life",
+"source": "Monarch rewards",
+"code": 19,
+"rarity": "Epic"
+},
+{
+"id": 21032007,
+"kind": "profile",
+"name": "Frame: Hunters Association Official Hunter",
+"source": "Monarch rewards",
+"code": 19,
+"rarity": "Rare"
+},
+{
+"id": 21031001,
+"kind": "profile",
+"name": "Frame: Proven",
+"source": "Achievement",
+"code": 19,
+"rarity": "Rare"
+},
+{
+"id": 21031002,
+"kind": "profile",
+"name": "Frame: The Effort of the Strong",
+"source": "Achievement",
+"code": 19,
+"rarity": "Epic"
+},
+{
+"id": 21031003,
+"kind": "profile",
+"name": "Frame: The Glory of the Strong",
+"source": "Achievement",
+"code": 19,
+"rarity": "Epic"
+},
+{
+"id": 21031004,
+"kind": "profile",
+"name": "Frame: Curse",
+"source": "Monarch rewards",
+"code": 19,
+"rarity": "Epic"
+},
+{
+"id": 21031005,
+"kind": "profile",
+"name": "Frame: [Red Mane Lycan]",
+"source": "Achievement",
+"code": 19,
+"rarity": "Rare"
+},
+{
+"id": 21031006,
+"kind": "profile",
+"name": "Frame: [Igris the Red]",
+"source": "Achievement",
+"code": 19,
+"rarity": "Rare"
+},
+{
+"id": 21031007,
+"kind": "profile",
+"name": "Frame: [Almighty Shaman, Kargalgan]",
+"source": "Achievement",
+"code": 19,
+"rarity": "Rare"
+},
+{
+"id": 21031008,
+"kind": "profile",
+"name": "Frame: [Cursed Giant Eiberg]",
+"source": "Achievement",
+"code": 19,
+"rarity": "Rare"
+},
+{
+"id": 21031009,
+"kind": "profile",
+"name": "Frame: [Blue Venom-fanged Kasaka]",
+"source": "Achievement",
+"code": 19,
+"rarity": "Rare"
+},
+{
+"id": 21031010,
+"kind": "profile",
+"name": "Frame: [Viridescent Mage Fores]",
+"source": "Achievement",
+"code": 19,
+"rarity": "Rare"
+},
+{
+"id": 21031011,
+"kind": "profile",
+"name": "Frame: [The Gatekeeper of Hell, Cerberus]",
+"source": "Achievement",
+"code": 19,
+"rarity": "Rare"
+},
+{
+"id": 21031012,
+"kind": "profile",
+"name": "Frame: [Giant Arachnid]",
+"source": "Achievement",
+"code": 19,
+"rarity": "Rare"
+},
+{
+"id": 21031013,
+"kind": "profile",
+"name": "Frame: [Scorching Stone Guardian]",
+"source": "Achievement",
+"code": 19,
+"rarity": "Rare"
+},
+{
+"id": 21031014,
+"kind": "profile",
+"name": "Frame: [Pursuing Death Stalker]",
+"source": "Achievement",
+"code": 19,
+"rarity": "Rare"
+},
+{
+"id": 21031015,
+"kind": "profile",
+"name": "Frame: [Ice Witch Beste]",
+"source": "Achievement",
+"code": 19,
+"rarity": "Rare"
+},
+{
+"id": 21031016,
+"kind": "profile",
+"name": "Frame: [Kaisellin]",
+"source": "Achievement",
+"code": 19,
+"rarity": "Rare"
+},
+{
+"id": 21031017,
+"kind": "profile",
+"name": "Frame: [Watcher of Brilliant Light Luxis]",
+"source": "Achievement",
+"code": 19,
+"rarity": "Rare"
+},
+{
+"id": 21031018,
+"kind": "profile",
+"name": "Frame: [Twin-headed Ogre]",
+"source": "Achievement",
+"code": 19,
+"rarity": "Rare"
+},
+{
+"id": 21031019,
+"kind": "profile",
+"name": "Frame: [Hobgoblin Leader]",
+"source": "Achievement",
+"code": 19,
+"rarity": "Rare"
+},
+{
+"id": 21031022,
+"kind": "profile",
+"name": "Frame: [Chief Higos]",
+"source": "Achievement",
+"code": 19,
+"rarity": "Rare"
+},
+{
+"id": 21031024,
+"kind": "profile",
+"name": "Frame: Ruler of the Lower Floors",
+"source": "Achievement",
+"code": 19,
+"rarity": "Epic"
+},
+{
+"id": 21031025,
+"kind": "profile",
+"name": "Frame: The Monarch of White Flames",
+"source": "Achievement",
+"code": 19,
+"rarity": "Epic"
+},
+{
+"id": 21031030,
+"kind": "profile",
+"name": "Frame: [Quirke, the Malevolent Heart]",
+"source": "Achievement",
+"code": 19,
+"rarity": "Rare"
+},
+{
+"id": 21031031,
+"kind": "profile",
+"name": "Icon: Quirke, the Malevolent Heart",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21031032,
+"kind": "profile",
+"name": "Icon: [Gold Badge] Quirke, the Malevolent Heart",
+"source": "Achievement",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21031033,
+"kind": "profile",
+"name": "Frame: [Allon]",
+"source": "Achievement",
+"code": 19,
+"rarity": "Rare"
+},
+{
+"id": 21031034,
+"kind": "profile",
+"name": "Icon: Allon",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21031035,
+"kind": "profile",
+"name": "Icon: [Gold Badge] Allon",
+"source": "Achievement",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21031036,
+"kind": "profile",
+"name": "Icon: Shadow Beru",
+"source": "Achievement",
+"code": 18,
+"rarity": "Rare"
+},
+{
+"id": 21031037,
+"kind": "profile",
+"name": "Icon: The Ant King",
+"source": "Achievement",
+"code": 18,
+"rarity": "Epic"
+},
+{
+"id": 21031038,
+"kind": "profile",
+"name": "Frame: Ant King",
+"source": "Achievement",
+"code": 19,
+"rarity": "Epic"
+},
+{
+"id": 21031039,
+"kind": "profile",
+"name": "Background: Jeju Island Raid",
+"source": "Achievement",
+"code": 17,
+"rarity": "Epic"
+},
+{
+"id": 21031040,
+"kind": "profile",
+"name": "Card: Jeju Island Raid",
+"source": "Achievement",
+"code": 54,
+"rarity": "Rare"
+},
+{
+"id": 21050001,
+"kind": "title",
+"name": "E-Rank Hunter",
+"source": "Starter",
+"rarity": "Common"
+},
+{
+"id": 21050002,
+"kind": "title",
+"name": "(Unknown)",
+"source": "Starter",
+"rarity": "Common"
+},
+{
+"id": 21050003,
+"kind": "title",
+"name": "<color=#F66868>The Weakest Hunter of All Mankind</color>",
+"source": "Starter",
+"rarity": "Rare"
+},
+{
+"id": 21050004,
+"kind": "title",
+"name": "<color=#32C832>Wolf Assassin</color>",
+"source": "Achievement",
+"rarity": "Rare"
+},
+{
+"id": 21051001,
+"kind": "title",
+"name": "Embodiment of Extravagance",
+"source": "Achievement",
+"rarity": "Rare"
+},
+{
+"id": 21051002,
+"kind": "title",
+"name": "GOOOLD",
+"source": "Achievement",
+"rarity": "Epic"
+},
+{
+"id": 21051003,
+"kind": "title",
+"name": "Master Organizer",
+"source": "Achievement",
+"rarity": "Rare"
+},
+{
+"id": 21051004,
+"kind": "title",
+"name": "The Sky-Reacher",
+"source": "Achievement",
+"rarity": "Rare"
+},
+{
+"id": 21051005,
+"kind": "title",
+"name": "The Elevated",
+"source": "Achievement",
+"rarity": "Rare"
+},
+{
+"id": 21051006,
+"kind": "title",
+"name": "Chatterbox",
+"source": "Achievement",
+"rarity": "Rare"
+},
+{
+"id": 21051007,
+"kind": "title",
+"name": "Storyteller",
+"source": "Achievement",
+"rarity": "Rare"
+},
+{
+"id": 21051008,
+"kind": "title",
+"name": "Enchanter of Words",
+"source": "Achievement",
+"rarity": "Epic"
+},
+{
+"id": 21051009,
+"kind": "title",
+"name": "Seller of the Month",
+"source": "Achievement",
+"rarity": "Rare"
+},
+{
+"id": 21051010,
+"kind": "title",
+"name": "The Craftsman",
+"source": "Achievement",
+"rarity": "Rare"
+},
+{
+"id": 21051011,
+"kind": "title",
+"name": "Alchemist",
+"source": "Achievement",
+"rarity": "Rare"
+},
+{
+"id": 21051012,
+"kind": "title",
+"name": "God's Blessing",
+"source": "Achievement",
+"rarity": "Rare"
+},
+{
+"id": 21051013,
+"kind": "title",
+"name": "Treasure Hunter",
+"source": "Achievement",
+"rarity": "Epic"
+},
+{
+"id": 21051014,
+"kind": "title",
+"name": "Mushroom Fairy",
+"source": "Achievement",
+"rarity": "Epic"
+},
+{
+"id": 21051015,
+"kind": "title",
+"name": "The Stone Whisperer",
+"source": "Achievement",
+"rarity": "Epic"
+},
+{
+"id": 21051016,
+"kind": "title",
+"name": "The Garden's Keeper",
+"source": "Achievement",
+"rarity": "Epic"
+},
+{
+"id": 21051017,
+"kind": "title",
+"name": "Legendary Miner",
+"source": "Achievement",
+"rarity": "Epic"
+},
+{
+"id": 21051018,
+"kind": "title",
+"name": "The Time-Stopper",
+"source": "Achievement",
+"rarity": "Epic"
+},
+{
+"id": 21051019,
+"kind": "title",
+"name": "Workshop Guardian",
+"source": "Achievement",
+"rarity": "Epic"
+},
+{
+"id": 21051022,
+"kind": "title",
+"name": "The Vanished Echo",
+"source": "Achievement",
+"rarity": "Epic"
+},
+{
+"id": 21051023,
+"kind": "title",
+"name": "Impulsive",
+"source": "Achievement",
+"rarity": "Epic"
+}
+]
